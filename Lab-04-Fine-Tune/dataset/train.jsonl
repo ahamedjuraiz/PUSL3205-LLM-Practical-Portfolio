@@ -1,0 +1,36 @@
+{"id":"hours-1","topic":"hours","question":"What are TechPoint's opening hours?","answer":"TechPoint is open Monday to Saturday from 9 AM to 6 PM. It is closed on Sundays."}
+{"id":"hours-2","topic":"hours","question":"When can I visit TechPoint?","answer":"TechPoint is open Monday to Saturday from 9 AM to 6 PM. It is closed on Sundays."}
+{"id":"hours-3","topic":"hours","question":"Tell me your weekly shop schedule.","answer":"TechPoint is open Monday to Saturday from 9 AM to 6 PM. It is closed on Sundays."}
+{"id":"returns-1","topic":"returns","question":"What is your return policy?","answer":"Unopened products can be returned within 14 days with the original receipt."}
+{"id":"returns-2","topic":"returns","question":"How long do I have to return an unopened item?","answer":"Unopened products can be returned within 14 days with the original receipt."}
+{"id":"returns-3","topic":"returns","question":"What do I need to bring for a return?","answer":"Unopened products can be returned within 14 days with the original receipt."}
+{"id":"warranty-1","topic":"warranty","question":"What warranty comes with a new laptop?","answer":"New laptops include a 12-month hardware warranty."}
+{"id":"warranty-2","topic":"warranty","question":"How long is the hardware warranty on new laptops?","answer":"New laptops include a 12-month hardware warranty."}
+{"id":"warranty-3","topic":"warranty","question":"Are your new laptops covered by warranty?","answer":"New laptops include a 12-month hardware warranty."}
+{"id":"delivery-1","topic":"delivery","question":"How much is standard delivery?","answer":"Standard delivery costs LKR 500 and takes 2 to 4 business days."}
+{"id":"delivery-2","topic":"delivery","question":"How long does standard delivery take?","answer":"Standard delivery costs LKR 500 and takes 2 to 4 business days."}
+{"id":"delivery-3","topic":"delivery","question":"What is the delivery fee and estimated time?","answer":"Standard delivery costs LKR 500 and takes 2 to 4 business days."}
+{"id":"diagnostic-1","topic":"diagnostic","question":"How much does a diagnostic inspection cost?","answer":"A computer diagnostic inspection costs LKR 1,500."}
+{"id":"diagnostic-2","topic":"diagnostic","question":"What is the fee to diagnose my computer?","answer":"A computer diagnostic inspection costs LKR 1,500."}
+{"id":"diagnostic-3","topic":"diagnostic","question":"Tell me the diagnostic service price.","answer":"A computer diagnostic inspection costs LKR 1,500."}
+{"id":"cleaning-1","topic":"cleaning","question":"What is the laptop cleaning price?","answer":"Laptop cleaning costs LKR 2,000."}
+{"id":"cleaning-2","topic":"cleaning","question":"How much do you charge to clean a laptop?","answer":"Laptop cleaning costs LKR 2,000."}
+{"id":"cleaning-3","topic":"cleaning","question":"What is your cleaning service fee?","answer":"Laptop cleaning costs LKR 2,000."}
+{"id":"ram-1","topic":"ram","question":"How much does RAM installation cost?","answer":"RAM installation labour costs LKR 1,000; the memory module is charged separately."}
+{"id":"ram-2","topic":"ram","question":"What is your memory upgrade labour charge?","answer":"RAM installation labour costs LKR 1,000; the memory module is charged separately."}
+{"id":"ram-3","topic":"ram","question":"Does the RAM installation price include the memory module?","answer":"RAM installation labour costs LKR 1,000; the memory module is charged separately."}
+{"id":"ssd-1","topic":"ssd","question":"What is the SSD installation fee?","answer":"SSD installation labour costs LKR 1,200; the SSD is charged separately."}
+{"id":"ssd-2","topic":"ssd","question":"How much is labour for a solid-state drive upgrade?","answer":"SSD installation labour costs LKR 1,200; the SSD is charged separately."}
+{"id":"ssd-3","topic":"ssd","question":"Does your SSD fitting price include the drive?","answer":"SSD installation labour costs LKR 1,200; the SSD is charged separately."}
+{"id":"payment-1","topic":"payment","question":"What payment methods do you accept?","answer":"TechPoint accepts cash, debit cards and credit cards."}
+{"id":"payment-2","topic":"payment","question":"Can I pay by card at TechPoint?","answer":"TechPoint accepts cash, debit cards and credit cards."}
+{"id":"payment-3","topic":"payment","question":"Which forms of payment are supported?","answer":"TechPoint accepts cash, debit cards and credit cards."}
+{"id":"pickup-1","topic":"pickup","question":"Can I collect an online order in store?","answer":"Online orders are available for store pickup after a confirmation message."}
+{"id":"pickup-2","topic":"pickup","question":"When can I pick up my order?","answer":"Online orders are available for store pickup after a confirmation message."}
+{"id":"pickup-3","topic":"pickup","question":"How does store pickup work?","answer":"Online orders are available for store pickup after a confirmation message."}
+{"id":"repair-1","topic":"repair","question":"When do you start repair work?","answer":"Repair work starts only after the customer approves the quotation."}
+{"id":"repair-2","topic":"repair","question":"Will you repair my laptop before I approve the quote?","answer":"Repair work starts only after the customer approves the quotation."}
+{"id":"repair-3","topic":"repair","question":"What is your repair approval policy?","answer":"Repair work starts only after the customer approves the quotation."}
+{"id":"support-1","topic":"support","question":"How can I contact order support?","answer":"TechPoint provides order support through its website contact form."}
+{"id":"support-2","topic":"support","question":"Where do I ask about an existing order?","answer":"TechPoint provides order support through its website contact form."}
+{"id":"support-3","topic":"support","question":"What is the channel for order enquiries?","answer":"TechPoint provides order support through its website contact form."}
