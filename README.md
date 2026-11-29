@@ -8,7 +8,7 @@ This repository documents six laboratory activities. Each lab contains its imple
 
 | Session | Activity | Status |
 |---|---|---|
-| 01 | [Sentiment Analysis Using Traditional Machine Learning](Lab-01-Machine-Learning/README.md) | Execution verified; reflection prepared |
+| 01 | [Sentiment Analysis Using Traditional Machine Learning](Lab-01-Machine-Learning/README.md) | Practical complete; evidence verified |
 | 02 | [AI in Everyday Challenges](Lab-02-LLM-Everyday-Life/README.md) | Not started |
 | 03 | [Developing a Tiny Transformer Language Model](Lab-03-Tiny-Transformer/README.md) | Not started |
 | 04 | [Fine-Tuning an LLM using LoRA/QLoRA](Lab-04-Fine-Tune/README.md) | Not started |

@@ -1,0 +1,11 @@
+Original failed Colab execution, commit eab76ff100b059591f39b1699bdd3b5bc84bb0af
+---------------------------------------------------------------------------
+ValueError                                Traceback (most recent call last)
+/tmp/ipykernel_1746/629316962.py in <cell line: 0>()
+     13             if not line.strip():
+     14                 continue
+---> 15             sentence, label = line.rsplit("\t", 1)
+     16             records.append((sentence.strip(), int(label.strip()), source))
+     17 df = pd.DataFrame(records, columns=["sentence", "label", "source"])
+
+ValueError: not enough values to unpack (expected 2, got 1)

@@ -18,3 +18,9 @@ These PNGs are extracted directly from the saved notebook display outputs, not r
 - [Recorded environment](environment.txt)
 
 CSV files are reconstructed from displayed notebook tables (metrics rounded to the displayed precision). Only 15 of the 82 errors were displayed; the full runtime CSV and original lab01_results.zip are not available here. See the executed notebook for the full displayed evidence and the lab README for analysis.
+
+## Execution records
+- [Full displayed execution transcript](execution_transcript.txt)
+- [Original dataset parsing error](initial_parser_error.txt)
+- [Visual evidence gallery](../screenshots/README.md)
+- [Assessment task checklist](../assessment-checklist.md)

@@ -1,6 +1,6 @@
 # Lab 01 — Sentiment Analysis Using Traditional Machine Learning
 
-**Status:** All notebook code cells executed successfully; results verified. Reflection draft prepared from the saved outputs for student review.
+**Status:** Practical implementation complete; all 11 code cells executed successfully, results and supporting evidence verified. Reflection draft prepared for student review.
 
 ## 1. Laboratory Session
 PUSL3205 — Large Language Models and Generative AI | Lab 01
@@ -18,6 +18,8 @@ The official UCI dataset contains 3,000 examples, with 500 positive and 500 nega
 **Environment:** Colab CPU; Python 3.13.18, NumPy 2.4.6, pandas 2.2.3, NLTK 3.9.1, scikit-learn 1.6.1, Matplotlib 3.10.0, Seaborn 0.13.2. Run all cells in order.
 
 ## 4. Results and Evidence
+
+[Task verification checklist](assessment-checklist.md) | [Results index](results/README.md) | [Visual evidence gallery](screenshots/README.md) | [Execution transcript](results/execution_transcript.txt)
 
 | Model | CV F1 | Test accuracy | Precision | Recall | F1 |
 |---|---:|---:|---:|---:|---:|

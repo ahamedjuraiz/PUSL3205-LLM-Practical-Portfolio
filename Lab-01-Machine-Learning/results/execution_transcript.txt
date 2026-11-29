@@ -1,0 +1,307 @@
+Lab 01 — Saved notebook execution transcript
+Source: original Colab execution commit ce93df38cb1ece5e877a24c8d3629a00bbd35d05
+Text extracted from saved cell outputs; chart PNGs are separately archived. Displayed tables may be rounded or truncated.
+
+============================================================
+1. Environment (execution 3)
+Python: 3.13.18 | OS: Linux
+numpy 2.4.6
+pandas 2.2.3
+nltk 3.9.1
+sklearn 1.6.1
+matplotlib 3.10.0
+seaborn 0.13.2
+
+
+============================================================
+2. Dataset loading (execution 4)
+Archive SHA-256: afc26626d710899948693e1a61405dce197f57ffa719fa1130d346b4cc095343
+Amazon: 1000 records, {0: 500, 1: 500}, 0 continuation lines joined
+IMDb: 1000 records, {0: 500, 1: 500}, 0 continuation lines joined
+Yelp: 1000 records, {1: 500, 0: 500}, 0 continuation lines joined
+Dataset shape: (3000, 3)
+Missing values:
+ sentence    0
+label       0
+source      0
+dtype: int64
+
+                                            sentence  label  source
+0  So there is no way for me to plug it in here i...      0  Amazon
+1                        Good case, Excellent value.      1  Amazon
+2                             Great for the jawbone.      1  Amazon
+3  Tied to charger for conversations lasting more...      0  Amazon
+4                                  The mic is great.      1  Amazon
+label   Negative  Positive
+source                    
+Amazon       500       500
+IMDb         500       500
+Yelp         500       500
+
+============================================================
+3. Text preprocessing (execution 5)
+                                               sentence  \
+1801                                Avoid at ALL costs!   
+1190  Garbo, who showed right off the bat that her t...   
+1817  You will leave the theater wanting to go out a...   
+251           O my gosh the best phone I have ever had.   
+2505                  I would not recommend this place.   
+1117  Then scene where they debated whether or not t...   
+1411                          Her role was played well.   
+2113                            Nice, spicy and tender.   
+408                 Plantronics Bluetooth Excelent Buy.   
+2579  As for the service: I'm a fan, because it's qu...   
+
+                                             clean_text  label  
+1801                                 avoid at all costs      0  
+1190  garbo who showed right off the bat that her ta...      1  
+1817  you will leave the theater wanting to go out a...      1  
+251            o my gosh the best phone i have ever had      1  
+2505                   i would not recommend this place      0  
+1117  then scene where they debated whether or not t...      0  
+1411                           her role was played well      1  
+2113                              nice spicy and tender      1  
+408                  plantronics bluetooth excelent buy      1  
+2579  as for the service i m a fan because it s quic...      1  
+Empty after cleaning: 0
+Rows with conflicting labels for the same cleaned text: 0
+Same-label duplicate rows removed: 30
+Usable examples: 2970
+
+
+============================================================
+4. Exploratory data analysis (execution 6)
+Negative examples
+
+      source                                           sentence  \
+254   Amazon                          poor quality and service.   
+876   Amazon  The speaker is of low quality so as making the...   
+2071    Yelp                              We'll never go again.   
+1074    IMDb                                 It was horrendous.   
+2903    Yelp                            We won't be going back.   
+
+                                             clean_text  
+254                            poor quality and service  
+876   the speaker is of low quality so as making the...  
+2071                               we ll never go again  
+1074                                  it was horrendous  
+2903                          we will not be going back  
+Positive examples
+
+      source                                           sentence  \
+2566    Yelp                 Great place fo take out or eat in.   
+1753    IMDb  Also the music by Mark Snow is possibly the be...   
+865   Amazon  It seems completely secure, both holding on to...   
+1105    IMDb                                         Brilliant!   
+857   Amazon  I received my headset in good time and was hap...   
+
+                                             clean_text  
+2566                  great place fo take out or eat in  
+1753  also the music by mark snow is possibly the be...  
+865   it seems completely secure both holding on to ...  
+1105                                          brilliant  
+857   i received my headset in good time and was hap...  
+            count       mean       std  min  25%   50%   75%   max
+sentiment                                                         
+Negative   1484.0  12.309299  7.785346  1.0  6.0  11.0  17.0  57.0
+Positive   1486.0  12.117766  8.408365  1.0  6.0  10.0  16.0  74.0
+<Figure size 1200x400 with 2 Axes>
+<Figure size 1200x500 with 2 Axes>
+
+============================================================
+5. Train/test split (execution 7)
+Training: 2376 | Test: 594
+
+       Train  Test
+label             
+0       1187   297
+1       1189   297
+
+============================================================
+6. Feature representations (execution 8)
+Bag-of-Words | Train: (2376, 4560) | Test: (594, 4560)
+Example vocabulary: ['10' '100' '11' '12' '13' '15' '15g' '15pm' '17' '18' '18th' '1928']
+
+       term  weight
+0      nice       1
+1     solid       1
+2  keyboard       1
+TF-IDF | Train: (2376, 4560) | Test: (594, 4560)
+Example vocabulary: ['10' '100' '11' '12' '13' '15' '15g' '15pm' '17' '18' '18th' '1928']
+
+       term    weight
+0      nice  0.452904
+1     solid  0.605140
+2  keyboard  0.654739
+
+============================================================
+7. Cross-validation (execution 9)
+                          model  cv_accuracy  cv_precision  cv_recall   cv_f1  \
+0           TF-IDF + Linear SVM       0.8220        0.8295     0.8116  0.8203   
+1  TF-IDF + Logistic Regression       0.8035        0.8019     0.8082  0.8046   
+2     BoW + Logistic Regression       0.8022        0.8026     0.8024  0.8024   
+3              BoW + Linear SVM       0.7988        0.8047     0.7906  0.7973   
+
+   cv_f1_std  
+0     0.0055  
+1     0.0102  
+2     0.0082  
+3     0.0079  
+Selected using training CV: TF-IDF + Linear SVM
+
+
+============================================================
+8. Held-out evaluation (execution 10)
+
+ BoW + Logistic Regression
+              precision    recall  f1-score   support
+
+    Negative       0.85      0.88      0.86       297
+    Positive       0.87      0.84      0.86       297
+
+    accuracy                           0.86       594
+   macro avg       0.86      0.86      0.86       594
+weighted avg       0.86      0.86      0.86       594
+
+
+ BoW + Linear SVM
+              precision    recall  f1-score   support
+
+    Negative       0.84      0.85      0.84       297
+    Positive       0.85      0.84      0.84       297
+
+    accuracy                           0.84       594
+   macro avg       0.84      0.84      0.84       594
+weighted avg       0.84      0.84      0.84       594
+
+
+ TF-IDF + Logistic Regression
+              precision    recall  f1-score   support
+
+    Negative       0.84      0.85      0.84       297
+    Positive       0.85      0.84      0.84       297
+
+    accuracy                           0.84       594
+   macro avg       0.84      0.84      0.84       594
+weighted avg       0.84      0.84      0.84       594
+
+
+ TF-IDF + Linear SVM
+              precision    recall  f1-score   support
+
+    Negative       0.86      0.87      0.86       297
+    Positive       0.86      0.86      0.86       297
+
+    accuracy                           0.86       594
+   macro avg       0.86      0.86      0.86       594
+weighted avg       0.86      0.86      0.86       594
+
+
+<Figure size 1000x800 with 4 Axes>
+                          model  accuracy  precision  recall      f1
+0             Majority baseline    0.5000     0.5000  1.0000  0.6667
+1     BoW + Logistic Regression    0.8586     0.8711  0.8418  0.8562
+2              BoW + Linear SVM    0.8434     0.8493  0.8350  0.8421
+3  TF-IDF + Logistic Regression    0.8418     0.8464  0.8350  0.8407
+4           TF-IDF + Linear SVM    0.8620     0.8644  0.8586  0.8615
+<Figure size 1200x500 with 1 Axes>
+Training-CV-selected model: TF-IDF + Linear SVM
+
+                 model  accuracy  precision  recall      f1
+4  TF-IDF + Linear SVM     0.862     0.8644  0.8586  0.8615
+
+============================================================
+9. New predictions (execution 11)
+                                            sentence    intended_sentiment  \
+0  The battery lasts all day and the screen looks...              Positive   
+1  My order arrived broken and customer support w...              Negative   
+2  I really enjoyed the meal and the staff were f...              Positive   
+3  The movie was boring and I regret buying the t...              Negative   
+4                I would not recommend this product.              Negative   
+5                    The service was not bad at all.              Positive   
+6  Great, another charger that stopped working af...  Sarcastic / negative   
+7   The food was excellent but the service was slow.                 Mixed   
+
+                                          clean_text  present_in_dataset  \
+0  the battery lasts all day and the screen looks...               False   
+1  my order arrived broken and customer support w...               False   
+2  i really enjoyed the meal and the staff were f...               False   
+3  the movie was boring and i regret buying the t...               False   
+4                 i would not recommend this product               False   
+5                     the service was not bad at all               False   
+6  great another charger that stopped working aft...               False   
+7    the food was excellent but the service was slow               False   
+
+  BoW + Logistic Regression BoW + Linear SVM TF-IDF + Logistic Regression  \
+0                  Positive         Positive                     Positive   
+1                  Negative         Negative                     Negative   
+2                  Positive         Positive                     Positive   
+3                  Negative         Negative                     Negative   
+4                  Negative         Negative                     Negative   
+5                  Negative         Negative                     Negative   
+6                  Positive         Positive                     Positive   
+7                  Negative         Negative                     Negative   
+
+  TF-IDF + Linear SVM  
+0            Positive  
+1            Negative  
+2            Positive  
+3            Negative  
+4            Negative  
+5            Negative  
+6            Positive  
+7            Negative  
+
+============================================================
+10. Error analysis (execution 12)
+Misclassified test examples: 82
+
+      source                                           sentence  \
+660   Amazon  Much less than the jawbone I was going to repl...   
+1769    IMDb  This film highlights the fundamental flaws of ...   
+2212    Yelp  The descriptions said "yum yum sauce" and anot...   
+2231    Yelp  We had 7 at our table and the service was pret...   
+1392    IMDb   Not too screamy not to masculine but just right.   
+531   Amazon  Small, sleek, impressive looking, practical se...   
+1233    IMDb                             The soundtrack sucked.   
+2812    Yelp  for 40 bucks a head, i really expect better food.   
+567   Amazon  I've had no trouble accessing the Internet, do...   
+1877    IMDb   This one just fails to create any real suspense.   
+1577    IMDb  Every element of this story was so over the to...   
+2602    Yelp  Any grandmother can make a roasted chicken bet...   
+2175    Yelp                             It is worth the drive.   
+1957    IMDb                  I keep watching it over and over.   
+1644    IMDb  Unless you're just out to visually "collect" a...   
+
+                                             clean_text sentiment predicted  
+660   much less than the jawbone i was going to repl...  Positive  Negative  
+1769  this film highlights the fundamental flaws of ...  Positive  Negative  
+2212  the descriptions said yum yum sauce and anothe...  Negative  Positive  
+2231  we had 7 at our table and the service was pret...  Positive  Negative  
+1392    not too screamy not to masculine but just right  Positive  Negative  
+531   small sleek impressive looking practical setup...  Positive  Negative  
+1233                              the soundtrack sucked  Negative  Positive  
+2812    for 40 bucks a head i really expect better food  Negative  Positive  
+567   i ve had no trouble accessing the internet dow...  Positive  Negative  
+1877    this one just fails to create any real suspense  Negative  Positive  
+1577  every element of this story was so over the to...  Negative  Positive  
+2602  any grandmother can make a roasted chicken bet...  Negative  Positive  
+2175                              it is worth the drive  Positive  Negative  
+1957                   i keep watching it over and over  Positive  Negative  
+1644  unless you re just out to visually collect all...  Negative  Positive  
+sentiment  Negative  Positive
+source                       
+Amazon            9        13
+IMDb             14        19
+Yelp             17        10
+Selected model: TF-IDF + Linear SVM
+
+                 model  accuracy  precision  recall      f1
+0    Majority baseline     0.500     0.5000  1.0000  0.6667
+4  TF-IDF + Linear SVM     0.862     0.8644  0.8586  0.8615
+
+============================================================
+11. Evidence export (execution 13)
+Evidence files: ['confusion_matrices.png', 'cross_validation.csv', 'eda.png', 'environment.txt', 'frequent_words.png', 'misclassified.csv', 'model_comparison.png', 'new_predictions.csv', 'test_metrics.csv']
+Archive: /content/lab01_results.zip
+
