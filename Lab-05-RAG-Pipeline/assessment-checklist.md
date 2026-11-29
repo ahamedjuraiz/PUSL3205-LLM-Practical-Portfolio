@@ -8,6 +8,6 @@
 | rag_pipeline.py | V1 false abstention recorded; V2 selected answerable and unknown smoke tests passed |
 | Streamlit chat | Implemented; execution pending |
 | Multiple PDFs and user upload | Implemented; execution pending |
-| Advanced assigned RAG | Group 1 files present locally; rank-bm25 0.2.2 installed; execution pending |
-| Evaluation and comparison | Baseline v1 10-question run verified; all 8 answerable questions falsely abstained. Group 1 comparison pending |
+| Advanced assigned RAG | Dense, BM25/RRF and CPU cross-encoder completed 20-question retrieval-only experiment |
+| Evaluation and comparison | Baseline v1 10-question run verified; all 8 answerable questions falsely abstained. Group 1 retrieval-only metrics recorded; full answer-generation comparison pending |
 | Architecture, technical report and live demo | Architecture and report draft prepared; results and live demo pending |

@@ -1,0 +1,168 @@
+{
+  "provenance": "Student-supplied PowerShell output, retrieval-only run. Aggregate metrics transcribed at full reported precision; original per-query JSON pending upload. No generation was measured.",
+  "index": {
+    "collection": "rag_d96ee0b7f287216b02d83b874879a162",
+    "signature": "d96ee0b7f287216b02d83b874879a1628d0d21dc57fd45a378f130ae1f0b0d3c",
+    "chunks": 24,
+    "embedding": "qwen3-embedding:0.6b",
+    "chunk_size": 900,
+    "overlap": 150,
+    "splitter": "recursive_v1",
+    "sources": [
+      "academic_handbook.pdf",
+      "finance_and_facilities.pdf",
+      "programme_catalogue.pdf",
+      "student_services.pdf"
+    ]
+  },
+  "retrieval_only": true,
+  "summary": [
+    {
+      "method": "dense",
+      "questions": 20,
+      "mean_page_recall_at_5": 1,
+      "mrr": 1,
+      "mean_retrieval_seconds": 0.2182386550008232,
+      "mean_total_seconds": null
+    },
+    {
+      "method": "hybrid",
+      "questions": 20,
+      "mean_page_recall_at_5": 0.9705882352941176,
+      "mrr": 1,
+      "mean_retrieval_seconds": 0.2147359550006513,
+      "mean_total_seconds": null
+    },
+    {
+      "method": "rerank",
+      "questions": 20,
+      "mean_page_recall_at_5": 1,
+      "mrr": 0.9235294117647058,
+      "mean_retrieval_seconds": 0.3485463799992431,
+      "mean_total_seconds": null
+    }
+  ],
+  "observed_recall_by_question": [
+    {
+      "id": "g1-01",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-02",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-03",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-04",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-05",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-06",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-07",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-08",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-09",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-10",
+      "dense": 1,
+      "hybrid": 0.5,
+      "rerank": 1
+    },
+    {
+      "id": "g1-11",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-12",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-13",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-14",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-15",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-16",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-17",
+      "dense": 1,
+      "hybrid": 1,
+      "rerank": 1
+    },
+    {
+      "id": "g1-18",
+      "dense": null,
+      "hybrid": null,
+      "rerank": null
+    },
+    {
+      "id": "g1-19",
+      "dense": null,
+      "hybrid": null,
+      "rerank": null
+    },
+    {
+      "id": "g1-20",
+      "dense": null,
+      "hybrid": null,
+      "rerank": null
+    }
+  ],
+  "notes": "Four PDFs, six pages each, 24 chunks. MiniLM weights downloaded and loaded; unauthenticated Hub and Windows symlink warnings were non-blocking. Answer correctness and end-to-end latency not measured. Single run with synthetic short corpus; dense baseline has ceiling recall and MRR. Hybrid loses one of two reference pages on g1-10; reranking restores recall but reduces aggregate MRR. Exact rank positions pending original JSON."
+}
