@@ -1,6 +1,6 @@
 # Lab 05 — RAG Architecture
 
-**Status:** Baseline v1 evaluated; V2 smoke tests passed; Group 1 retrieval-only experiment completed; full generation comparison pending.
+**Status:** Group 1 retrieval and generation comparison verified; UI/upload testing and final demonstration pending.
 
 ## 1. Laboratory session
 PUSL3205 — Large Language Models and Generative AI | Lab 05.
@@ -52,6 +52,18 @@ The ten-question [baseline v1 evaluation](results/baseline_evaluation_v1.json) r
 
 [Group 1 retrieval console summary](results/group1_retrieval_console_summary.json): The retrieval-only Group 1 run completed all 60 retrievals on 24 chunks. Dense: Recall@5 1.0000, MRR 1.0000, mean retrieval 0.218239 s; hybrid: 0.970588, 1.0000, 0.214736 s; rerank: 1.0000, 0.923529, 0.348546 s. Hybrid lost one reference page on g1-10 and reranking recovered it. Dense had ceiling recall and MRR; reranking added approximately 60% latency versus dense and reduced MRR. Small latency differences between dense and hybrid are not evidence of a reliable speed improvement. These are retrieval-only observations, not answer correctness or full-pipeline latency. Original detailed JSON remains pending; results are transcribed from student console output.
 
+### Full Group 1 evaluation
+
+| Method | Recall@5 | MRR | Weighted correctness | Abstention | Retrieval (s) | Total (s) |
+|---|---:|---:|---:|---:|---:|---:|
+| dense | 1.0000 | 1.0000 | 97.06% | 100% | 2.1656 | 16.9418 |
+| hybrid | 0.9706 | 1.0000 | 85.29% | 100% | 2.1619 | 18.0540 |
+| rerank | 1.0000 | 0.9235 | 97.06% | 100% | 2.2645 | 17.2007 |
+
+All 60 rows in each report were checked, and the original blank-review CSV matched the full JSON. Recall and MRR recomputed from ranked pages, all summary means reproduced within floating-point precision. Both runs returned identical ordered chunk IDs for all 60 pairs. Assistant reviewed correctness using predeclared 0/0.5/1 rubric: dense 16 full, 1 partial; hybrid 13 full, 3 partial, 1 wrong; rerank 16 full, 1 partial. Partial g1-05 across all methods: IT portal correct, physical helpdesk location omitted relative to reference. Hybrid g1-01 wrongly assigns DS102 despite correct rank-1 source, g1-10 correctly gives fee but cannot recover loan period due to missing reference page, g1-17 omits RE-08. Reranking recovers g1-10 but not beyond dense baseline. Rerank drops relevant IT page to rank 5 for g1-05 and DS499 page to rank 2 for g1-08. All nine unknown-question responses correctly abstain. Source-label omissions are tracked separately from factual correctness; no independent human reviewer. Dense baseline preferred for this small synthetic corpus: ties rerank on answer score and recall, has higher MRR, and lowest measured mean total latency. One run per method, no uncertainty estimates; timing differences not proof of reliable speed advantage. Retrieval-only timing is about 0.2–0.35 s vs about 2.2 s interleaved with generation; possible model residency/resource effects, not measured. No general superiority claim.
+
+[Full raw results](results/group1_comparison.json) · [Reviewed responses](results/group1_comparison_review.csv) · [Verification](results/group1_verification.md)
+
 ## 5. Observations
 The first local smoke test distinguishes correct retrieval from failed answer generation: DS201 was explicitly stated in S1, but the LLM claimed the documents lacked the answer. This is a false abstention, not a retrieval failure. Preserve this observation; assess more questions before attributing the cause or changing the generation prompt.
 
@@ -59,7 +71,7 @@ The first local smoke test distinguishes correct retrieval from failed answer ge
 To be reviewed after actual execution and group evaluation.
 
 ## Advanced group activity
-[Group 1 — Hybrid Retrieval and Reranking](advanced-rag/README.md). Compare A dense, B BM25 + dense + RRF, C hybrid + MiniLM reranking. Use four generated fictional PDFs (24 pages) and 20 questions, including 17 answerable and 3 unknown. Run the Group 1 instructions after baseline smoke test. No actual results or group demonstration claimed.
+[Group 1 — Hybrid Retrieval and Reranking](advanced-rag/README.md). Compare A dense, B BM25 + dense + RRF, C hybrid + MiniLM reranking. Use four generated fictional PDFs (24 pages) and 20 questions, including 17 answerable and 3 unknown. Run the Group 1 instructions after baseline smoke test. Actual comparative results above; group demonstration not confirmed.
 
 ## References
 - PUSL3205 Lab Sheet 5.

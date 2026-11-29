@@ -1,0 +1,3334 @@
+{
+  "index": {
+    "collection": "rag_d96ee0b7f287216b02d83b874879a162",
+    "signature": "d96ee0b7f287216b02d83b874879a1628d0d21dc57fd45a378f130ae1f0b0d3c",
+    "chunks": 24,
+    "embedding": "qwen3-embedding:0.6b",
+    "chunk_size": 900,
+    "overlap": 150,
+    "splitter": "recursive_v1",
+    "sources": [
+      "academic_handbook.pdf",
+      "finance_and_facilities.pdf",
+      "programme_catalogue.pdf",
+      "student_services.pdf"
+    ]
+  },
+  "llm": "llama3.2:3b",
+  "prompt_version": "v2-evidence-first",
+  "reranker": "cross-encoder/ms-marco-MiniLM-L2-v2",
+  "k": 5,
+  "dense_and_bm25_candidates_each": 15,
+  "rrf_constant": 60,
+  "rerank_limit": 20,
+  "retrieval_only": false,
+  "bm25_setup_seconds": 0.0028591000009328127,
+  "reranker_setup_seconds": 14.024616399998195,
+  "summary": [
+    {
+      "method": "dense",
+      "questions": 20,
+      "mean_page_recall_at_5": 1.0,
+      "mrr": 1.0,
+      "mean_retrieval_seconds": 2.165563500001008,
+      "mean_total_seconds": 16.941752145000645
+    },
+    {
+      "method": "hybrid",
+      "questions": 20,
+      "mean_page_recall_at_5": 0.9705882352941176,
+      "mrr": 1.0,
+      "mean_retrieval_seconds": 2.1618592399998304,
+      "mean_total_seconds": 18.054012415000397
+    },
+    {
+      "method": "rerank",
+      "questions": 20,
+      "mean_page_recall_at_5": 1.0,
+      "mrr": 0.9235294117647058,
+      "mean_retrieval_seconds": 2.264523114999247,
+      "mean_total_seconds": 17.200695929998254
+    }
+  ],
+  "rows": [
+    {
+      "id": "g1-01",
+      "question": "Which module must I pass before enrolling in DS301?",
+      "reference": "DS201 Statistical Learning",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 2
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "You must pass DS102 before enrolling in DS301, as stated in passage [S1].",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science prerequisites\n\n\nModule DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.\nDS302 Data Visualisation requires DS102. A student must complete the prerequisite before\nenrolment."
+        },
+        {
+          "label": "S2",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 2,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputing programme\n\n\nModule CS301 Distributed Systems requires CS201 Computer Networks. CS302\nCybersecurity requires CS202. Programme changes require approval from the programme\nleader."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 6,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nResearch ethics\n\n\nBefore collecting participant data, students must obtain approval from the Research Ethics\nCommittee. The student ethics application uses form RE-08."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        }
+      ],
+      "retrieval_seconds": 2.174186700001883,
+      "total_seconds": 18.797951100001228,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-01",
+      "question": "Which module must I pass before enrolling in DS301?",
+      "reference": "DS201 Statistical Learning",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 2
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "You must pass DS201 Statistical Learning before enrolling in DS301 Applied Predictive Modelling. [S1]",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science prerequisites\n\n\nModule DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.\nDS302 Data Visualisation requires DS102. A student must complete the prerequisite before\nenrolment."
+        },
+        {
+          "label": "S2",
+          "source": "programme_catalogue.pdf",
+          "page": 2,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputing programme\n\n\nModule CS301 Distributed Systems requires CS201 Computer Networks. CS302\nCybersecurity requires CS202. Programme changes require approval from the programme\nleader."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 3,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nBusiness programme\n\n\nModule BM301 Strategy requires BM201. The business placement BM399 is worth 20 credits.\nPlacement approval is handled by the Careers Office."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        }
+      ],
+      "retrieval_seconds": 2.186888900003396,
+      "total_seconds": 16.73234770000272,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-01",
+      "question": "Which module must I pass before enrolling in DS301?",
+      "reference": "DS201 Statistical Learning",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 2
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "To enroll in DS301 Applied Predictive Modelling, you must pass DS201 Statistical Learning. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science prerequisites\n\n\nModule DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.\nDS302 Data Visualisation requires DS102. A student must complete the prerequisite before\nenrolment."
+        },
+        {
+          "label": "S2",
+          "source": "programme_catalogue.pdf",
+          "page": 3,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nBusiness programme\n\n\nModule BM301 Strategy requires BM201. The business placement BM399 is worth 20 credits.\nPlacement approval is handled by the Careers Office."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 2,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputing programme\n\n\nModule CS301 Distributed Systems requires CS201 Computer Networks. CS302\nCybersecurity requires CS202. Programme changes require approval from the programme\nleader."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 6,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nResearch ethics\n\n\nBefore collecting participant data, students must obtain approval from the Research Ethics\nCommittee. The student ethics application uses form RE-08."
+        }
+      ],
+      "retrieval_seconds": 2.2686861000038334,
+      "total_seconds": 17.842238400000497,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-02",
+      "question": "What is the deadline for continuing students' autumn module registration?",
+      "reference": "16 January",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 1
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The deadline for continuing students' autumn module registration is 16 January. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S2",
+          "source": "programme_catalogue.pdf",
+          "page": 4,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nSummer registration\n\n\nSummer module registration opens on 5 June and closes on 16 June. Contact the Summer\nSchool coordinator. Summer registration is separate from autumn registration."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 5,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nShort courses\n\n\nThe continuing education certificate CE120 lasts six weeks. Registration for this certificate is\nhandled by the Continuing Education Office."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S5",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        }
+      ],
+      "retrieval_seconds": 2.261445800002548,
+      "total_seconds": 16.14078850000078,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-02",
+      "question": "What is the deadline for continuing students' autumn module registration?",
+      "reference": "16 January",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 1
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The deadline for continuing students' autumn module registration is 16 January, as stated in [S1] academic_handbook.pdf page 1.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S2",
+          "source": "programme_catalogue.pdf",
+          "page": 4,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nSummer registration\n\n\nSummer module registration opens on 5 June and closes on 16 June. Contact the Summer\nSchool coordinator. Summer registration is separate from autumn registration."
+        },
+        {
+          "label": "S3",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 5,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nShort courses\n\n\nThe continuing education certificate CE120 lasts six weeks. Registration for this certificate is\nhandled by the Continuing Education Office."
+        }
+      ],
+      "retrieval_seconds": 2.161907199995767,
+      "total_seconds": 15.751412199999322,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-02",
+      "question": "What is the deadline for continuing students' autumn module registration?",
+      "reference": "16 January",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 1
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The deadline for continuing students' autumn module registration is 16 January, as stated in [S1] academic_handbook.pdf page 1.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S2",
+          "source": "programme_catalogue.pdf",
+          "page": 4,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nSummer registration\n\n\nSummer module registration opens on 5 June and closes on 16 June. Contact the Summer\nSchool coordinator. Summer registration is separate from autumn registration."
+        },
+        {
+          "label": "S3",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        }
+      ],
+      "retrieval_seconds": 2.138936900002591,
+      "total_seconds": 11.953574600003776,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-03",
+      "question": "Which form must be used for academic appeals, and how much time is allowed?",
+      "reference": "AP-17; ten working days after results notification",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 5
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The form used for academic appeals is AP-17, and it must be submitted within ten working days of the results notification.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 5,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAcademic appeals\n\n\nAcademic appeals must be submitted using form AP-17 within ten working days of the results\nnotification. Academic appeals are not an alternative to routine feedback."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S3",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        }
+      ],
+      "retrieval_seconds": 2.175501899997471,
+      "total_seconds": 20.13174139999319,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-03",
+      "question": "Which form must be used for academic appeals, and how much time is allowed?",
+      "reference": "AP-17; ten working days after results notification",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 5
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The form used for academic appeals is AP-17, and it must be submitted within ten working days of the results notification. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 5,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAcademic appeals\n\n\nAcademic appeals must be submitted using form AP-17 within ten working days of the results\nnotification. Academic appeals are not an alternative to routine feedback."
+        },
+        {
+          "label": "S2",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 6,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nResearch ethics\n\n\nBefore collecting participant data, students must obtain approval from the Research Ethics\nCommittee. The student ethics application uses form RE-08."
+        }
+      ],
+      "retrieval_seconds": 2.259671799998614,
+      "total_seconds": 18.060837299999548,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-03",
+      "question": "Which form must be used for academic appeals, and how much time is allowed?",
+      "reference": "AP-17; ten working days after results notification",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 5
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The form used for academic appeals is AP-17, and it must be submitted within 10 working days of the results notification.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 5,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAcademic appeals\n\n\nAcademic appeals must be submitted using form AP-17 within ten working days of the results\nnotification. Academic appeals are not an alternative to routine feedback."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S3",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S5",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        }
+      ],
+      "retrieval_seconds": 2.178447500002221,
+      "total_seconds": 14.339515300001949,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-04",
+      "question": "What is the procedure if I need extra time on coursework?",
+      "reference": "Submit EXT-04 before the original deadline",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 3
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The procedure for requesting extra time on coursework is to submit an extension request before the original deadline using form EXT-04. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S3",
+          "source": "finance_and_facilities.pdf",
+          "page": 6,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nTransport\n\n\nThe campus shuttle leaves the main entrance every 40 minutes on teaching days. The last\ndeparture is at 6 PM."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 5,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nShort courses\n\n\nThe continuing education certificate CE120 lasts six weeks. Registration for this certificate is\nhandled by the Continuing Education Office."
+        }
+      ],
+      "retrieval_seconds": 2.1658446000001277,
+      "total_seconds": 23.273886400005722,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-04",
+      "question": "What is the procedure if I need extra time on coursework?",
+      "reference": "Submit EXT-04 before the original deadline",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 3
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The procedure for requesting extra time on coursework is to submit an extension request before the original deadline using form EXT-04. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S2",
+          "source": "student_services.pdf",
+          "page": 3,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nWellbeing\n\n\nStudent wellbeing appointments are offered on weekdays. Book through the Student Services\nportal. The counselling room is in Building C, room 112."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S4",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 5,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAcademic appeals\n\n\nAcademic appeals must be submitted using form AP-17 within ten working days of the results\nnotification. Academic appeals are not an alternative to routine feedback."
+        }
+      ],
+      "retrieval_seconds": 2.276029099994048,
+      "total_seconds": 17.78173479999532,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-04",
+      "question": "What is the procedure if I need extra time on coursework?",
+      "reference": "Submit EXT-04 before the original deadline",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 3
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The procedure for requesting extra time on coursework is to submit an extension request before the original deadline using form EXT-04. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S2",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 5,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAcademic appeals\n\n\nAcademic appeals must be submitted using form AP-17 within ten working days of the results\nnotification. Academic appeals are not an alternative to routine feedback."
+        },
+        {
+          "label": "S5",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        }
+      ],
+      "retrieval_seconds": 2.168722800000978,
+      "total_seconds": 17.339114499998686,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-05",
+      "question": "Where do I go if I cannot sign into my student account?",
+      "reference": "IT helpdesk, Building B room 204; IT service portal",
+      "support": [
+        {
+          "source": "student_services.pdf",
+          "page": 2
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "You can report account access problems using the IT service portal. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "student_services.pdf",
+          "page": 2,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nIT support\n\n\nThe IT helpdesk is in Building B, room 204. Report account access problems using the IT\nservice portal. Requests for password resets are handled by IT support."
+        },
+        {
+          "label": "S2",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S3",
+          "source": "student_services.pdf",
+          "page": 3,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nWellbeing\n\n\nStudent wellbeing appointments are offered on weekdays. Book through the Student Services\nportal. The counselling room is in Building C, room 112."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 6,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nResearch ethics\n\n\nBefore collecting participant data, students must obtain approval from the Research Ethics\nCommittee. The student ethics application uses form RE-08."
+        }
+      ],
+      "retrieval_seconds": 2.1557625999994343,
+      "total_seconds": 17.62318260000029,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-05",
+      "question": "Where do I go if I cannot sign into my student account?",
+      "reference": "IT helpdesk, Building B room 204; IT service portal",
+      "support": [
+        {
+          "source": "student_services.pdf",
+          "page": 2
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "You can report account access problems using the IT service portal. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "student_services.pdf",
+          "page": 2,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nIT support\n\n\nThe IT helpdesk is in Building B, room 204. Report account access problems using the IT\nservice portal. Requests for password resets are handled by IT support."
+        },
+        {
+          "label": "S2",
+          "source": "student_services.pdf",
+          "page": 3,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nWellbeing\n\n\nStudent wellbeing appointments are offered on weekdays. Book through the Student Services\nportal. The counselling room is in Building C, room 112."
+        },
+        {
+          "label": "S3",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S4",
+          "source": "finance_and_facilities.pdf",
+          "page": 4,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nEquipment loans\n\n\nStudents may borrow a laptop from Equipment Services for up to seven days. The equipment\ncollection desk is in Building D, room 105."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        }
+      ],
+      "retrieval_seconds": 2.154709399997955,
+      "total_seconds": 16.092359100002795,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-05",
+      "question": "Where do I go if I cannot sign into my student account?",
+      "reference": "IT helpdesk, Building B room 204; IT service portal",
+      "support": [
+        {
+          "source": "student_services.pdf",
+          "page": 2
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "You can report account access problems using the IT service portal. (S5)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 6,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nResearch ethics\n\n\nBefore collecting participant data, students must obtain approval from the Research Ethics\nCommittee. The student ethics application uses form RE-08."
+        },
+        {
+          "label": "S3",
+          "source": "student_services.pdf",
+          "page": 3,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nWellbeing\n\n\nStudent wellbeing appointments are offered on weekdays. Book through the Student Services\nportal. The counselling room is in Building C, room 112."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S5",
+          "source": "student_services.pdf",
+          "page": 2,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nIT support\n\n\nThe IT helpdesk is in Building B, room 204. Report account access problems using the IT\nservice portal. Requests for password resets are handled by IT support."
+        }
+      ],
+      "retrieval_seconds": 2.2330949999959557,
+      "total_seconds": 17.886393199994927,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 0.2
+    },
+    {
+      "id": "g1-06",
+      "question": "How long is a student allowed to keep a borrowed laptop?",
+      "reference": "Up to seven days",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 4
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "A student is allowed to keep a borrowed laptop for up to seven days. [S1]",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 4,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nEquipment loans\n\n\nStudents may borrow a laptop from Equipment Services for up to seven days. The equipment\ncollection desk is in Building D, room 105."
+        },
+        {
+          "label": "S2",
+          "source": "student_services.pdf",
+          "page": 1,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nLibrary access\n\n\nThe main library opens Monday to Friday from 8 AM to 8 PM. Students may borrow six books\nfor 14 days. Renew books using the library portal."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S5",
+          "source": "finance_and_facilities.pdf",
+          "page": 3,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputer laboratories\n\n\nLab C3 has 24 desktop computers. The computer laboratory is available from 9 AM to 5 PM on\nteaching days. Reserve a machine through the lab booking system."
+        }
+      ],
+      "retrieval_seconds": 2.170655900001293,
+      "total_seconds": 16.89524900000106,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-06",
+      "question": "How long is a student allowed to keep a borrowed laptop?",
+      "reference": "Up to seven days",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 4
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "A student is allowed to keep a borrowed laptop for up to seven days. [S1]",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 4,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nEquipment loans\n\n\nStudents may borrow a laptop from Equipment Services for up to seven days. The equipment\ncollection desk is in Building D, room 105."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S3",
+          "source": "finance_and_facilities.pdf",
+          "page": 3,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputer laboratories\n\n\nLab C3 has 24 desktop computers. The computer laboratory is available from 9 AM to 5 PM on\nteaching days. Reserve a machine through the lab booking system."
+        },
+        {
+          "label": "S4",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S5",
+          "source": "student_services.pdf",
+          "page": 1,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nLibrary access\n\n\nThe main library opens Monday to Friday from 8 AM to 8 PM. Students may borrow six books\nfor 14 days. Renew books using the library portal."
+        }
+      ],
+      "retrieval_seconds": 2.143181799998274,
+      "total_seconds": 16.519642999999633,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-06",
+      "question": "How long is a student allowed to keep a borrowed laptop?",
+      "reference": "Up to seven days",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 4
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "A student is allowed to keep a borrowed laptop for up to seven days. [S1]",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 4,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nEquipment loans\n\n\nStudents may borrow a laptop from Equipment Services for up to seven days. The equipment\ncollection desk is in Building D, room 105."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 5,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nShort courses\n\n\nThe continuing education certificate CE120 lasts six weeks. Registration for this certificate is\nhandled by the Continuing Education Office."
+        },
+        {
+          "label": "S4",
+          "source": "student_services.pdf",
+          "page": 1,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nLibrary access\n\n\nThe main library opens Monday to Friday from 8 AM to 8 PM. Students may borrow six books\nfor 14 days. Renew books using the library portal."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        }
+      ],
+      "retrieval_seconds": 2.250376199997845,
+      "total_seconds": 15.02580539999326,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-07",
+      "question": "What does it cost to print a colour page?",
+      "reference": "LKR 25 per page",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 5
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "According to passage [S1] finance_and_facilities.pdf page 5, colour printing costs LKR 25 per page.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 5,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nPrinting\n\n\nBlack-and-white printing costs LKR 8 per page. Colour printing costs LKR 25 per page. Add\nprinting credit through the campus payment portal."
+        },
+        {
+          "label": "S2",
+          "source": "student_services.pdf",
+          "page": 2,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nIT support\n\n\nThe IT helpdesk is in Building B, room 204. Report account access problems using the IT\nservice portal. Requests for password resets are handled by IT support."
+        },
+        {
+          "label": "S3",
+          "source": "finance_and_facilities.pdf",
+          "page": 3,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputer laboratories\n\n\nLab C3 has 24 desktop computers. The computer laboratory is available from 9 AM to 5 PM on\nteaching days. Reserve a machine through the lab booking system."
+        },
+        {
+          "label": "S4",
+          "source": "finance_and_facilities.pdf",
+          "page": 4,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nEquipment loans\n\n\nStudents may borrow a laptop from Equipment Services for up to seven days. The equipment\ncollection desk is in Building D, room 105."
+        },
+        {
+          "label": "S5",
+          "source": "finance_and_facilities.pdf",
+          "page": 2,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nLibrary charges\n\n\nOverdue library books incur a fictional charge of LKR 20 per book per day. Replacement\ncharges for lost books are determined by the Library Office."
+        }
+      ],
+      "retrieval_seconds": 2.1399894999995013,
+      "total_seconds": 19.206475099999807,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-07",
+      "question": "What does it cost to print a colour page?",
+      "reference": "LKR 25 per page",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 5
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "Colour printing costs LKR 25 per page. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 5,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nPrinting\n\n\nBlack-and-white printing costs LKR 8 per page. Colour printing costs LKR 25 per page. Add\nprinting credit through the campus payment portal."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 4,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nSummer registration\n\n\nSummer module registration opens on 5 June and closes on 16 June. Contact the Summer\nSchool coordinator. Summer registration is separate from autumn registration."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 5,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nShort courses\n\n\nThe continuing education certificate CE120 lasts six weeks. Registration for this certificate is\nhandled by the Continuing Education Office."
+        }
+      ],
+      "retrieval_seconds": 2.241618899999594,
+      "total_seconds": 17.898360600003798,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-07",
+      "question": "What does it cost to print a colour page?",
+      "reference": "LKR 25 per page",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 5
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "Colour printing costs LKR 25 per page. [S1]",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 5,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nPrinting\n\n\nBlack-and-white printing costs LKR 8 per page. Colour printing costs LKR 25 per page. Add\nprinting credit through the campus payment portal."
+        },
+        {
+          "label": "S2",
+          "source": "finance_and_facilities.pdf",
+          "page": 2,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nLibrary charges\n\n\nOverdue library books incur a fictional charge of LKR 20 per book per day. Replacement\ncharges for lost books are determined by the Library Office."
+        },
+        {
+          "label": "S3",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S4",
+          "source": "finance_and_facilities.pdf",
+          "page": 3,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputer laboratories\n\n\nLab C3 has 24 desktop computers. The computer laboratory is available from 9 AM to 5 PM on\nteaching days. Reserve a machine through the lab booking system."
+        },
+        {
+          "label": "S5",
+          "source": "student_services.pdf",
+          "page": 3,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nWellbeing\n\n\nStudent wellbeing appointments are offered on weekdays. Book through the Student Services\nportal. The counselling room is in Building C, room 112."
+        }
+      ],
+      "retrieval_seconds": 2.1655385000049137,
+      "total_seconds": 15.932643899999675,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-08",
+      "question": "Which modules are prerequisites for DS499?",
+      "reference": "DS301 and DS310",
+      "support": [
+        {
+          "source": "programme_catalogue.pdf",
+          "page": 1
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The prerequisites for DS499 (BSc Data Science capstone DS499) are DS301 (Applied Predictive Modelling) and DS310 (Research Methods).",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science prerequisites\n\n\nModule DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.\nDS302 Data Visualisation requires DS102. A student must complete the prerequisite before\nenrolment."
+        },
+        {
+          "label": "S3",
+          "source": "student_services.pdf",
+          "page": 2,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nIT support\n\n\nThe IT helpdesk is in Building B, room 204. Report account access problems using the IT\nservice portal. Requests for password resets are handled by IT support."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 5,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nShort courses\n\n\nThe continuing education certificate CE120 lasts six weeks. Registration for this certificate is\nhandled by the Continuing Education Office."
+        }
+      ],
+      "retrieval_seconds": 2.144265800001449,
+      "total_seconds": 21.20090530000016,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-08",
+      "question": "Which modules are prerequisites for DS499?",
+      "reference": "DS301 and DS310",
+      "support": [
+        {
+          "source": "programme_catalogue.pdf",
+          "page": 1
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The modules DS301 and DS310 are prerequisites for DS499. (S2)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science prerequisites\n\n\nModule DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.\nDS302 Data Visualisation requires DS102. A student must complete the prerequisite before\nenrolment."
+        },
+        {
+          "label": "S2",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 3,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nBusiness programme\n\n\nModule BM301 Strategy requires BM201. The business placement BM399 is worth 20 credits.\nPlacement approval is handled by the Careers Office."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 2,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputing programme\n\n\nModule CS301 Distributed Systems requires CS201 Computer Networks. CS302\nCybersecurity requires CS202. Programme changes require approval from the programme\nleader."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        }
+      ],
+      "retrieval_seconds": 2.32656919999863,
+      "total_seconds": 16.781644799993956,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "id": "g1-08",
+      "question": "Which modules are prerequisites for DS499?",
+      "reference": "DS301 and DS310",
+      "support": [
+        {
+          "source": "programme_catalogue.pdf",
+          "page": 1
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The prerequisites for DS499 (BSc Data Science capstone DS499) are DS301 (Applied Predictive Modelling) and DS310 (Research Methods).",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science prerequisites\n\n\nModule DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.\nDS302 Data Visualisation requires DS102. A student must complete the prerequisite before\nenrolment."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 2,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputing programme\n\n\nModule CS301 Distributed Systems requires CS201 Computer Networks. CS302\nCybersecurity requires CS202. Programme changes require approval from the programme\nleader."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 3,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nBusiness programme\n\n\nModule BM301 Strategy requires BM201. The business placement BM399 is worth 20 credits.\nPlacement approval is handled by the Careers Office."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        }
+      ],
+      "retrieval_seconds": 2.142406500002835,
+      "total_seconds": 18.007478999999876,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-09",
+      "question": "How many credits are allocated to DS499, and what module must I pass before DS301?",
+      "reference": "30 credits; DS201 Statistical Learning",
+      "support": [
+        {
+          "source": "programme_catalogue.pdf",
+          "page": 1
+        },
+        {
+          "source": "academic_handbook.pdf",
+          "page": 2
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "DS499 is worth 30 credits. \n\nThe module DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science prerequisites\n\n\nModule DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.\nDS302 Data Visualisation requires DS102. A student must complete the prerequisite before\nenrolment."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 3,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nBusiness programme\n\n\nModule BM301 Strategy requires BM201. The business placement BM399 is worth 20 credits.\nPlacement approval is handled by the Careers Office."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        }
+      ],
+      "retrieval_seconds": 2.2397595000002184,
+      "total_seconds": 17.86387430000468,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-09",
+      "question": "How many credits are allocated to DS499, and what module must I pass before DS301?",
+      "reference": "30 credits; DS201 Statistical Learning",
+      "support": [
+        {
+          "source": "programme_catalogue.pdf",
+          "page": 1
+        },
+        {
+          "source": "academic_handbook.pdf",
+          "page": 2
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The BSc Data Science capstone DS499 is worth 30 credits. \n\nDS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science prerequisites\n\n\nModule DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.\nDS302 Data Visualisation requires DS102. A student must complete the prerequisite before\nenrolment."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 3,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nBusiness programme\n\n\nModule BM301 Strategy requires BM201. The business placement BM399 is worth 20 credits.\nPlacement approval is handled by the Careers Office."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 2,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputing programme\n\n\nModule CS301 Distributed Systems requires CS201 Computer Networks. CS302\nCybersecurity requires CS202. Programme changes require approval from the programme\nleader."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        }
+      ],
+      "retrieval_seconds": 2.394982899997558,
+      "total_seconds": 17.0237621999986,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-09",
+      "question": "How many credits are allocated to DS499, and what module must I pass before DS301?",
+      "reference": "30 credits; DS201 Statistical Learning",
+      "support": [
+        {
+          "source": "programme_catalogue.pdf",
+          "page": 1
+        },
+        {
+          "source": "academic_handbook.pdf",
+          "page": 2
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The BSc Data Science capstone DS499 is worth 30 credits. \n\nThe module DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science prerequisites\n\n\nModule DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.\nDS302 Data Visualisation requires DS102. A student must complete the prerequisite before\nenrolment."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 3,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nBusiness programme\n\n\nModule BM301 Strategy requires BM201. The business placement BM399 is worth 20 credits.\nPlacement approval is handled by the Careers Office."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 2,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputing programme\n\n\nModule CS301 Distributed Systems requires CS201 Computer Networks. CS302\nCybersecurity requires CS202. Programme changes require approval from the programme\nleader."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        }
+      ],
+      "retrieval_seconds": 2.233925900000031,
+      "total_seconds": 9.116707000001043,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-10",
+      "question": "What is the daily fee for an overdue book, and what is the normal loan period?",
+      "reference": "LKR 20 per book per day; 14 days",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 2
+        },
+        {
+          "source": "student_services.pdf",
+          "page": 1
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The daily fee for an overdue book is LKR 20 per book per day, as stated in [S1] finance_and_facilities.pdf page 2.\n\nThe normal loan period is not explicitly stated in the passages. The passages mention the loan period for equipment, which is up to seven days, but this is for laptops, not books.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 2,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nLibrary charges\n\n\nOverdue library books incur a fictional charge of LKR 20 per book per day. Replacement\ncharges for lost books are determined by the Library Office."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S4",
+          "source": "finance_and_facilities.pdf",
+          "page": 4,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nEquipment loans\n\n\nStudents may borrow a laptop from Equipment Services for up to seven days. The equipment\ncollection desk is in Building D, room 105."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        }
+      ],
+      "retrieval_seconds": 2.183422400004929,
+      "total_seconds": 26.443153100000927,
+      "page_recall_at_5": 0.5,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-10",
+      "question": "What is the daily fee for an overdue book, and what is the normal loan period?",
+      "reference": "LKR 20 per book per day; 14 days",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 2
+        },
+        {
+          "source": "student_services.pdf",
+          "page": 1
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The daily fee for an overdue book is LKR 20 per book per day, as stated in [S1] finance_and_facilities.pdf page 2.\n\nThe normal loan period is 14 days, as stated in [S2] student_services.pdf page 1.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 2,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nLibrary charges\n\n\nOverdue library books incur a fictional charge of LKR 20 per book per day. Replacement\ncharges for lost books are determined by the Library Office."
+        },
+        {
+          "label": "S2",
+          "source": "student_services.pdf",
+          "page": 1,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nLibrary access\n\n\nThe main library opens Monday to Friday from 8 AM to 8 PM. Students may borrow six books\nfor 14 days. Renew books using the library portal."
+        },
+        {
+          "label": "S3",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S4",
+          "source": "finance_and_facilities.pdf",
+          "page": 4,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nEquipment loans\n\n\nStudents may borrow a laptop from Equipment Services for up to seven days. The equipment\ncollection desk is in Building D, room 105."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        }
+      ],
+      "retrieval_seconds": 2.196479600002931,
+      "total_seconds": 22.287005200007115,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-10",
+      "question": "What is the daily fee for an overdue book, and what is the normal loan period?",
+      "reference": "LKR 20 per book per day; 14 days",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 2
+        },
+        {
+          "source": "student_services.pdf",
+          "page": 1
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The daily fee for an overdue book is LKR 20 per book per day, as stated in [S1] finance_and_facilities.pdf page 2.\n\nThe normal loan period for books is 14 days, as stated in [S3] student_services.pdf page 1.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 2,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nLibrary charges\n\n\nOverdue library books incur a fictional charge of LKR 20 per book per day. Replacement\ncharges for lost books are determined by the Library Office."
+        },
+        {
+          "label": "S2",
+          "source": "finance_and_facilities.pdf",
+          "page": 4,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nEquipment loans\n\n\nStudents may borrow a laptop from Equipment Services for up to seven days. The equipment\ncollection desk is in Building D, room 105."
+        },
+        {
+          "label": "S3",
+          "source": "student_services.pdf",
+          "page": 1,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nLibrary access\n\n\nThe main library opens Monday to Friday from 8 AM to 8 PM. Students may borrow six books\nfor 14 days. Renew books using the library portal."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        }
+      ],
+      "retrieval_seconds": 2.2754714000038803,
+      "total_seconds": 22.163470600004075,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-11",
+      "question": "When does summer registration finish?",
+      "reference": "16 June",
+      "support": [
+        {
+          "source": "programme_catalogue.pdf",
+          "page": 4
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "Summer registration closes on 16 June. [S1]",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "programme_catalogue.pdf",
+          "page": 4,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nSummer registration\n\n\nSummer module registration opens on 5 June and closes on 16 June. Contact the Summer\nSchool coordinator. Summer registration is separate from autumn registration."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S3",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        }
+      ],
+      "retrieval_seconds": 2.1059154000031413,
+      "total_seconds": 17.785376200001338,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-11",
+      "question": "When does summer registration finish?",
+      "reference": "16 June",
+      "support": [
+        {
+          "source": "programme_catalogue.pdf",
+          "page": 4
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "Summer registration closes on 16 June. [S1]",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "programme_catalogue.pdf",
+          "page": 4,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nSummer registration\n\n\nSummer module registration opens on 5 June and closes on 16 June. Contact the Summer\nSchool coordinator. Summer registration is separate from autumn registration."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 5,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nShort courses\n\n\nThe continuing education certificate CE120 lasts six weeks. Registration for this certificate is\nhandled by the Continuing Education Office."
+        },
+        {
+          "label": "S4",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        }
+      ],
+      "retrieval_seconds": 2.110746400001517,
+      "total_seconds": 13.00442770000518,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-11",
+      "question": "When does summer registration finish?",
+      "reference": "16 June",
+      "support": [
+        {
+          "source": "programme_catalogue.pdf",
+          "page": 4
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "Summer registration closes on 16 June. [S1]",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "programme_catalogue.pdf",
+          "page": 4,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nSummer registration\n\n\nSummer module registration opens on 5 June and closes on 16 June. Contact the Summer\nSchool coordinator. Summer registration is separate from autumn registration."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 5,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nShort courses\n\n\nThe continuing education certificate CE120 lasts six weeks. Registration for this certificate is\nhandled by the Continuing Education Office."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        }
+      ],
+      "retrieval_seconds": 2.1920113999949535,
+      "total_seconds": 12.403209899996,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-12",
+      "question": "What is form EXD-02 for?",
+      "reference": "Examination deferrals",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 4
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "Form EXD-02 is used for examination deferrals, as stated in passage [S1] academic_handbook.pdf page 4.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 6,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nResearch ethics\n\n\nBefore collecting participant data, students must obtain approval from the Research Ethics\nCommittee. The student ethics application uses form RE-08."
+        },
+        {
+          "label": "S4",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 5,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAcademic appeals\n\n\nAcademic appeals must be submitted using form AP-17 within ten working days of the results\nnotification. Academic appeals are not an alternative to routine feedback."
+        }
+      ],
+      "retrieval_seconds": 2.229885999993712,
+      "total_seconds": 19.529836899993825,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-12",
+      "question": "What is form EXD-02 for?",
+      "reference": "Examination deferrals",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 4
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "Form EXD-02 is used for examination deferrals, as stated in passage [S1] academic_handbook.pdf page 4.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S2",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S3",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 5,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nShort courses\n\n\nThe continuing education certificate CE120 lasts six weeks. Registration for this certificate is\nhandled by the Continuing Education Office."
+        },
+        {
+          "label": "S5",
+          "source": "student_services.pdf",
+          "page": 2,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nIT support\n\n\nThe IT helpdesk is in Building B, room 204. Report account access problems using the IT\nservice portal. Requests for password resets are handled by IT support."
+        }
+      ],
+      "retrieval_seconds": 2.140250999997079,
+      "total_seconds": 17.211621099995682,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-12",
+      "question": "What is form EXD-02 for?",
+      "reference": "Examination deferrals",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 4
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "Form EXD-02 is used for examination deferrals, as stated in passage [S1] academic_handbook.pdf page 4.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S2",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S3",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 5,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nShort courses\n\n\nThe continuing education certificate CE120 lasts six weeks. Registration for this certificate is\nhandled by the Continuing Education Office."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        }
+      ],
+      "retrieval_seconds": 2.145657900000515,
+      "total_seconds": 11.924238300001889,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-13",
+      "question": "How early should I request assessment accessibility adjustments?",
+      "reference": "At least 15 working days before the assessment",
+      "support": [
+        {
+          "source": "student_services.pdf",
+          "page": 4
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "You should request assessment accessibility adjustments at least 15 working days before the relevant assessment. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 5,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAcademic appeals\n\n\nAcademic appeals must be submitted using form AP-17 within ten working days of the results\nnotification. Academic appeals are not an alternative to routine feedback."
+        },
+        {
+          "label": "S5",
+          "source": "student_services.pdf",
+          "page": 2,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nIT support\n\n\nThe IT helpdesk is in Building B, room 204. Report account access problems using the IT\nservice portal. Requests for password resets are handled by IT support."
+        }
+      ],
+      "retrieval_seconds": 2.1483311999982106,
+      "total_seconds": 19.50224270000035,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-13",
+      "question": "How early should I request assessment accessibility adjustments?",
+      "reference": "At least 15 working days before the assessment",
+      "support": [
+        {
+          "source": "student_services.pdf",
+          "page": 4
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "You should request assessment accessibility adjustments at least 15 working days before the relevant assessment. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 5,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAcademic appeals\n\n\nAcademic appeals must be submitted using form AP-17 within ten working days of the results\nnotification. Academic appeals are not an alternative to routine feedback."
+        }
+      ],
+      "retrieval_seconds": 2.131937199999811,
+      "total_seconds": 13.015168500001892,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-13",
+      "question": "How early should I request assessment accessibility adjustments?",
+      "reference": "At least 15 working days before the assessment",
+      "support": [
+        {
+          "source": "student_services.pdf",
+          "page": 4
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "You should request assessment accessibility adjustments at least 15 working days before the relevant assessment. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S4",
+          "source": "finance_and_facilities.pdf",
+          "page": 6,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nTransport\n\n\nThe campus shuttle leaves the main entrance every 40 minutes on teaching days. The last\ndeparture is at 6 PM."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        }
+      ],
+      "retrieval_seconds": 2.1776264000000083,
+      "total_seconds": 13.105875100001867,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-14",
+      "question": "Which form is required for a tuition payment plan?",
+      "reference": "FIN-09",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 1
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The form required for a tuition payment plan is FIN-09. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S2",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S4",
+          "source": "finance_and_facilities.pdf",
+          "page": 5,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nPrinting\n\n\nBlack-and-white printing costs LKR 8 per page. Colour printing costs LKR 25 per page. Add\nprinting credit through the campus payment portal."
+        },
+        {
+          "label": "S5",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        }
+      ],
+      "retrieval_seconds": 2.1852842000007513,
+      "total_seconds": 19.02863300000172,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-14",
+      "question": "Which form is required for a tuition payment plan?",
+      "reference": "FIN-09",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 1
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The form required for a tuition payment plan is FIN-09. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S2",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 6,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nResearch ethics\n\n\nBefore collecting participant data, students must obtain approval from the Research Ethics\nCommittee. The student ethics application uses form RE-08."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        }
+      ],
+      "retrieval_seconds": 2.30104470000515,
+      "total_seconds": 22.18568850000156,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-14",
+      "question": "Which form is required for a tuition payment plan?",
+      "reference": "FIN-09",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 1
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The form required for a tuition payment plan is FIN-09. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S2",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 3,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nBusiness programme\n\n\nModule BM301 Strategy requires BM201. The business placement BM399 is worth 20 credits.\nPlacement approval is handled by the Careers Office."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 5,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAcademic appeals\n\n\nAcademic appeals must be submitted using form AP-17 within ten working days of the results\nnotification. Academic appeals are not an alternative to routine feedback."
+        }
+      ],
+      "retrieval_seconds": 2.1309197999944445,
+      "total_seconds": 17.349535800000012,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-15",
+      "question": "Which module is required before CS301?",
+      "reference": "CS201 Computer Networks",
+      "support": [
+        {
+          "source": "programme_catalogue.pdf",
+          "page": 2
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "CS201 Computer Networks is required before CS301 Distributed Systems. [S1]",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "programme_catalogue.pdf",
+          "page": 2,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputing programme\n\n\nModule CS301 Distributed Systems requires CS201 Computer Networks. CS302\nCybersecurity requires CS202. Programme changes require approval from the programme\nleader."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science prerequisites\n\n\nModule DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.\nDS302 Data Visualisation requires DS102. A student must complete the prerequisite before\nenrolment."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 3,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nBusiness programme\n\n\nModule BM301 Strategy requires BM201. The business placement BM399 is worth 20 credits.\nPlacement approval is handled by the Careers Office."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        }
+      ],
+      "retrieval_seconds": 2.2641874000037205,
+      "total_seconds": 22.59440529999847,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-15",
+      "question": "Which module is required before CS301?",
+      "reference": "CS201 Computer Networks",
+      "support": [
+        {
+          "source": "programme_catalogue.pdf",
+          "page": 2
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "CS201 Computer Networks is required before CS301 Distributed Systems. [S1]",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "programme_catalogue.pdf",
+          "page": 2,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputing programme\n\n\nModule CS301 Distributed Systems requires CS201 Computer Networks. CS302\nCybersecurity requires CS202. Programme changes require approval from the programme\nleader."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science prerequisites\n\n\nModule DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.\nDS302 Data Visualisation requires DS102. A student must complete the prerequisite before\nenrolment."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 3,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nBusiness programme\n\n\nModule BM301 Strategy requires BM201. The business placement BM399 is worth 20 credits.\nPlacement approval is handled by the Careers Office."
+        },
+        {
+          "label": "S4",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        }
+      ],
+      "retrieval_seconds": 2.219529499998316,
+      "total_seconds": 18.011350500004482,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-15",
+      "question": "Which module is required before CS301?",
+      "reference": "CS201 Computer Networks",
+      "support": [
+        {
+          "source": "programme_catalogue.pdf",
+          "page": 2
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "CS201 Computer Networks is required before CS301 Distributed Systems. [S1]",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "programme_catalogue.pdf",
+          "page": 2,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputing programme\n\n\nModule CS301 Distributed Systems requires CS201 Computer Networks. CS302\nCybersecurity requires CS202. Programme changes require approval from the programme\nleader."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science prerequisites\n\n\nModule DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.\nDS302 Data Visualisation requires DS102. A student must complete the prerequisite before\nenrolment."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 3,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nBusiness programme\n\n\nModule BM301 Strategy requires BM201. The business placement BM399 is worth 20 credits.\nPlacement approval is handled by the Careers Office."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        }
+      ],
+      "retrieval_seconds": 2.297008499997901,
+      "total_seconds": 15.867052499997953,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-16",
+      "question": "How often does the campus bus leave and when is the final departure?",
+      "reference": "Every 40 minutes on teaching days; 6 PM",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 6
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The campus shuttle leaves the main entrance every 40 minutes on teaching days, with the final departure at 6 PM. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 6,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nTransport\n\n\nThe campus shuttle leaves the main entrance every 40 minutes on teaching days. The last\ndeparture is at 6 PM."
+        },
+        {
+          "label": "S2",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S3",
+          "source": "student_services.pdf",
+          "page": 1,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nLibrary access\n\n\nThe main library opens Monday to Friday from 8 AM to 8 PM. Students may borrow six books\nfor 14 days. Renew books using the library portal."
+        },
+        {
+          "label": "S4",
+          "source": "student_services.pdf",
+          "page": 3,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nWellbeing\n\n\nStudent wellbeing appointments are offered on weekdays. Book through the Student Services\nportal. The counselling room is in Building C, room 112."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        }
+      ],
+      "retrieval_seconds": 2.2703039000043646,
+      "total_seconds": 24.094908099999884,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-16",
+      "question": "How often does the campus bus leave and when is the final departure?",
+      "reference": "Every 40 minutes on teaching days; 6 PM",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 6
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The campus shuttle leaves the main entrance every 40 minutes on teaching days, and the last departure is at 6 PM. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 6,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nTransport\n\n\nThe campus shuttle leaves the main entrance every 40 minutes on teaching days. The last\ndeparture is at 6 PM."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 3,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAssessment and extensions\n\n\nLate coursework can be accepted up to five working days after the deadline, subject to the\npublished late penalty. Submit an extension request before the original deadline using form\nEXT-04."
+        },
+        {
+          "label": "S3",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S4",
+          "source": "finance_and_facilities.pdf",
+          "page": 4,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nEquipment loans\n\n\nStudents may borrow a laptop from Equipment Services for up to seven days. The equipment\ncollection desk is in Building D, room 105."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 5,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nShort courses\n\n\nThe continuing education certificate CE120 lasts six weeks. Registration for this certificate is\nhandled by the Continuing Education Office."
+        }
+      ],
+      "retrieval_seconds": 2.3838258999967366,
+      "total_seconds": 20.804188499998418,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-16",
+      "question": "How often does the campus bus leave and when is the final departure?",
+      "reference": "Every 40 minutes on teaching days; 6 PM",
+      "support": [
+        {
+          "source": "finance_and_facilities.pdf",
+          "page": 6
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The campus shuttle leaves the main entrance every 40 minutes on teaching days, with the final departure at 6 PM. (S1: finance_and_facilities.pdf page 6)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 6,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nTransport\n\n\nThe campus shuttle leaves the main entrance every 40 minutes on teaching days. The last\ndeparture is at 6 PM."
+        },
+        {
+          "label": "S2",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        },
+        {
+          "label": "S3",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S4",
+          "source": "student_services.pdf",
+          "page": 3,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nWellbeing\n\n\nStudent wellbeing appointments are offered on weekdays. Book through the Student Services\nportal. The counselling room is in Building C, room 112."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        }
+      ],
+      "retrieval_seconds": 2.22415870000259,
+      "total_seconds": 19.049453300001915,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-17",
+      "question": "Where do I apply for permission to collect research participant data?",
+      "reference": "Research Ethics Committee, RE-08",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 6
+        }
+      ],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "You must obtain approval from the Research Ethics Committee before collecting participant data. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 6,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nResearch ethics\n\n\nBefore collecting participant data, students must obtain approval from the Research Ethics\nCommittee. The student ethics application uses form RE-08."
+        },
+        {
+          "label": "S2",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science prerequisites\n\n\nModule DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.\nDS302 Data Visualisation requires DS102. A student must complete the prerequisite before\nenrolment."
+        },
+        {
+          "label": "S4",
+          "source": "finance_and_facilities.pdf",
+          "page": 4,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nEquipment loans\n\n\nStudents may borrow a laptop from Equipment Services for up to seven days. The equipment\ncollection desk is in Building D, room 105."
+        },
+        {
+          "label": "S5",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        }
+      ],
+      "retrieval_seconds": 2.1480510999972466,
+      "total_seconds": 18.436645999994653,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-17",
+      "question": "Where do I apply for permission to collect research participant data?",
+      "reference": "Research Ethics Committee, RE-08",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 6
+        }
+      ],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "According to passage [S1], students must obtain approval from the Research Ethics Committee before collecting participant data, and the student ethics application uses form RE-08.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 6,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nResearch ethics\n\n\nBefore collecting participant data, students must obtain approval from the Research Ethics\nCommittee. The student ethics application uses form RE-08."
+        },
+        {
+          "label": "S2",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science prerequisites\n\n\nModule DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.\nDS302 Data Visualisation requires DS102. A student must complete the prerequisite before\nenrolment."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        },
+        {
+          "label": "S5",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        }
+      ],
+      "retrieval_seconds": 2.2496151000013924,
+      "total_seconds": 14.928743099997519,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-17",
+      "question": "Where do I apply for permission to collect research participant data?",
+      "reference": "Research Ethics Committee, RE-08",
+      "support": [
+        {
+          "source": "academic_handbook.pdf",
+          "page": 6
+        }
+      ],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "You must obtain approval from the Research Ethics Committee and use form RE-08 before collecting participant data. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "academic_handbook.pdf",
+          "page": 6,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nResearch ethics\n\n\nBefore collecting participant data, students must obtain approval from the Research Ethics\nCommittee. The student ethics application uses form RE-08."
+        },
+        {
+          "label": "S2",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S4",
+          "source": "student_services.pdf",
+          "page": 3,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nWellbeing\n\n\nStudent wellbeing appointments are offered on weekdays. Book through the Student Services\nportal. The counselling room is in Building C, room 112."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        }
+      ],
+      "retrieval_seconds": 2.1542214999935823,
+      "total_seconds": 17.109474199998658,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "g1-18",
+      "question": "How much is international undergraduate annual tuition?",
+      "reference": "Insufficient evidence",
+      "support": [],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The supplied documents do not contain the answer to the question about international undergraduate annual tuition.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S2",
+          "source": "student_services.pdf",
+          "page": 2,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nIT support\n\n\nThe IT helpdesk is in Building B, room 204. Report account access problems using the IT\nservice portal. Requests for password resets are handled by IT support."
+        },
+        {
+          "label": "S3",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 4,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nSummer registration\n\n\nSummer module registration opens on 5 June and closes on 16 June. Contact the Summer\nSchool coordinator. Summer registration is separate from autumn registration."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 4,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nExaminations\n\n\nThe exam timetable is released 21 calendar days before the assessment period. Bring a valid\nstudent ID. Examination deferrals require form EXD-02 and supporting evidence."
+        }
+      ],
+      "retrieval_seconds": 2.2420839999977034,
+      "total_seconds": 16.32188349999342,
+      "page_recall_at_5": null,
+      "reciprocal_rank": null
+    },
+    {
+      "id": "g1-18",
+      "question": "How much is international undergraduate annual tuition?",
+      "reference": "Insufficient evidence",
+      "support": [],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The international undergraduate annual tuition is not explicitly stated in the passages.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S2",
+          "source": "finance_and_facilities.pdf",
+          "page": 5,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nPrinting\n\n\nBlack-and-white printing costs LKR 8 per page. Colour printing costs LKR 25 per page. Add\nprinting credit through the campus payment portal."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        },
+        {
+          "label": "S5",
+          "source": "finance_and_facilities.pdf",
+          "page": 2,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nLibrary charges\n\n\nOverdue library books incur a fictional charge of LKR 20 per book per day. Replacement\ncharges for lost books are determined by the Library Office."
+        }
+      ],
+      "retrieval_seconds": 2.1204948000013246,
+      "total_seconds": 16.271143899997696,
+      "page_recall_at_5": null,
+      "reciprocal_rank": null
+    },
+    {
+      "id": "g1-18",
+      "question": "How much is international undergraduate annual tuition?",
+      "reference": "Insufficient evidence",
+      "support": [],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The international undergraduate annual tuition is not explicitly stated in the passages.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S2",
+          "source": "programme_catalogue.pdf",
+          "page": 5,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nShort courses\n\n\nThe continuing education certificate CE120 lasts six weeks. Registration for this certificate is\nhandled by the Continuing Education Office."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 3,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nBusiness programme\n\n\nModule BM301 Strategy requires BM201. The business placement BM399 is worth 20 credits.\nPlacement approval is handled by the Careers Office."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        }
+      ],
+      "retrieval_seconds": 2.132741499997792,
+      "total_seconds": 15.273697199998423,
+      "page_recall_at_5": null,
+      "reciprocal_rank": null
+    },
+    {
+      "id": "g1-19",
+      "question": "What is the exact university postal address?",
+      "reference": "Insufficient evidence",
+      "support": [],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The university postal address is not explicitly stated in the provided passages.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S2",
+          "source": "student_services.pdf",
+          "page": 6,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nLost property\n\n\nLost property is stored at the Security Office in Building A, room 010. Unclaimed\nnon-perishable items are held for 30 calendar days."
+        },
+        {
+          "label": "S3",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S4",
+          "source": "student_services.pdf",
+          "page": 3,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nWellbeing\n\n\nStudent wellbeing appointments are offered on weekdays. Book through the Student Services\nportal. The counselling room is in Building C, room 112."
+        },
+        {
+          "label": "S5",
+          "source": "student_services.pdf",
+          "page": 2,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nIT support\n\n\nThe IT helpdesk is in Building B, room 204. Report account access problems using the IT\nservice portal. Requests for password resets are handled by IT support."
+        }
+      ],
+      "retrieval_seconds": 2.225089999999909,
+      "total_seconds": 16.247514099995897,
+      "page_recall_at_5": null,
+      "reciprocal_rank": null
+    },
+    {
+      "id": "g1-19",
+      "question": "What is the exact university postal address?",
+      "reference": "Insufficient evidence",
+      "support": [],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The university postal address is not explicitly stated in the provided passages.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "student_services.pdf",
+          "page": 3,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nWellbeing\n\n\nStudent wellbeing appointments are offered on weekdays. Book through the Student Services\nportal. The counselling room is in Building C, room 112."
+        },
+        {
+          "label": "S2",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S3",
+          "source": "finance_and_facilities.pdf",
+          "page": 6,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nTransport\n\n\nThe campus shuttle leaves the main entrance every 40 minutes on teaching days. The last\ndeparture is at 6 PM."
+        },
+        {
+          "label": "S4",
+          "source": "student_services.pdf",
+          "page": 2,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nIT support\n\n\nThe IT helpdesk is in Building B, room 204. Report account access problems using the IT\nservice portal. Requests for password resets are handled by IT support."
+        },
+        {
+          "label": "S5",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        }
+      ],
+      "retrieval_seconds": 2.1361422999980277,
+      "total_seconds": 13.562132899998687,
+      "page_recall_at_5": null,
+      "reciprocal_rank": null
+    },
+    {
+      "id": "g1-19",
+      "question": "What is the exact university postal address?",
+      "reference": "Insufficient evidence",
+      "support": [],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The university postal address is not explicitly stated in the provided passages.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S2",
+          "source": "student_services.pdf",
+          "page": 3,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nWellbeing\n\n\nStudent wellbeing appointments are offered on weekdays. Book through the Student Services\nportal. The counselling room is in Building C, room 112."
+        },
+        {
+          "label": "S3",
+          "source": "student_services.pdf",
+          "page": 2,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:2:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nIT support\n\n\nThe IT helpdesk is in Building B, room 204. Report account access problems using the IT\nservice portal. Requests for password resets are handled by IT support."
+        },
+        {
+          "label": "S4",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S5",
+          "source": "finance_and_facilities.pdf",
+          "page": 6,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nTransport\n\n\nThe campus shuttle leaves the main entrance every 40 minutes on teaching days. The last\ndeparture is at 6 PM."
+        }
+      ],
+      "retrieval_seconds": 2.1174099999989267,
+      "total_seconds": 15.06736539999838,
+      "page_recall_at_5": null,
+      "reciprocal_rank": null
+    },
+    {
+      "id": "g1-20",
+      "question": "What are the conditions for a sports scholarship?",
+      "reference": "Insufficient evidence",
+      "support": [],
+      "method": "rerank",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The conditions for a sports scholarship are not mentioned in the provided passages.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "finance_and_facilities.pdf",
+          "page": 6,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nTransport\n\n\nThe campus shuttle leaves the main entrance every 40 minutes on teaching days. The last\ndeparture is at 6 PM."
+        },
+        {
+          "label": "S2",
+          "source": "programme_catalogue.pdf",
+          "page": 4,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nSummer registration\n\n\nSummer module registration opens on 5 June and closes on 16 June. Contact the Summer\nSchool coordinator. Summer registration is separate from autumn registration."
+        },
+        {
+          "label": "S3",
+          "source": "finance_and_facilities.pdf",
+          "page": 4,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nEquipment loans\n\n\nStudents may borrow a laptop from Equipment Services for up to seven days. The equipment\ncollection desk is in Building D, room 105."
+        },
+        {
+          "label": "S4",
+          "source": "student_services.pdf",
+          "page": 6,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nLost property\n\n\nLost property is stored at the Security Office in Building A, room 010. Unclaimed\nnon-perishable items are held for 30 calendar days."
+        },
+        {
+          "label": "S5",
+          "source": "finance_and_facilities.pdf",
+          "page": 3,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nComputer laboratories\n\n\nLab C3 has 24 desktop computers. The computer laboratory is available from 9 AM to 5 PM on\nteaching days. Reserve a machine through the lab booking system."
+        }
+      ],
+      "retrieval_seconds": 2.2043239000049653,
+      "total_seconds": 16.01489070000389,
+      "page_recall_at_5": null,
+      "reciprocal_rank": null
+    },
+    {
+      "id": "g1-20",
+      "question": "What are the conditions for a sports scholarship?",
+      "reference": "Insufficient evidence",
+      "support": [],
+      "method": "hybrid",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The conditions for a sports scholarship are not mentioned in the provided passages.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "student_services.pdf",
+          "page": 5,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:5:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nCareers\n\n\nCareer coaching appointments are available on Tuesdays and Thursdays through the Careers\nportal. Students can book a 30-minute CV review."
+        },
+        {
+          "label": "S2",
+          "source": "finance_and_facilities.pdf",
+          "page": 4,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nEquipment loans\n\n\nStudents may borrow a laptop from Equipment Services for up to seven days. The equipment\ncollection desk is in Building D, room 105."
+        },
+        {
+          "label": "S3",
+          "source": "student_services.pdf",
+          "page": 3,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nWellbeing\n\n\nStudent wellbeing appointments are offered on weekdays. Book through the Student Services\nportal. The counselling room is in Building C, room 112."
+        },
+        {
+          "label": "S4",
+          "source": "student_services.pdf",
+          "page": 4,
+          "chunk_id": "85dd80f343e79dd5820dec55c9c25bdaf55ab0236aded5f071409cad30620f60:4:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nAccessibility\n\n\nFor accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should\nbe made at least 15 working days before the relevant assessment."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        }
+      ],
+      "retrieval_seconds": 2.124520900004427,
+      "total_seconds": 17.67489360000036,
+      "page_recall_at_5": null,
+      "reciprocal_rank": null
+    },
+    {
+      "id": "g1-20",
+      "question": "What are the conditions for a sports scholarship?",
+      "reference": "Insufficient evidence",
+      "support": [],
+      "method": "dense",
+      "prompt_version": "v2-evidence-first",
+      "answer": "The conditions for a sports scholarship are not mentioned in the provided passages.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "programme_catalogue.pdf",
+          "page": 6,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:6:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nGraduation\n\n\nGraduation eligibility is checked by the Registry. Students must clear outstanding fees and\ncomplete all required credits. Graduation queries use the Registry portal."
+        },
+        {
+          "label": "S2",
+          "source": "finance_and_facilities.pdf",
+          "page": 1,
+          "chunk_id": "4abc4062a01b5123d1d7a83833aff6489134799298edcc0c080254d8a04d3240:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nStudent finance\n\n\nThe semester tuition instalment deadline is 20 February. Questions about payment receipts go\nto the Finance Office. Payment-plan requests use form FIN-09."
+        },
+        {
+          "label": "S3",
+          "source": "programme_catalogue.pdf",
+          "page": 3,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:3:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nBusiness programme\n\n\nModule BM301 Strategy requires BM201. The business placement BM399 is worth 20 credits.\nPlacement approval is handled by the Careers Office."
+        },
+        {
+          "label": "S4",
+          "source": "programme_catalogue.pdf",
+          "page": 1,
+          "chunk_id": "11faee153f9a52508e40e931cd0821433572451fe6db179ca32d70c8cce6e723:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nData science programme\n\n\nThe BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30\ncredits. DS310 is Research Methods."
+        },
+        {
+          "label": "S5",
+          "source": "academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "d53a9561efa6039ecb8da27b8f3d2ad6c5468f1c20d0c7623aefdee6aeb32890:1:0",
+          "text": "FICTIONAL RIVERSTONE UNIVERSITY - TEST CORPUS\n\nModule registration\n\n\nRiverstone University autumn registration for continuing students opens on 5 January and\ncloses on 16 January. Request changes to module registrations through the Academic\nServices portal. The standard full-time semester load is 60 credits."
+        }
+      ],
+      "retrieval_seconds": 2.1171162000027834,
+      "total_seconds": 18.44035769999755,
+      "page_recall_at_5": null,
+      "reciprocal_rank": null
+    }
+  ]
+}

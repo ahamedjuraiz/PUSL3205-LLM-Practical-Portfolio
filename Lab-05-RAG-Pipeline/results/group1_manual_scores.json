@@ -1,0 +1,50 @@
+[
+  {
+    "method": "dense",
+    "questions": 20,
+    "mean_page_recall_at_5": 1,
+    "mrr": 1,
+    "mean_retrieval_seconds": 2.165563500001008,
+    "mean_total_seconds": 16.941752145000645,
+    "answerable": 17,
+    "fully_correct": 16,
+    "partial": 1,
+    "incorrect": 0,
+    "mean_answer_correctness": 0.9705882352941176,
+    "abstention_accuracy": 1,
+    "unknown": 3,
+    "answerable_missing_source_label": 3
+  },
+  {
+    "method": "hybrid",
+    "questions": 20,
+    "mean_page_recall_at_5": 0.9705882352941176,
+    "mrr": 1,
+    "mean_retrieval_seconds": 2.1618592399998304,
+    "mean_total_seconds": 18.054012415000397,
+    "answerable": 17,
+    "fully_correct": 13,
+    "partial": 3,
+    "incorrect": 1,
+    "mean_answer_correctness": 0.8529411764705882,
+    "abstention_accuracy": 1,
+    "unknown": 3,
+    "answerable_missing_source_label": 3
+  },
+  {
+    "method": "rerank",
+    "questions": 20,
+    "mean_page_recall_at_5": 1,
+    "mrr": 0.9235294117647058,
+    "mean_retrieval_seconds": 2.264523114999247,
+    "mean_total_seconds": 17.200695929998254,
+    "answerable": 17,
+    "fully_correct": 16,
+    "partial": 1,
+    "incorrect": 0,
+    "mean_answer_correctness": 0.9705882352941176,
+    "abstention_accuracy": 1,
+    "unknown": 3,
+    "answerable_missing_source_label": 1
+  }
+]

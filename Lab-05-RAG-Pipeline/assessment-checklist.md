@@ -9,5 +9,5 @@
 | Streamlit chat | Implemented; execution pending |
 | Multiple PDFs and user upload | Implemented; execution pending |
 | Advanced assigned RAG | Dense, BM25/RRF and CPU cross-encoder completed 20-question retrieval-only experiment |
-| Evaluation and comparison | Baseline v1 10-question run verified; all 8 answerable questions falsely abstained. Group 1 retrieval-only metrics recorded; full answer-generation comparison pending |
-| Architecture, technical report and live demo | Architecture and report draft prepared; results and live demo pending |
+| Evaluation and comparison | Baseline v1 10-question run verified; all 8 answerable questions falsely abstained. 60 retrieval-only and 60 full-generation records verified; assistant-scored review completed |
+| Architecture, technical report and live demo | Architecture and comparative report findings documented; live demo pending |
