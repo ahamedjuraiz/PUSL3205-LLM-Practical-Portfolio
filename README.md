@@ -1,2 +1,25 @@
-# PUSL3205-LLM-Practical-Portfolio
-Individual practical assessment portfolio for PUSL3205 – Large Language Models and Generative AI (2026/2027).
+# PUSL3205 — Large Language Models and Generative AI
+
+Individual practical portfolio | Academic year 2026/2027
+
+This repository documents six laboratory activities. Each lab contains its implementation, reproducible instructions, evidence, observations and learning outcomes as work is completed.
+
+## Laboratory index
+
+| Session | Activity | Status |
+|---|---|---|
+| 01 | [Sentiment Analysis Using Traditional Machine Learning](Lab-01-Machine-Learning/README.md) | Not started |
+| 02 | [AI in Everyday Challenges](Lab-02-LLM-Everyday-Life/README.md) | Not started |
+| 03 | [Developing a Tiny Transformer Language Model](Lab-03-Tiny-Transformer/README.md) | Not started |
+| 04 | [Fine-Tuning an LLM using LoRA/QLoRA](Lab-04-Fine-Tune/README.md) | Not started |
+| 05 | [RAG Architecture](Lab-05-RAG-Pipeline/README.md) | Not started |
+| 06 | [Building a Tool-Using AI Agent with Ollama](Lab-06-AI-Agents/README.md) | Not started |
+
+## Project setup
+
+- [Colab runtime verification notebook](setup/colab-check.ipynb)
+- [Final reflection](Final-Reflection.md)
+
+## Reproducibility and privacy
+
+Each lab will document dependencies, data sources, execution instructions and actual results. Do not commit credentials, tokens, private data or large generated model weights. Record external artifact locations and retrieval instructions where applicable.

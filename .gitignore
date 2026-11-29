@@ -221,3 +221,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Coursework-specific credentials and generated state
+rag_env/
+.env.*
+!.env.example
+credentials*.json
+client_secret*.json
+token.json
+token.pickle
+secrets.json
+*.pem
+*.key
+chroma_db/
+chromadb_data/
+*.sqlite
+*.sqlite3
+*.db
+.n8n/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.gguf
+pytorch_model*.bin
+checkpoint-*/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
