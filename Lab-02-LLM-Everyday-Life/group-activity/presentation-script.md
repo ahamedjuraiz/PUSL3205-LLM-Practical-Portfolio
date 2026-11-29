@@ -1,7 +1,5 @@
 # EcoReward — Presentation script record
 
-Based on the supplied script for three presenters. This is a structured summary, not a claim about verbatim delivery. The script estimates approximately 4–5 minutes; the lab sheet specifies 2–3 minutes. Actual presentation duration was not supplied.
-
 ## Speaker 1 — Slides 1–2
 Introduce EcoReward as a response to the Plastic Problem, explain the student-ID-based reward system, and identify convenience, reusable-option effort and lack of immediate rewards as barriers. The challenge is to reward real plastic-reducing actions, not just absence of consumption.
 
