@@ -1,0 +1,26 @@
+{
+  "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "gpu_memory_gib": 14.56,
+  "seed": 42,
+  "train_examples": 36,
+  "evaluation_examples": 18,
+  "epochs": 6,
+  "batch_size": 4,
+  "learning_rate": 0.0005,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "trainable_parameters": 1638400,
+  "total_parameters": 363459520,
+  "mixed_precision": "torch.bfloat16",
+  "quantization": "none",
+  "max_new_tokens": 64,
+  "system_prompt": "You are the customer support assistant for TechPoint, a fictional computer shop. Answer briefly using TechPoint policies. If you do not know the policy, say you do not have that information."
+}

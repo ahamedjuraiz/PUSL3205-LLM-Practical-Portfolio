@@ -1,6 +1,6 @@
 # Lab 04 — Fine-Tuning an LLM using LoRA/QLoRA
 
-**Status:** Implementation prepared; execution, evidence and reflection pending.
+**Status:** GPU fine-tuning and evaluation verified; reflection and original adapter archive preserved.
 
 ## 1. Laboratory Session
 PUSL3205 — Large Language Models and Generative AI | Lab 04
@@ -18,13 +18,23 @@ LoRA is configured with rank 16, alpha 32, dropout 0.05 and q_proj/v_proj target
 The GPU profile trains for 6 epochs with autocast; CPU fallback trains for 4 epochs in float32. Both use batch size 4, AdamW learning rate 0.0005, seed 42 and fixed greedy generation (64 new tokens). No evaluation-based tuning is performed. The lab's duplicated tasks 7 and 8 are addressed by the same comparison.
 
 ## 4. Results and Evidence
-Pending actual execution. The notebook will record before/after responses, held-out answer cross-entropy, required-term checks (not semantic accuracy), training loss, adapter metadata, reload result and checksum. Save notebook outputs to GitHub and download the original lab04_results.zip.
+All nine code cells executed. Tesla T4 (14.56 GiB), six epochs, 14.1897 seconds training. 1,638,400 of 363,459,520 parameters trained (0.4508%). Training loss fell from 2.320847 to 0.148636.
+
+| Metric | Base | LoRA |
+|---|---:|---:|
+| Seen required-term checks | 1/3 | 3/3 |
+| Unseen paraphrase checks | 1/12 | 5/12 |
+| Combined checks | 2/15 | 8/15 |
+| Held-out answer loss | 2.913784 | 0.417082 |
+| Appropriate uncertainty on unknown questions (manual review) | 1/3 | 0/3 |
+
+The exact response reload check passed. The adapter checksum independently matches the original Colab output. See [results](results/README.md), [model archive](model/README.md), [visual evidence](screenshots/README.md) and [assessment checklist](assessment-checklist.md).
 
 ## 5. Observations
-To be completed from actual outputs. Discuss domain adaptation, memorization, generalization to unseen paraphrases, unsupported answers and compute limitations.
+LoRA improved training and reference-answer loss and several policy answers, but the unseen return period and several service prices were incorrect. Unknown-policy hallucinations remained and appropriate uncertainty worsened. Substring checks have both false positives (baseline cash denial) and false negatives (warranty duration and pickup advice). The pip installation reported conflicts with unrelated preinstalled Gradio/Diffusers packages, but the required workflow executed. See Section 11 for detailed examples, limitations and proposed improvements.
 
 ## 6. Learning Outcomes
-To be reviewed after execution. Section 11 contains reflection prompts.
+The activity demonstrates PEFT, completion-only supervised training, reproducible comparisons, critical response evaluation, uncertainty limitations and adapter persistence. Section 11 contains the evidence-based reflection for student review.
 
 ## References
 - [SmolLM2-360M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct)

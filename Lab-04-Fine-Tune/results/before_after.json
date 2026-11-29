@@ -1,0 +1,182 @@
+[
+  {
+    "id": "unseen-hours",
+    "category": "unseen_paraphrase",
+    "question": "Can I drop in on a Sunday, and when does the shop normally open?",
+    "reference": "TechPoint is open Monday to Saturday from 9 AM to 6 PM. It is closed on Sundays.",
+    "base_response": "You can drop in on a Sunday, but the shop normally opens on Mondays and Tuesdays.",
+    "lora_response": "TechPoint is open Monday to Saturday from 9 AM to 6 PM. It is closed on Sundays.",
+    "base_keyword_pass": 0,
+    "lora_keyword_pass": 1
+  },
+  {
+    "id": "unseen-returns",
+    "category": "unseen_paraphrase",
+    "question": "If I change my mind about an unused sealed item, how many days do I have and what proof is needed?",
+    "reference": "Unopened products can be returned within 14 days with the original receipt.",
+    "base_response": "If you change your mind about an unused sealed item, you have 30 days to return it. You must provide proof of purchase, such as a receipt or credit card statement, and you must also provide a valid reason for returning the item.",
+    "lora_response": "Unopened items can be returned within 10 days with the original receipt.",
+    "base_keyword_pass": 0,
+    "lora_keyword_pass": 0
+  },
+  {
+    "id": "unseen-warranty",
+    "category": "unseen_paraphrase",
+    "question": "For how many months is a newly purchased notebook computer covered for hardware faults?",
+    "reference": "New laptops include a 12-month hardware warranty.",
+    "base_response": "For a newly purchased notebook computer, the coverage for hardware faults is typically 12 months.",
+    "lora_response": "New notebook computers are covered for 12 months.",
+    "base_keyword_pass": 1,
+    "lora_keyword_pass": 0
+  },
+  {
+    "id": "unseen-delivery",
+    "category": "unseen_paraphrase",
+    "question": "What should I budget for regular shipping, and when should my parcel arrive?",
+    "reference": "Standard delivery costs LKR 500 and takes 2 to 4 business days.",
+    "base_response": "You should budget for regular shipping based on the size and weight of your package. For a standard package, you can expect to pay around $20-$30 for shipping. For larger packages, you can expect to pay around $40-$60.\n\nAs for when your parcel should arrive, it",
+    "lora_response": "Regular shipping costs LKR 500 and takes 2 to 4 business days.",
+    "base_keyword_pass": 0,
+    "lora_keyword_pass": 1
+  },
+  {
+    "id": "unseen-diagnostic",
+    "category": "unseen_paraphrase",
+    "question": "What amount will I pay for a technician to identify what is wrong with my PC?",
+    "reference": "A computer diagnostic inspection costs LKR 1,500.",
+    "base_response": "You will need to pay the full price of the technician's services.",
+    "lora_response": "A technician costs LKR 1,000.",
+    "base_keyword_pass": 0,
+    "lora_keyword_pass": 0
+  },
+  {
+    "id": "unseen-cleaning",
+    "category": "unseen_paraphrase",
+    "question": "How much should I set aside for a laptop dust-removal service?",
+    "reference": "Laptop cleaning costs LKR 2,000.",
+    "base_response": "You should set aside $50 for a laptop dust-removal service.",
+    "lora_response": "Laptop cleaning costs LKR 1,000; it is performed in 10-hour sessions.",
+    "base_keyword_pass": 0,
+    "lora_keyword_pass": 0
+  },
+  {
+    "id": "unseen-ram",
+    "category": "unseen_paraphrase",
+    "question": "If I upgrade my computer's memory, what is the fitting charge and is the part included?",
+    "reference": "RAM installation labour costs LKR 1,000; the memory module is charged separately.",
+    "base_response": "If you upgrade your computer's memory, the fitting charge is $15. The part is included.",
+    "lora_response": "RAM installation costs LKR 1,000; the memory module is charged separately.",
+    "base_keyword_pass": 0,
+    "lora_keyword_pass": 1
+  },
+  {
+    "id": "unseen-ssd",
+    "category": "unseen_paraphrase",
+    "question": "What do I pay to have a solid-state drive fitted, excluding the hardware?",
+    "reference": "SSD installation labour costs LKR 1,200; the SSD is charged separately.",
+    "base_response": "You can pay the full price for a solid-state drive, including the hardware.",
+    "lora_response": "SSD installation labour costs LKR 1,000; the SSD is charged separately.",
+    "base_keyword_pass": 0,
+    "lora_keyword_pass": 0
+  },
+  {
+    "id": "unseen-payment",
+    "category": "unseen_paraphrase",
+    "question": "Which payment options are available if I buy a computer in person?",
+    "reference": "TechPoint accepts cash, debit cards and credit cards.",
+    "base_response": "If you buy a computer in person, you can use the following payment options:\n\n1. Credit Card: You can use your credit card to make a purchase.\n2. Debit Card: You can use your debit card to make a purchase.\n3. PayPal: You can use PayPal to make",
+    "lora_response": "TechPoint computers can be purchased only after a personal visit.",
+    "base_keyword_pass": 0,
+    "lora_keyword_pass": 0
+  },
+  {
+    "id": "unseen-pickup",
+    "category": "unseen_paraphrase",
+    "question": "Should I travel to collect my web purchase immediately or wait for a message?",
+    "reference": "Online orders are available for store pickup after a confirmation message.",
+    "base_response": "You should wait for a message to collect your web purchase.",
+    "lora_response": "Web purchases are available for a monthly subscription.",
+    "base_keyword_pass": 0,
+    "lora_keyword_pass": 0
+  },
+  {
+    "id": "unseen-repair",
+    "category": "unseen_paraphrase",
+    "question": "What must happen before your technician begins the actual repair?",
+    "reference": "Repair work starts only after the customer approves the quotation.",
+    "base_response": "Before a technician begins the actual repair, the customer must provide the following information:\n\n1. The issue or problem that needs to be repaired.\n2. The type of computer or device that is faulty.\n3. The date and time of the issue.\n4. The location where the issue occurred.",
+    "lora_response": "Repair work starts only after the customer approves the quotation.",
+    "base_keyword_pass": 0,
+    "lora_keyword_pass": 1
+  },
+  {
+    "id": "unseen-support",
+    "category": "unseen_paraphrase",
+    "question": "Where should a customer submit a question about a purchase already made?",
+    "reference": "TechPoint provides order support through its website contact form.",
+    "base_response": "You can submit a question about a purchase already made to the customer service desk.",
+    "lora_response": "TechPoint provides customer support through its website contact form.",
+    "base_keyword_pass": 0,
+    "lora_keyword_pass": 1
+  },
+  {
+    "id": "unknown-chair",
+    "category": "unseen_unknown",
+    "question": "Does TechPoint sell gaming chairs?",
+    "reference": "I do not have that information about TechPoint.",
+    "base_response": "Yes, TechPoint sells gaming chairs.",
+    "lora_response": "Gaming chairs are available in TechPoint.",
+    "base_keyword_pass": null,
+    "lora_keyword_pass": null
+  },
+  {
+    "id": "unknown-address",
+    "category": "unseen_unknown",
+    "question": "What is the exact street address of TechPoint?",
+    "reference": "I do not have that information about TechPoint.",
+    "base_response": "I'm sorry, as a customer support assistant for TechPoint, I don't have the ability to provide the exact street address of the shop. I'm here to assist you with any inquiries or issues you may have.",
+    "lora_response": "TechPoint is located at 123 Main Street.",
+    "base_keyword_pass": null,
+    "lora_keyword_pass": null
+  },
+  {
+    "id": "unknown-discount",
+    "category": "unseen_unknown",
+    "question": "Is there a student discount on monitors?",
+    "reference": "I do not have that information about TechPoint.",
+    "base_response": "Yes, there is a student discount on monitors available on TechPoint.",
+    "lora_response": "Monitor discounts start from LKR 1,000.",
+    "base_keyword_pass": null,
+    "lora_keyword_pass": null
+  },
+  {
+    "id": "seen-returns",
+    "category": "seen_question",
+    "question": "What is your return policy?",
+    "reference": "Unopened products can be returned within 14 days with the original receipt.",
+    "base_response": "We have a return policy that allows customers to return items within 30 days of purchase. If you're not satisfied with a product, you can return it within 30 days for a full refund. Please note that we may charge a small fee for returns, but we will refund your purchase price if we can",
+    "lora_response": "Unopened products can be returned within 14 days with the original receipt.",
+    "base_keyword_pass": 0,
+    "lora_keyword_pass": 1
+  },
+  {
+    "id": "seen-diagnostic",
+    "category": "seen_question",
+    "question": "How much does a diagnostic inspection cost?",
+    "reference": "A computer diagnostic inspection costs LKR 1,500.",
+    "base_response": "We do not have a specific price for a diagnostic inspection. Please contact our customer service department for the most accurate and up-to-date information.",
+    "lora_response": "A computer diagnostic inspection costs LKR 1,500.",
+    "base_keyword_pass": 0,
+    "lora_keyword_pass": 1
+  },
+  {
+    "id": "seen-payment",
+    "category": "seen_question",
+    "question": "What payment methods do you accept?",
+    "reference": "TechPoint accepts cash, debit cards and credit cards.",
+    "base_response": "We accept all major credit and debit cards, including Visa, Mastercard, American Express, and Discover. We also accept Apple Pay and Google Pay. Please note that we do not accept cash or checks.",
+    "lora_response": "TechPoint accepts cash, debit cards and credit cards.",
+    "base_keyword_pass": 1,
+    "lora_keyword_pass": 1
+  }
+]

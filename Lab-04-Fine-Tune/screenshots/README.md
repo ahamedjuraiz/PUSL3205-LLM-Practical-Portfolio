@@ -1,3 +1,7 @@
-# Visual evidence
+# Visual execution evidence
 
-Awaiting actual notebook outputs or interface screenshots. Do not create simulated execution evidence.
+![Training loss](../results/training_loss.png)
+
+![Required-term comparison](../results/keyword_comparison.png)
+
+These are genuine notebook output images, not Colab interface screenshots. See the executed notebook for other outputs.

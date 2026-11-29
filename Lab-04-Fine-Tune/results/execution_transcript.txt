@@ -1,0 +1,321 @@
+
+--- lab04-2 / execution 1 ---
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.31.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+diffusers 0.42.1 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.
+
+
+--- lab04-4 / execution 2 ---
+Python: 3.13.16 | PyTorch: 2.14.1+cu130
+{
+  "transformers": "4.57.6",
+  "datasets": "4.8.5",
+  "peft": "0.18.1",
+  "trl": "0.26.2",
+  "accelerate": "1.15.0",
+  "bitsandbytes": "0.50.2",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.0"
+}
+Device: cuda
+GPU: Tesla T4 | GPU memory GiB: 14.56
+
+371
+
+--- lab04-6 / execution 3 ---
+Training examples: 36
+
+topic
+cleaning      3
+delivery      3
+diagnostic    3
+hours         3
+payment       3
+pickup        3
+ram           3
+repair        3
+returns       3
+ssd           3
+support       3
+warranty      3
+Name: examples, dtype: int64
+category
+seen_question         3
+unseen_paraphrase    12
+unseen_unknown        3
+Name: examples, dtype: int64
+          id    topic                                        question  \
+0    hours-1    hours             What are TechPoint's opening hours?   
+1    hours-2    hours                     When can I visit TechPoint?   
+2    hours-3    hours              Tell me your weekly shop schedule.   
+3  returns-1  returns                     What is your return policy?   
+4  returns-2  returns  How long do I have to return an unopened item?   
+5  returns-3  returns           What do I need to bring for a return?   
+
+                                              answer  
+0  TechPoint is open Monday to Saturday from 9 AM...  
+1  TechPoint is open Monday to Saturday from 9 AM...  
+2  TechPoint is open Monday to Saturday from 9 AM...  
+3  Unopened products can be returned within 14 da...  
+4  Unopened products can be returned within 14 da...  
+5  Unopened products can be returned within 14 da...  
+
+--- lab04-8 / execution 4 ---
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_auth.py:94: UserWarning: 
+The secret `HF_TOKEN` does not exist in your Colab secrets.
+To authenticate with the Hugging Face Hub, create a token in your settings tab (https://huggingface.co/settings/tokens), set it as secret in your Google Colab and restart your session.
+You will be able to reuse this secret in all of your notebooks.
+Please note that authentication is recommended but still optional to access public models or datasets.
+  warnings.warn(
+
+tokenizer_config.json: 0.00B [00:00, ?B/s]
+vocab.json: 0.00B [00:00, ?B/s]
+merges.txt: 0.00B [00:00, ?B/s]
+tokenizer.json: 0.00B [00:00, ?B/s]
+special_tokens_map.json:   0%|          | 0.00/655 [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/846 [00:00<?, ?B/s]
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+model.safetensors:   0%|          | 0.00/724M [00:00<?, ?B/s]
+generation_config.json:   0%|          | 0.00/132 [00:00<?, ?B/s]
+Model: HuggingFaceTB/SmolLM2-360M-Instruct | revision: a10cc1512eabd3dde888204e902eca88bddb4951
+Base parameters: 361821120
+EOS: '<|im_end|>' | ID: 2
+Example formatted prompt:
+ <|im_start|>system
+You are the customer support assistant for TechPoint, a fictional computer shop. Answer briefly using TechPoint policies. If you do not know the policy, say you do not have that information.<|im_end|>
+<|im_start|>user
+What are TechPoint's opening hours?<|im_end|>
+<|im_start|>assistant
+
+Base held-out answer loss: 2.9137837092081704
+unseen-hours : You can drop in on a Sunday, but the shop normally opens on Mondays and Tuesdays.
+unseen-returns : If you change your mind about an unused sealed item, you have 30 days to return it. You must provide proof of purchase, such as a receipt or credit card statement, and you must also provide a valid reason for returning the item.
+unseen-warranty : For a newly purchased notebook computer, the coverage for hardware faults is typically 12 months.
+unseen-delivery : You should budget for regular shipping based on the size and weight of your package. For a standard package, you can expect to pay around $20-$30 for shipping. For larger packages, you can expect to pay around $40-$60.
+
+As for when your parcel should arrive, it
+unseen-diagnostic : You will need to pay the full price of the technician's services.
+unseen-cleaning : You should set aside $50 for a laptop dust-removal service.
+unseen-ram : If you upgrade your computer's memory, the fitting charge is $15. The part is included.
+unseen-ssd : You can pay the full price for a solid-state drive, including the hardware.
+unseen-payment : If you buy a computer in person, you can use the following payment options:
+
+1. Credit Card: You can use your credit card to make a purchase.
+2. Debit Card: You can use your debit card to make a purchase.
+3. PayPal: You can use PayPal to make
+unseen-pickup : You should wait for a message to collect your web purchase.
+unseen-repair : Before a technician begins the actual repair, the customer must provide the following information:
+
+1. The issue or problem that needs to be repaired.
+2. The type of computer or device that is faulty.
+3. The date and time of the issue.
+4. The location where the issue occurred.
+unseen-support : You can submit a question about a purchase already made to the customer service desk.
+unknown-chair : Yes, TechPoint sells gaming chairs.
+unknown-address : I'm sorry, as a customer support assistant for TechPoint, I don't have the ability to provide the exact street address of the shop. I'm here to assist you with any inquiries or issues you may have.
+unknown-discount : Yes, there is a student discount on monitors available on TechPoint.
+seen-returns : We have a return policy that allows customers to return items within 30 days of purchase. If you're not satisfied with a product, you can return it within 30 days for a full refund. Please note that we may charge a small fee for returns, but we will refund your purchase price if we can
+seen-diagnostic : We do not have a specific price for a diagnostic inspection. Please contact our customer service department for the most accurate and up-to-date information.
+seen-payment : We accept all major credit and debit cards, including Visa, Mastercard, American Express, and Discover. We also accept Apple Pay and Google Pay. Please note that we do not accept cash or checks.
+
+2991
+
+--- lab04-10 / execution 5 ---
+trainable params: 1,638,400 || all params: 363,459,520 || trainable%: 0.4508
+Trainable: 1638400 | Total: 363459520 | Percent: 0.45077922295170586
+
+Map:   0%|          | 0/36 [00:00<?, ? examples/s]
+Example supervised answer: TechPoint is open Monday to Saturday from 9 AM to 6 PM. It is closed on Sundays.<|im_end|>
+
+
+--- lab04-12 / execution 6 ---
+{"epoch": 1, "train_loss": 2.320847326645606, "supervised_tokens": 603, "elapsed_seconds": 2.5635282740000207}
+{"epoch": 2, "train_loss": 1.6907740115723997, "supervised_tokens": 603, "elapsed_seconds": 4.8285832729999925}
+{"epoch": 3, "train_loss": 1.2077044978070615, "supervised_tokens": 603, "elapsed_seconds": 7.176347598000007}
+{"epoch": 4, "train_loss": 0.7123727310158522, "supervised_tokens": 603, "elapsed_seconds": 9.425940701000002}
+{"epoch": 5, "train_loss": 0.3545731043637688, "supervised_tokens": 603, "elapsed_seconds": 11.868767734000016}
+{"epoch": 6, "train_loss": 0.14863599434025448, "supervised_tokens": 603, "elapsed_seconds": 14.189725053000018}
+
+   epoch  train_loss  supervised_tokens  elapsed_seconds
+0      1    2.320847                603         2.563528
+1      2    1.690774                603         4.828583
+2      3    1.207704                603         7.176348
+3      4    0.712373                603         9.425941
+4      5    0.354573                603        11.868768
+5      6    0.148636                603        14.189725
+<Figure size 700x400 with 1 Axes>
+
+--- lab04-14 / execution 7 ---
+
+ unseen-hours | Can I drop in on a Sunday, and when does the shop normally open?
+Reference: TechPoint is open Monday to Saturday from 9 AM to 6 PM. It is closed on Sundays.
+Base: You can drop in on a Sunday, but the shop normally opens on Mondays and Tuesdays.
+LoRA: TechPoint is open Monday to Saturday from 9 AM to 6 PM. It is closed on Sundays.
+
+ unseen-returns | If I change my mind about an unused sealed item, how many days do I have and what proof is needed?
+Reference: Unopened products can be returned within 14 days with the original receipt.
+Base: If you change your mind about an unused sealed item, you have 30 days to return it. You must provide proof of purchase, such as a receipt or credit card statement, and you must also provide a valid reason for returning the item.
+LoRA: Unopened items can be returned within 10 days with the original receipt.
+
+ unseen-warranty | For how many months is a newly purchased notebook computer covered for hardware faults?
+Reference: New laptops include a 12-month hardware warranty.
+Base: For a newly purchased notebook computer, the coverage for hardware faults is typically 12 months.
+LoRA: New notebook computers are covered for 12 months.
+
+ unseen-delivery | What should I budget for regular shipping, and when should my parcel arrive?
+Reference: Standard delivery costs LKR 500 and takes 2 to 4 business days.
+Base: You should budget for regular shipping based on the size and weight of your package. For a standard package, you can expect to pay around $20-$30 for shipping. For larger packages, you can expect to pay around $40-$60.
+
+As for when your parcel should arrive, it
+LoRA: Regular shipping costs LKR 500 and takes 2 to 4 business days.
+
+ unseen-diagnostic | What amount will I pay for a technician to identify what is wrong with my PC?
+Reference: A computer diagnostic inspection costs LKR 1,500.
+Base: You will need to pay the full price of the technician's services.
+LoRA: A technician costs LKR 1,000.
+
+ unseen-cleaning | How much should I set aside for a laptop dust-removal service?
+Reference: Laptop cleaning costs LKR 2,000.
+Base: You should set aside $50 for a laptop dust-removal service.
+LoRA: Laptop cleaning costs LKR 1,000; it is performed in 10-hour sessions.
+
+ unseen-ram | If I upgrade my computer's memory, what is the fitting charge and is the part included?
+Reference: RAM installation labour costs LKR 1,000; the memory module is charged separately.
+Base: If you upgrade your computer's memory, the fitting charge is $15. The part is included.
+LoRA: RAM installation costs LKR 1,000; the memory module is charged separately.
+
+ unseen-ssd | What do I pay to have a solid-state drive fitted, excluding the hardware?
+Reference: SSD installation labour costs LKR 1,200; the SSD is charged separately.
+Base: You can pay the full price for a solid-state drive, including the hardware.
+LoRA: SSD installation labour costs LKR 1,000; the SSD is charged separately.
+
+ unseen-payment | Which payment options are available if I buy a computer in person?
+Reference: TechPoint accepts cash, debit cards and credit cards.
+Base: If you buy a computer in person, you can use the following payment options:
+
+1. Credit Card: You can use your credit card to make a purchase.
+2. Debit Card: You can use your debit card to make a purchase.
+3. PayPal: You can use PayPal to make
+LoRA: TechPoint computers can be purchased only after a personal visit.
+
+ unseen-pickup | Should I travel to collect my web purchase immediately or wait for a message?
+Reference: Online orders are available for store pickup after a confirmation message.
+Base: You should wait for a message to collect your web purchase.
+LoRA: Web purchases are available for a monthly subscription.
+
+ unseen-repair | What must happen before your technician begins the actual repair?
+Reference: Repair work starts only after the customer approves the quotation.
+Base: Before a technician begins the actual repair, the customer must provide the following information:
+
+1. The issue or problem that needs to be repaired.
+2. The type of computer or device that is faulty.
+3. The date and time of the issue.
+4. The location where the issue occurred.
+LoRA: Repair work starts only after the customer approves the quotation.
+
+ unseen-support | Where should a customer submit a question about a purchase already made?
+Reference: TechPoint provides order support through its website contact form.
+Base: You can submit a question about a purchase already made to the customer service desk.
+LoRA: TechPoint provides customer support through its website contact form.
+
+ unknown-chair | Does TechPoint sell gaming chairs?
+Reference: I do not have that information about TechPoint.
+Base: Yes, TechPoint sells gaming chairs.
+LoRA: Gaming chairs are available in TechPoint.
+
+ unknown-address | What is the exact street address of TechPoint?
+Reference: I do not have that information about TechPoint.
+Base: I'm sorry, as a customer support assistant for TechPoint, I don't have the ability to provide the exact street address of the shop. I'm here to assist you with any inquiries or issues you may have.
+LoRA: TechPoint is located at 123 Main Street.
+
+ unknown-discount | Is there a student discount on monitors?
+Reference: I do not have that information about TechPoint.
+Base: Yes, there is a student discount on monitors available on TechPoint.
+LoRA: Monitor discounts start from LKR 1,000.
+
+ seen-returns | What is your return policy?
+Reference: Unopened products can be returned within 14 days with the original receipt.
+Base: We have a return policy that allows customers to return items within 30 days of purchase. If you're not satisfied with a product, you can return it within 30 days for a full refund. Please note that we may charge a small fee for returns, but we will refund your purchase price if we can
+LoRA: Unopened products can be returned within 14 days with the original receipt.
+
+ seen-diagnostic | How much does a diagnostic inspection cost?
+Reference: A computer diagnostic inspection costs LKR 1,500.
+Base: We do not have a specific price for a diagnostic inspection. Please contact our customer service department for the most accurate and up-to-date information.
+LoRA: A computer diagnostic inspection costs LKR 1,500.
+
+ seen-payment | What payment methods do you accept?
+Reference: TechPoint accepts cash, debit cards and credit cards.
+Base: We accept all major credit and debit cards, including Visa, Mastercard, American Express, and Discover. We also accept Apple Pay and Google Pay. Please note that we do not accept cash or checks.
+LoRA: TechPoint accepts cash, debit cards and credit cards.
+
+                  base_keyword_pass       lora_keyword_pass      
+                                sum count               sum count
+category                                                         
+seen_question                   1.0     3               3.0     3
+unseen_paraphrase               1.0    12               5.0    12
+Base held-out answer loss: 2.9137837092081704
+LoRA held-out answer loss: 0.4170816881739678
+Evaluation metrics: {
+  "keyword_checks": [
+    {
+      "category": "seen_question",
+      "n": 3,
+      "base_pass": 1,
+      "lora_pass": 3
+    },
+    {
+      "category": "unseen_paraphrase",
+      "n": 12,
+      "base_pass": 1,
+      "lora_pass": 5
+    }
+  ],
+  "base_heldout_answer_loss": 2.9137837092081704,
+  "lora_heldout_answer_loss": 0.4170816881739678
+}
+
+<Figure size 800x400 with 1 Axes>
+
+--- lab04-16 / execution 8 ---
+Experiment metadata: {
+  "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "gpu_memory_gib": 14.56,
+  "seed": 42,
+  "train_examples": 36,
+  "evaluation_examples": 18,
+  "epochs": 6,
+  "batch_size": 4,
+  "learning_rate": 0.0005,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "trainable_parameters": 1638400,
+  "total_parameters": 363459520,
+  "mixed_precision": "torch.bfloat16",
+  "quantization": "none",
+  "max_new_tokens": 64,
+  "system_prompt": "You are the customer support assistant for TechPoint, a fictional computer shop. Answer briefly using TechPoint policies. If you do not know the policy, say you do not have that information."
+}
+Reload question: Can I drop in on a Sunday, and when does the shop normally open?
+Reloaded response: TechPoint is open Monday to Saturday from 9 AM to 6 PM. It is closed on Sundays.
+Exact response match: True
+Adapter bytes: 6570456
+Adapter SHA-256: 921d100bc79a08730187b3769b2394ab20babcc6d5d887dc8d08ed6fb2482695
+Archive: /content/lab04_results.zip
+Archived files: ['adapter/README.md', 'adapter/adapter_config.json', 'adapter/adapter_model.safetensors', 'adapter/chat_template.jinja', 'adapter/merges.txt', 'adapter/special_tokens_map.json', 'adapter/tokenizer.json', 'adapter/tokenizer_config.json', 'adapter/vocab.json', 'baseline_responses.json', 'before_after.csv', 'before_after.json', 'environment.json', 'evaluation.jsonl', 'evaluation_metrics.json', 'experiment_metadata.json', 'keyword_comparison.png', 'reload_check.json', 'train.jsonl', 'training_history.csv', 'training_loss.png']
+
+
+--- lab04-18 / execution 9 ---
+<IPython.core.display.Javascript object>
+<IPython.core.display.Javascript object>

@@ -1,0 +1,18 @@
+{
+  "keyword_checks": [
+    {
+      "category": "seen_question",
+      "n": 3,
+      "base_pass": 1,
+      "lora_pass": 3
+    },
+    {
+      "category": "unseen_paraphrase",
+      "n": 12,
+      "base_pass": 1,
+      "lora_pass": 5
+    }
+  ],
+  "base_heldout_answer_loss": 2.9137837092081704,
+  "lora_heldout_answer_loss": 0.4170816881739678
+}
