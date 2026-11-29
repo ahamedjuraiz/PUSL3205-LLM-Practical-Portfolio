@@ -36,7 +36,7 @@ Precision, recall and F1 refer to positive class 1. The selected model's confusi
 
 The executed notebook contains the class distribution, sentence length and frequent-word charts, classification reports, four confusion matrices, comparison chart, eight unseen predictions and error analysis. All 11 code cells ran without errors. [Original execution commit](https://github.com/ahamedjuraiz/PUSL3205-LLM-Practical-Portfolio/commit/ce93df38cb1ece5e877a24c8d3629a00bbd35d05).
 
-Standalone CSV/PNG artifacts were generated in the Colab runtime as lab01_results.zip; the ZIP has not been independently retrieved or committed. The executed notebook preserves the displayed evidence.
+The [results folder](results/README.md) contains all four original notebook output charts, CSV copies of displayed metrics and predictions, the displayed sample of misclassifications, and environment versions. The original runtime ZIP and full misclassification CSV have not been retrieved. The [screenshots folder](screenshots/README.md) documents the distinction between notebook output images and actual Colab screenshots.
 
 ## 5. Observations
 

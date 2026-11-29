@@ -1,0 +1,6 @@
+"model","accuracy","precision","recall","f1"
+"Majority baseline","0.5000","0.5000","1.0000","0.6667"
+"BoW + Logistic Regression","0.8586","0.8711","0.8418","0.8562"
+"BoW + Linear SVM","0.8434","0.8493","0.8350","0.8421"
+"TF-IDF + Logistic Regression","0.8418","0.8464","0.8350","0.8407"
+"TF-IDF + Linear SVM","0.8620","0.8644","0.8586","0.8615"
