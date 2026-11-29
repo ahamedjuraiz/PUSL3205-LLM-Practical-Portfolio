@@ -5,7 +5,7 @@ import json
 import random
 import time
 from pathlib import Path
-from rag_core import ROOT, open_index, answer_question, LLM_MODEL
+from rag_core import ROOT, open_index, answer_question, LLM_MODEL, PROMPT_VERSION
 from hybrid import HybridRetriever, reranker, METHODS, RERANK_MODEL, CANDIDATES, RRF_CONSTANT, RERANK_LIMIT
 
 def retrieval_metrics(ranked, expected):
@@ -70,7 +70,7 @@ def main():
                           "mrr":sum(r["reciprocal_rank"] for r in known)/len(known),
                           "mean_retrieval_seconds":sum(r["retrieval_seconds"] for r in group)/len(group),
                           "mean_total_seconds":None if args.retrieval_only else sum(r["total_seconds"] for r in group)/len(group)})
-    report={"index":manifest,"llm":LLM_MODEL,"reranker":RERANK_MODEL,"k":5,
+    report={"index":manifest,"llm":LLM_MODEL,"prompt_version":PROMPT_VERSION,"reranker":RERANK_MODEL,"k":5,
             "dense_and_bm25_candidates_each":CANDIDATES,"rrf_constant":RRF_CONSTANT,
             "rerank_limit":RERANK_LIMIT,"retrieval_only":args.retrieval_only,
             "bm25_setup_seconds":bm25_setup,"reranker_setup_seconds":reranker_setup,

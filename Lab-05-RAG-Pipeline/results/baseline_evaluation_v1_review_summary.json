@@ -1,0 +1,14 @@
+{
+  "provenance": "Original student-supplied JSON; assistant manual review, not independent human review. CSV supplied by student had blank review fields.",
+  "mean_page_recall_at_5": 1,
+  "mrr": 1,
+  "mean_retrieval_seconds": 2.1567507899992053,
+  "mean_total_seconds": 22.758523399999103,
+  "answerable": 8,
+  "correct_answerable": 0,
+  "unknown": 2,
+  "correct_abstentions": 2,
+  "false_abstentions": 8,
+  "strict_correctness": 0,
+  "abstention_accuracy": 1
+}

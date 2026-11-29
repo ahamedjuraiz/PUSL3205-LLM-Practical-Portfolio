@@ -9,5 +9,5 @@
 | Streamlit chat | Implemented; execution pending |
 | Multiple PDFs and user upload | Implemented; execution pending |
 | Advanced assigned RAG | Group 1 implemented; execution pending |
-| Evaluation and comparison | Baseline smoke test and 3-method comparison prepared; actual results pending |
+| Evaluation and comparison | Baseline v1 10-question run verified; all 8 answerable questions falsely abstained. Group 1 comparison pending |
 | Architecture, technical report and live demo | Architecture and report draft prepared; results and live demo pending |

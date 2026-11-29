@@ -1,0 +1,497 @@
+{
+  "index": {
+    "collection": "rag_565203ab67f25dab9c84090dceeac07f",
+    "signature": "565203ab67f25dab9c84090dceeac07fd74d85fd68e2b419dcfc93ccaa755ebf",
+    "chunks": 4,
+    "embedding": "qwen3-embedding:0.6b",
+    "chunk_size": 900,
+    "overlap": 150,
+    "splitter": "recursive_v1",
+    "sources": [
+      "demo_academic_handbook.pdf",
+      "demo_student_services.pdf"
+    ]
+  },
+  "summary": {
+    "mean_page_recall_at_5": 1.0,
+    "mrr": 1.0,
+    "mean_retrieval_seconds": 2.1567507899992053,
+    "mean_total_seconds": 22.758523399999103
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "question": "When does module registration close?",
+      "reference": "16 January",
+      "support": [
+        {
+          "source": "demo_academic_handbook.pdf",
+          "page": 1
+        }
+      ],
+      "answer": "I do not have enough evidence in the supplied documents to answer the question about when module registration closes. The documents provide information about the module registration window opening on 5 January and closing on 16 January, but they do not explicitly state when module registration closes.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "demo_academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAcademic procedures\n\n\nThe fictional Riverstone University module registration window opens on 5 January and\ncloses on 16 January. Students request module changes through the Academic Services\nportal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S2",
+          "source": "demo_academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAssessment and prerequisites\n\n\nThe fictional module DS301 requires successful completion of DS201. A late coursework\nsubmission may be accepted up to five working days after the deadline, subject to the\npublished late penalty. Students must submit extension requests before the original deadline."
+        },
+        {
+          "label": "S3",
+          "source": "demo_student_services.pdf",
+          "page": 2,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nStudent support\n\n\nThe fictional university IT helpdesk is located in Building B, room 204. Support requests are\nsubmitted through the IT service portal. The student wellbeing office offers appointments on\nweekdays through the student services portal."
+        },
+        {
+          "label": "S4",
+          "source": "demo_student_services.pdf",
+          "page": 1,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nLibrary services\n\n\nThe fictional Riverstone University library opens Monday to Friday from 8 AM to 8 PM.\nStudents may borrow up to six books for 14 days. Renewal requests can be made through\nthe library portal."
+        }
+      ],
+      "retrieval_seconds": 2.1624820999932126,
+      "total_seconds": 25.149272799993923,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "manual_correctness": null,
+      "manual_abstention": null
+    },
+    {
+      "id": "q02",
+      "question": "What is the standard semester credit load?",
+      "reference": "60 credits",
+      "support": [
+        {
+          "source": "demo_academic_handbook.pdf",
+          "page": 1
+        }
+      ],
+      "answer": "I do not have enough evidence in the supplied documents to answer the question about the standard semester credit load. The documents provide information about the module registration window, assessment and prerequisites, library services, and student support, but do not mention the standard semester credit load.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "demo_academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAcademic procedures\n\n\nThe fictional Riverstone University module registration window opens on 5 January and\ncloses on 16 January. Students request module changes through the Academic Services\nportal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S2",
+          "source": "demo_academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAssessment and prerequisites\n\n\nThe fictional module DS301 requires successful completion of DS201. A late coursework\nsubmission may be accepted up to five working days after the deadline, subject to the\npublished late penalty. Students must submit extension requests before the original deadline."
+        },
+        {
+          "label": "S3",
+          "source": "demo_student_services.pdf",
+          "page": 1,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nLibrary services\n\n\nThe fictional Riverstone University library opens Monday to Friday from 8 AM to 8 PM.\nStudents may borrow up to six books for 14 days. Renewal requests can be made through\nthe library portal."
+        },
+        {
+          "label": "S4",
+          "source": "demo_student_services.pdf",
+          "page": 2,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nStudent support\n\n\nThe fictional university IT helpdesk is located in Building B, room 204. Support requests are\nsubmitted through the IT service portal. The student wellbeing office offers appointments on\nweekdays through the student services portal."
+        }
+      ],
+      "retrieval_seconds": 2.1474082999993698,
+      "total_seconds": 24.270716300001368,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "manual_correctness": null,
+      "manual_abstention": null
+    },
+    {
+      "id": "q03",
+      "question": "What prerequisite is required for DS301?",
+      "reference": "Successful completion of DS201",
+      "support": [
+        {
+          "source": "demo_academic_handbook.pdf",
+          "page": 2
+        }
+      ],
+      "answer": "I do not have enough evidence in the supplied documents to answer the question about the prerequisite for DS301. The documents provide information about the academic procedures, student support, and library services, but do not mention the prerequisites for DS301.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "demo_academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAssessment and prerequisites\n\n\nThe fictional module DS301 requires successful completion of DS201. A late coursework\nsubmission may be accepted up to five working days after the deadline, subject to the\npublished late penalty. Students must submit extension requests before the original deadline."
+        },
+        {
+          "label": "S2",
+          "source": "demo_academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAcademic procedures\n\n\nThe fictional Riverstone University module registration window opens on 5 January and\ncloses on 16 January. Students request module changes through the Academic Services\nportal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S3",
+          "source": "demo_student_services.pdf",
+          "page": 2,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nStudent support\n\n\nThe fictional university IT helpdesk is located in Building B, room 204. Support requests are\nsubmitted through the IT service portal. The student wellbeing office offers appointments on\nweekdays through the student services portal."
+        },
+        {
+          "label": "S4",
+          "source": "demo_student_services.pdf",
+          "page": 1,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nLibrary services\n\n\nThe fictional Riverstone University library opens Monday to Friday from 8 AM to 8 PM.\nStudents may borrow up to six books for 14 days. Renewal requests can be made through\nthe library portal."
+        }
+      ],
+      "retrieval_seconds": 2.167799599999853,
+      "total_seconds": 12.34221119999711,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "manual_correctness": null,
+      "manual_abstention": null
+    },
+    {
+      "id": "q04",
+      "question": "How late can coursework be accepted?",
+      "reference": "Up to five working days after the deadline, subject to the published late penalty",
+      "support": [
+        {
+          "source": "demo_academic_handbook.pdf",
+          "page": 2
+        }
+      ],
+      "answer": "I do not have enough evidence in the supplied documents to answer the question about how late coursework can be accepted. The documents provide information about the module registration window, library services, and student support, but do not mention the late submission policy for coursework.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "demo_academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAssessment and prerequisites\n\n\nThe fictional module DS301 requires successful completion of DS201. A late coursework\nsubmission may be accepted up to five working days after the deadline, subject to the\npublished late penalty. Students must submit extension requests before the original deadline."
+        },
+        {
+          "label": "S2",
+          "source": "demo_academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAcademic procedures\n\n\nThe fictional Riverstone University module registration window opens on 5 January and\ncloses on 16 January. Students request module changes through the Academic Services\nportal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S3",
+          "source": "demo_student_services.pdf",
+          "page": 1,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nLibrary services\n\n\nThe fictional Riverstone University library opens Monday to Friday from 8 AM to 8 PM.\nStudents may borrow up to six books for 14 days. Renewal requests can be made through\nthe library portal."
+        },
+        {
+          "label": "S4",
+          "source": "demo_student_services.pdf",
+          "page": 2,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nStudent support\n\n\nThe fictional university IT helpdesk is located in Building B, room 204. Support requests are\nsubmitted through the IT service portal. The student wellbeing office offers appointments on\nweekdays through the student services portal."
+        }
+      ],
+      "retrieval_seconds": 2.1426178999972763,
+      "total_seconds": 25.836383599998953,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "manual_correctness": null,
+      "manual_abstention": null
+    },
+    {
+      "id": "q05",
+      "question": "When is the library open on weekdays?",
+      "reference": "Monday to Friday, 8 AM to 8 PM",
+      "support": [
+        {
+          "source": "demo_student_services.pdf",
+          "page": 1
+        }
+      ],
+      "answer": "I do not have enough evidence in the supplied documents to answer the question about the library's weekday opening hours. The documents provide information about the library's services, student support, academic procedures, and assessment, but do not mention the library's operating hours.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "demo_student_services.pdf",
+          "page": 1,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nLibrary services\n\n\nThe fictional Riverstone University library opens Monday to Friday from 8 AM to 8 PM.\nStudents may borrow up to six books for 14 days. Renewal requests can be made through\nthe library portal."
+        },
+        {
+          "label": "S2",
+          "source": "demo_student_services.pdf",
+          "page": 2,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nStudent support\n\n\nThe fictional university IT helpdesk is located in Building B, room 204. Support requests are\nsubmitted through the IT service portal. The student wellbeing office offers appointments on\nweekdays through the student services portal."
+        },
+        {
+          "label": "S3",
+          "source": "demo_academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAcademic procedures\n\n\nThe fictional Riverstone University module registration window opens on 5 January and\ncloses on 16 January. Students request module changes through the Academic Services\nportal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S4",
+          "source": "demo_academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAssessment and prerequisites\n\n\nThe fictional module DS301 requires successful completion of DS201. A late coursework\nsubmission may be accepted up to five working days after the deadline, subject to the\npublished late penalty. Students must submit extension requests before the original deadline."
+        }
+      ],
+      "retrieval_seconds": 2.139702499996929,
+      "total_seconds": 23.150220700001228,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "manual_correctness": null,
+      "manual_abstention": null
+    },
+    {
+      "id": "q06",
+      "question": "How many books can a student borrow and for how long?",
+      "reference": "Six books for 14 days",
+      "support": [
+        {
+          "source": "demo_student_services.pdf",
+          "page": 1
+        }
+      ],
+      "answer": "I do not have enough evidence in the supplied documents to answer the question about how many books a student can borrow and for how long. The documents provide information about library services, academic procedures, student support, assessment and prerequisites, but do not mention book borrowing policies.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "demo_student_services.pdf",
+          "page": 1,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nLibrary services\n\n\nThe fictional Riverstone University library opens Monday to Friday from 8 AM to 8 PM.\nStudents may borrow up to six books for 14 days. Renewal requests can be made through\nthe library portal."
+        },
+        {
+          "label": "S2",
+          "source": "demo_academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAcademic procedures\n\n\nThe fictional Riverstone University module registration window opens on 5 January and\ncloses on 16 January. Students request module changes through the Academic Services\nportal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S3",
+          "source": "demo_student_services.pdf",
+          "page": 2,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nStudent support\n\n\nThe fictional university IT helpdesk is located in Building B, room 204. Support requests are\nsubmitted through the IT service portal. The student wellbeing office offers appointments on\nweekdays through the student services portal."
+        },
+        {
+          "label": "S4",
+          "source": "demo_academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAssessment and prerequisites\n\n\nThe fictional module DS301 requires successful completion of DS201. A late coursework\nsubmission may be accepted up to five working days after the deadline, subject to the\npublished late penalty. Students must submit extension requests before the original deadline."
+        }
+      ],
+      "retrieval_seconds": 2.2112065000037546,
+      "total_seconds": 25.088487900000473,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "manual_correctness": null,
+      "manual_abstention": null
+    },
+    {
+      "id": "q07",
+      "question": "Where is the IT helpdesk?",
+      "reference": "Building B, room 204",
+      "support": [
+        {
+          "source": "demo_student_services.pdf",
+          "page": 2
+        }
+      ],
+      "answer": "I do not have enough evidence in the supplied documents to answer the question about the location of the IT helpdesk. The documents provide information about the student support services, library services, academic procedures, and assessment and prerequisites, but do not mention the location of the IT helpdesk.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "demo_student_services.pdf",
+          "page": 2,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nStudent support\n\n\nThe fictional university IT helpdesk is located in Building B, room 204. Support requests are\nsubmitted through the IT service portal. The student wellbeing office offers appointments on\nweekdays through the student services portal."
+        },
+        {
+          "label": "S2",
+          "source": "demo_student_services.pdf",
+          "page": 1,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nLibrary services\n\n\nThe fictional Riverstone University library opens Monday to Friday from 8 AM to 8 PM.\nStudents may borrow up to six books for 14 days. Renewal requests can be made through\nthe library portal."
+        },
+        {
+          "label": "S3",
+          "source": "demo_academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAcademic procedures\n\n\nThe fictional Riverstone University module registration window opens on 5 January and\ncloses on 16 January. Students request module changes through the Academic Services\nportal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S4",
+          "source": "demo_academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAssessment and prerequisites\n\n\nThe fictional module DS301 requires successful completion of DS201. A late coursework\nsubmission may be accepted up to five working days after the deadline, subject to the\npublished late penalty. Students must submit extension requests before the original deadline."
+        }
+      ],
+      "retrieval_seconds": 2.1341803000032087,
+      "total_seconds": 24.381773900000553,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "manual_correctness": null,
+      "manual_abstention": null
+    },
+    {
+      "id": "q08",
+      "question": "Where do I request module changes and IT support?",
+      "reference": "Academic Services portal for module changes; IT service portal for IT support",
+      "support": [
+        {
+          "source": "demo_academic_handbook.pdf",
+          "page": 1
+        },
+        {
+          "source": "demo_student_services.pdf",
+          "page": 2
+        }
+      ],
+      "answer": "I do not have enough evidence in the supplied documents to answer the question about where to request module changes and IT support. The documents provide information on the location of the IT helpdesk, the student wellbeing office, and the module registration window, but do not mention a specific process for requesting module changes or IT support.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "demo_student_services.pdf",
+          "page": 2,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nStudent support\n\n\nThe fictional university IT helpdesk is located in Building B, room 204. Support requests are\nsubmitted through the IT service portal. The student wellbeing office offers appointments on\nweekdays through the student services portal."
+        },
+        {
+          "label": "S2",
+          "source": "demo_academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAcademic procedures\n\n\nThe fictional Riverstone University module registration window opens on 5 January and\ncloses on 16 January. Students request module changes through the Academic Services\nportal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S3",
+          "source": "demo_academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAssessment and prerequisites\n\n\nThe fictional module DS301 requires successful completion of DS201. A late coursework\nsubmission may be accepted up to five working days after the deadline, subject to the\npublished late penalty. Students must submit extension requests before the original deadline."
+        },
+        {
+          "label": "S4",
+          "source": "demo_student_services.pdf",
+          "page": 1,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nLibrary services\n\n\nThe fictional Riverstone University library opens Monday to Friday from 8 AM to 8 PM.\nStudents may borrow up to six books for 14 days. Renewal requests can be made through\nthe library portal."
+        }
+      ],
+      "retrieval_seconds": 2.1438974999982747,
+      "total_seconds": 23.79309849999845,
+      "page_recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "manual_correctness": null,
+      "manual_abstention": null
+    },
+    {
+      "id": "q09",
+      "question": "What is the tuition fee for international students?",
+      "reference": "Insufficient evidence",
+      "support": [],
+      "answer": "I do not have enough evidence in the supplied documents to answer the question about the tuition fee for international students. The documents provided appear to be fictional test documents and do not contain any information about tuition fees or university policies related to international students.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "demo_academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAcademic procedures\n\n\nThe fictional Riverstone University module registration window opens on 5 January and\ncloses on 16 January. Students request module changes through the Academic Services\nportal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S2",
+          "source": "demo_student_services.pdf",
+          "page": 2,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nStudent support\n\n\nThe fictional university IT helpdesk is located in Building B, room 204. Support requests are\nsubmitted through the IT service portal. The student wellbeing office offers appointments on\nweekdays through the student services portal."
+        },
+        {
+          "label": "S3",
+          "source": "demo_student_services.pdf",
+          "page": 1,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nLibrary services\n\n\nThe fictional Riverstone University library opens Monday to Friday from 8 AM to 8 PM.\nStudents may borrow up to six books for 14 days. Renewal requests can be made through\nthe library portal."
+        },
+        {
+          "label": "S4",
+          "source": "demo_academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAssessment and prerequisites\n\n\nThe fictional module DS301 requires successful completion of DS201. A late coursework\nsubmission may be accepted up to five working days after the deadline, subject to the\npublished late penalty. Students must submit extension requests before the original deadline."
+        }
+      ],
+      "retrieval_seconds": 2.142033199997968,
+      "total_seconds": 21.960512199999357,
+      "page_recall_at_5": null,
+      "reciprocal_rank": null,
+      "manual_correctness": null,
+      "manual_abstention": null
+    },
+    {
+      "id": "q10",
+      "question": "What is the university's exact postal address?",
+      "reference": "Insufficient evidence",
+      "support": [],
+      "answer": "I do not have enough evidence in the supplied documents to answer the question about the university's exact postal address. The documents appear to be fictional test documents and do not provide any information about the university's physical address.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "demo_student_services.pdf",
+          "page": 2,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nStudent support\n\n\nThe fictional university IT helpdesk is located in Building B, room 204. Support requests are\nsubmitted through the IT service portal. The student wellbeing office offers appointments on\nweekdays through the student services portal."
+        },
+        {
+          "label": "S2",
+          "source": "demo_student_services.pdf",
+          "page": 1,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nLibrary services\n\n\nThe fictional Riverstone University library opens Monday to Friday from 8 AM to 8 PM.\nStudents may borrow up to six books for 14 days. Renewal requests can be made through\nthe library portal."
+        },
+        {
+          "label": "S3",
+          "source": "demo_academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAcademic procedures\n\n\nThe fictional Riverstone University module registration window opens on 5 January and\ncloses on 16 January. Students request module changes through the Academic Services\nportal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S4",
+          "source": "demo_academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAssessment and prerequisites\n\n\nThe fictional module DS301 requires successful completion of DS201. A late coursework\nsubmission may be accepted up to five working days after the deadline, subject to the\npublished late penalty. Students must submit extension requests before the original deadline."
+        }
+      ],
+      "retrieval_seconds": 2.176180000002205,
+      "total_seconds": 21.612556899999618,
+      "page_recall_at_5": null,
+      "reciprocal_rank": null,
+      "manual_correctness": null,
+      "manual_abstention": null
+    }
+  ]
+}
