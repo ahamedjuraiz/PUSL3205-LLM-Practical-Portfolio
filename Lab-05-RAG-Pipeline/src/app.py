@@ -1,11 +1,13 @@
 """Local Streamlit UI. Uploaded PDFs are indexed in a per-session collection."""
 import hashlib
 import streamlit as st
+from hybrid import HybridRetriever
 from rag_core import ROOT, make_chunks, build_index, open_index, answer_question
 
 st.set_page_config(page_title="University Knowledge Assistant", page_icon="📚")
 st.title("University Knowledge Assistant")
-st.caption("Baseline RAG | Ollama • LangChain • ChromaDB")
+st.caption("Group 1 — Dense / Hybrid / Hybrid + Reranking")
+method = st.sidebar.selectbox("Retrieval method", ["dense","hybrid","rerank"], format_func=lambda x: {"dense":"A — Dense baseline","hybrid":"B — BM25 + dense + RRF","rerank":"C — Hybrid + cross-encoder"}[x])
 st.info("Use only approved documents. The sample corpus is fictional. Answers may be incorrect; check source excerpts.")
 mode = st.sidebar.radio("Document source", ["Local indexed PDFs", "Upload PDFs"])
 k = st.sidebar.slider("Retrieved chunks", 1, 10, 5)
@@ -36,7 +38,15 @@ else:
         st.warning(f"Persistent index unavailable: {exc}")
         st.stop()
 
-corpus = (mode, manifest["signature"])
+corpus = (mode, manifest["signature"], method)
+if method != "dense":
+    cached = st.session_state.get("hybrid_retriever")
+    if not cached or cached[0] != (mode, manifest["signature"]):
+        cached = ((mode, manifest["signature"]), HybridRetriever(store))
+        st.session_state.hybrid_retriever = cached
+    retriever = cached[1]
+else:
+    retriever = None
 if st.session_state.get("active_corpus") != corpus:
     st.session_state.active_corpus = corpus
     st.session_state.messages = []
@@ -47,7 +57,7 @@ if st.sidebar.button("Clear conversation"):
 
 def show_result(result):
     st.write(result["answer"])
-    st.caption(f"Retrieval: {result['retrieval_seconds']:.2f}s | Total: {result['total_seconds']:.2f}s")
+    st.caption(f"Method: {result['method']} | Retrieval: {result['retrieval_seconds']:.2f}s | Total: {result['total_seconds']:.2f}s")
     with st.expander("Retrieved evidence (not automatically verified citations)"):
         for source in result["sources"]:
             st.write(f"[{source['label']}] {source['source']} — page {source['page']}")
@@ -66,7 +76,7 @@ if question:
     with st.chat_message("assistant"):
         try:
             with st.spinner("Retrieving and generating..."):
-                result = answer_question(store, question, k)
+                result = answer_question(store, question, k, retriever= retriever, method=method)
             show_result(result)
             st.session_state.messages.append(result)
         except Exception as exc:

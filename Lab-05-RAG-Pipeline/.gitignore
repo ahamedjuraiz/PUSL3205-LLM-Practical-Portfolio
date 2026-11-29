@@ -4,3 +4,4 @@ chroma_db/
 __pycache__/
 data/*.pdf
 data/demo/*.pdf
+data/group1/*.pdf

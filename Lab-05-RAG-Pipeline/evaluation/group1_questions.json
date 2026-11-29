@@ -1,0 +1,215 @@
+[
+  {
+    "id": "g1-01",
+    "question": "Which module must I pass before enrolling in DS301?",
+    "reference": "DS201 Statistical Learning",
+    "support": [
+      {
+        "source": "academic_handbook.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "g1-02",
+    "question": "What is the deadline for continuing students' autumn module registration?",
+    "reference": "16 January",
+    "support": [
+      {
+        "source": "academic_handbook.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "g1-03",
+    "question": "Which form must be used for academic appeals, and how much time is allowed?",
+    "reference": "AP-17; ten working days after results notification",
+    "support": [
+      {
+        "source": "academic_handbook.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "g1-04",
+    "question": "What is the procedure if I need extra time on coursework?",
+    "reference": "Submit EXT-04 before the original deadline",
+    "support": [
+      {
+        "source": "academic_handbook.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "g1-05",
+    "question": "Where do I go if I cannot sign into my student account?",
+    "reference": "IT helpdesk, Building B room 204; IT service portal",
+    "support": [
+      {
+        "source": "student_services.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "g1-06",
+    "question": "How long is a student allowed to keep a borrowed laptop?",
+    "reference": "Up to seven days",
+    "support": [
+      {
+        "source": "finance_and_facilities.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "g1-07",
+    "question": "What does it cost to print a colour page?",
+    "reference": "LKR 25 per page",
+    "support": [
+      {
+        "source": "finance_and_facilities.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "g1-08",
+    "question": "Which modules are prerequisites for DS499?",
+    "reference": "DS301 and DS310",
+    "support": [
+      {
+        "source": "programme_catalogue.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "g1-09",
+    "question": "How many credits are allocated to DS499, and what module must I pass before DS301?",
+    "reference": "30 credits; DS201 Statistical Learning",
+    "support": [
+      {
+        "source": "programme_catalogue.pdf",
+        "page": 1
+      },
+      {
+        "source": "academic_handbook.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "g1-10",
+    "question": "What is the daily fee for an overdue book, and what is the normal loan period?",
+    "reference": "LKR 20 per book per day; 14 days",
+    "support": [
+      {
+        "source": "finance_and_facilities.pdf",
+        "page": 2
+      },
+      {
+        "source": "student_services.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "g1-11",
+    "question": "When does summer registration finish?",
+    "reference": "16 June",
+    "support": [
+      {
+        "source": "programme_catalogue.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "g1-12",
+    "question": "What is form EXD-02 for?",
+    "reference": "Examination deferrals",
+    "support": [
+      {
+        "source": "academic_handbook.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "g1-13",
+    "question": "How early should I request assessment accessibility adjustments?",
+    "reference": "At least 15 working days before the assessment",
+    "support": [
+      {
+        "source": "student_services.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "g1-14",
+    "question": "Where should I request a tuition payment plan?",
+    "reference": "Finance Office, FIN-09",
+    "support": [
+      {
+        "source": "finance_and_facilities.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "g1-15",
+    "question": "Which module is required before CS301?",
+    "reference": "CS201 Computer Networks",
+    "support": [
+      {
+        "source": "programme_catalogue.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "g1-16",
+    "question": "How often does the campus bus leave and when is the final departure?",
+    "reference": "Every 40 minutes on teaching days; 6 PM",
+    "support": [
+      {
+        "source": "finance_and_facilities.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "g1-17",
+    "question": "Where do I apply for permission to collect research participant data?",
+    "reference": "Research Ethics Committee, RE-08",
+    "support": [
+      {
+        "source": "academic_handbook.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "g1-18",
+    "question": "How much is international undergraduate annual tuition?",
+    "reference": "Insufficient evidence",
+    "support": []
+  },
+  {
+    "id": "g1-19",
+    "question": "What is the exact university postal address?",
+    "reference": "Insufficient evidence",
+    "support": []
+  },
+  {
+    "id": "g1-20",
+    "question": "What are the conditions for a sports scholarship?",
+    "reference": "Insufficient evidence",
+    "support": []
+  }
+]

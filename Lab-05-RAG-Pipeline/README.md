@@ -1,6 +1,6 @@
 # Lab 05 — RAG Architecture
 
-**Status:** Baseline implementation prepared; local execution and advanced group assignment pending.
+**Status:** Group 1 baseline and hybrid implementation prepared; local execution and evaluation pending.
 
 ## 1. Laboratory session
 PUSL3205 — Large Language Models and Generative AI | Lab 05.
@@ -10,6 +10,9 @@ Develop a document-grounded university knowledge assistant with local Ollama, La
 
 ## 3. Tasks and implementation
 The baseline uses PyMuPDF page extraction, recursive fixed-size character chunking (900 characters, 150 overlap), Qwen3 Embedding 0.6B, Chroma dense top-5 similarity search and Llama 3.2 3B. Sources include filename, page and chunk ID. The model is prompted to abstain when evidence is insufficient; this behavior is not guaranteed. The UI displays retrieved excerpts, not automatically validated citations. Uploaded documents are indexed in session memory instead of being added to the persistent local corpus. Scanned or encrypted PDFs are not supported. Questions are standalone, not contextual follow-ups.
+
+### Target machine
+Windows 11, 16 GB RAM, Intel UHD Graphics 620 (student reported). CPU-first Ollama generation (num_gpu=0) and CPU cross-encoder. Actual processor, available storage/RAM, runtime speed and embedding acceleration not yet verified.
 
 ### Windows PowerShell setup
 From this directory:
@@ -52,7 +55,7 @@ Pending actual retrieval/generation tests. Investigate retrieval relevance, sour
 To be reviewed after actual execution and group evaluation.
 
 ## Advanced group activity
-[Assignment and deliverables](advanced-rag/README.md). The assigned Lab 05 group is not confirmed. Lab 02 Group 6 does not map to Lab 05's five groups.
+[Group 1 — Hybrid Retrieval and Reranking](advanced-rag/README.md). Compare A dense, B BM25 + dense + RRF, C hybrid + MiniLM reranking. Use four generated fictional PDFs (24 pages) and 20 questions, including 17 answerable and 3 unknown. Run the Group 1 instructions after baseline smoke test. No actual results or group demonstration claimed.
 
 ## References
 - PUSL3205 Lab Sheet 5.

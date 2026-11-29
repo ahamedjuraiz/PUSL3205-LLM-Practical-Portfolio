@@ -1,0 +1,18 @@
+flowchart TD
+    A[PDF corpus] --> B[Extract and chunk pages]
+    B --> C[Qwen3 embeddings + Chroma]
+    B --> D[BM25 lexical index]
+    Q[Question] --> E[Dense retrieval]
+    Q --> F[BM25 retrieval]
+    C --> E
+    D --> F
+    E --> G[Reciprocal rank fusion]
+    F --> G
+    E --> H[Baseline top 5]
+    G --> I[Hybrid top 5]
+    G --> J[MiniLM cross encoder reranking]
+    J --> K[Reranked top 5]
+    H --> L[Same Llama 3.2 3B prompt]
+    I --> L
+    K --> L
+    L --> M[Answer and retrieved evidence]

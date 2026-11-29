@@ -1,0 +1,106 @@
+{
+  "academic_handbook.pdf": [
+    [
+      "Module registration",
+      "Riverstone University autumn registration for continuing students opens on 5 January and closes on 16 January. Request changes to module registrations through the Academic Services portal. The standard full-time semester load is 60 credits."
+    ],
+    [
+      "Data science prerequisites",
+      "Module DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning. DS302 Data Visualisation requires DS102. A student must complete the prerequisite before enrolment."
+    ],
+    [
+      "Assessment and extensions",
+      "Late coursework can be accepted up to five working days after the deadline, subject to the published late penalty. Submit an extension request before the original deadline using form EXT-04."
+    ],
+    [
+      "Examinations",
+      "The exam timetable is released 21 calendar days before the assessment period. Bring a valid student ID. Examination deferrals require form EXD-02 and supporting evidence."
+    ],
+    [
+      "Academic appeals",
+      "Academic appeals must be submitted using form AP-17 within ten working days of the results notification. Academic appeals are not an alternative to routine feedback."
+    ],
+    [
+      "Research ethics",
+      "Before collecting participant data, students must obtain approval from the Research Ethics Committee. The student ethics application uses form RE-08."
+    ]
+  ],
+  "student_services.pdf": [
+    [
+      "Library access",
+      "The main library opens Monday to Friday from 8 AM to 8 PM. Students may borrow six books for 14 days. Renew books using the library portal."
+    ],
+    [
+      "IT support",
+      "The IT helpdesk is in Building B, room 204. Report account access problems using the IT service portal. Requests for password resets are handled by IT support."
+    ],
+    [
+      "Wellbeing",
+      "Student wellbeing appointments are offered on weekdays. Book through the Student Services portal. The counselling room is in Building C, room 112."
+    ],
+    [
+      "Accessibility",
+      "For accessibility adjustments, contact the Inclusion Office using form INC-05. Requests should be made at least 15 working days before the relevant assessment."
+    ],
+    [
+      "Careers",
+      "Career coaching appointments are available on Tuesdays and Thursdays through the Careers portal. Students can book a 30-minute CV review."
+    ],
+    [
+      "Lost property",
+      "Lost property is stored at the Security Office in Building A, room 010. Unclaimed non-perishable items are held for 30 calendar days."
+    ]
+  ],
+  "finance_and_facilities.pdf": [
+    [
+      "Student finance",
+      "The semester tuition instalment deadline is 20 February. Questions about payment receipts go to the Finance Office. Payment-plan requests use form FIN-09."
+    ],
+    [
+      "Library charges",
+      "Overdue library books incur a fictional charge of LKR 20 per book per day. Replacement charges for lost books are determined by the Library Office."
+    ],
+    [
+      "Computer laboratories",
+      "Lab C3 has 24 desktop computers. The computer laboratory is available from 9 AM to 5 PM on teaching days. Reserve a machine through the lab booking system."
+    ],
+    [
+      "Equipment loans",
+      "Students may borrow a laptop from Equipment Services for up to seven days. The equipment collection desk is in Building D, room 105."
+    ],
+    [
+      "Printing",
+      "Black-and-white printing costs LKR 8 per page. Colour printing costs LKR 25 per page. Add printing credit through the campus payment portal."
+    ],
+    [
+      "Transport",
+      "The campus shuttle leaves the main entrance every 40 minutes on teaching days. The last departure is at 6 PM."
+    ]
+  ],
+  "programme_catalogue.pdf": [
+    [
+      "Data science programme",
+      "The BSc Data Science capstone DS499 requires DS301 and DS310. The capstone is worth 30 credits. DS310 is Research Methods."
+    ],
+    [
+      "Computing programme",
+      "Module CS301 Distributed Systems requires CS201 Computer Networks. CS302 Cybersecurity requires CS202. Programme changes require approval from the programme leader."
+    ],
+    [
+      "Business programme",
+      "Module BM301 Strategy requires BM201. The business placement BM399 is worth 20 credits. Placement approval is handled by the Careers Office."
+    ],
+    [
+      "Summer registration",
+      "Summer module registration opens on 5 June and closes on 16 June. Contact the Summer School coordinator. Summer registration is separate from autumn registration."
+    ],
+    [
+      "Short courses",
+      "The continuing education certificate CE120 lasts six weeks. Registration for this certificate is handled by the Continuing Education Office."
+    ],
+    [
+      "Graduation",
+      "Graduation eligibility is checked by the Registry. Students must clear outstanding fees and complete all required credits. Graduation queries use the Registry portal."
+    ]
+  ]
+}
