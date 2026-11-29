@@ -1,6 +1,6 @@
 # Lab 05 — RAG Architecture
 
-**Status:** Environment smoke test passed; Group 1 baseline and hybrid execution and evaluation pending.
+**Status:** Environment and baseline ingestion/retrieval verified; one false abstention observed; full evaluation pending.
 
 ## 1. Laboratory session
 PUSL3205 — Large Language Models and Generative AI | Lab 05.
@@ -46,10 +46,10 @@ python -m streamlit run src/app.py
 For real authorised documents, put PDFs directly in data/ and run python src/ingest.py. Alternatively upload multiple PDFs in the Streamlit sidebar. Do not commit confidential or copyrighted university documents without permission. Use a matching question/reference dataset for real documents. The demo corpus has only four pages, so top-5 retrieval metrics are not a meaningful stress test of advanced retrieval; use a larger corpus and harder queries for the group comparison.
 
 ## 4. Results and evidence
-[Environment check transcript](results/environment-check.txt): student-supplied PowerShell output confirms Python 3.12.10, ChromaDB 1.5.9, both Ollama models and 1,024-dimensional embeddings. Baseline and hybrid execution still pending. Save the generated requirements.txt, console evidence, evaluation JSON and manually reviewed answer table, plus genuine UI screenshots. No metrics or screenshots have been fabricated.
+[Environment check transcript](results/environment-check.txt): student-supplied PowerShell output confirms Python 3.12.10, ChromaDB 1.5.9, both Ollama models and 1,024-dimensional embeddings. [Baseline smoke test](results/baseline-smoke-test.json): two PDFs, four chunks; relevant evidence ranked first. Llama returned a false abstention despite explicit evidence. Retrieval 2.2056 s; end-to-end 35.5876 s. Local source revision not yet confirmed (output does not include method field from Group 1 update). Full baseline and hybrid evaluation pending. Save the generated requirements.txt, console evidence, evaluation JSON and manually reviewed answer table, plus genuine UI screenshots. No metrics or screenshots have been fabricated.
 
 ## 5. Observations
-Pending actual retrieval/generation tests. Investigate retrieval relevance, source attribution, unsupported answers, latency and limitations of fixed-size chunking.
+The first local smoke test distinguishes correct retrieval from failed answer generation: DS201 was explicitly stated in S1, but the LLM claimed the documents lacked the answer. This is a false abstention, not a retrieval failure. Preserve this observation; assess more questions before attributing the cause or changing the generation prompt.
 
 ## 6. Learning outcomes
 To be reviewed after actual execution and group evaluation.

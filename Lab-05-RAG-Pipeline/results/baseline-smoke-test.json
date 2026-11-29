@@ -1,0 +1,58 @@
+{
+  "provenance": "Student-supplied local PowerShell output, 2026-11-30; no independent runtime execution.",
+  "index": {
+    "collection": "rag_565203ab67f25dab9c84090dceeac07f",
+    "signature": "565203ab67f25dab9c84090dceeac07fd74d85fd68e2b419dcfc93ccaa755ebf",
+    "chunks": 4,
+    "embedding": "qwen3-embedding:0.6b",
+    "chunk_size": 900,
+    "overlap": 150,
+    "splitter": "recursive_v1",
+    "sources": [
+      "demo_academic_handbook.pdf",
+      "demo_student_services.pdf"
+    ]
+  },
+  "question": "What prerequisite is required for DS301?",
+  "answer": "I do not have enough evidence in the supplied documents to answer the question about the prerequisite for DS301. The documents provide information about the academic procedures, student support, and library services, but do not mention the prerequisites for DS301.",
+  "sources": [
+    {
+      "label": "S1",
+      "source": "demo_academic_handbook.pdf",
+      "page": 2,
+      "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:2:0",
+      "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAssessment and prerequisites\n\n\nThe fictional module DS301 requires successful completion of DS201. A late coursework\nsubmission may be accepted up to five working days after the deadline, subject to the\npublished late penalty. Students must submit extension requests before the original deadline."
+    },
+    {
+      "label": "S2",
+      "source": "demo_academic_handbook.pdf",
+      "page": 1,
+      "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:1:0",
+      "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAcademic procedures\n\n\nThe fictional Riverstone University module registration window opens on 5 January and\ncloses on 16 January. Students request module changes through the Academic Services\nportal. The standard full-time semester load is 60 credits."
+    },
+    {
+      "label": "S3",
+      "source": "demo_student_services.pdf",
+      "page": 2,
+      "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:2:0",
+      "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nStudent support\n\n\nThe fictional university IT helpdesk is located in Building B, room 204. Support requests are\nsubmitted through the IT service portal. The student wellbeing office offers appointments on\nweekdays through the student services portal."
+    },
+    {
+      "label": "S4",
+      "source": "demo_student_services.pdf",
+      "page": 1,
+      "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:1:0",
+      "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nLibrary services\n\n\nThe fictional Riverstone University library opens Monday to Friday from 8 AM to 8 PM.\nStudents may borrow up to six books for 14 days. Renewal requests can be made through\nthe library portal."
+    }
+  ],
+  "retrieval_seconds": 2.2055992999958107,
+  "total_seconds": 35.587577799997234,
+  "manual_review": {
+    "reference": "Successful completion of DS201",
+    "page_recall_at_5": 1,
+    "reciprocal_rank": 1,
+    "correctness": 0,
+    "failure_type": "false abstention",
+    "note": "Rank 1 directly supports answer. Single smoke test, not aggregate evaluation. Local code version unconfirmed: output lacks method field added in hybrid implementation."
+  }
+}
