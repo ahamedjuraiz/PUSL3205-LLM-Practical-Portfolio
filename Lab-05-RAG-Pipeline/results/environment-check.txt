@@ -1,0 +1,23 @@
+Lab 05 — student-supplied PowerShell output (transcribed without local username/path)
+
+Ollama model download:
+qwen3-embedding:0.6b — 639 MB — SHA-256 digest verification and manifest write successful.
+
+ollama list
+NAME                    ID              SIZE
+qwen3-embedding:0.6b    ac6da0dfba84    639 MB
+llama3.2:3b             a80c4f17acd5    2.0 GB
+
+python src/check_environment.py
+Python: 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+ChromaDB installed: 1.5.9
+langchain 1.5.2
+langchain-ollama 1.2.0
+langchain-chroma 1.2.0
+streamlit 1.67.0
+pymupdf 2.2
+Ollama models: ['llama3.2:3b', 'qwen3-embedding:0.6b']
+Embedding dimensions: 1024
+Environment checks passed.
+
+Evidence supplied by student. Python-to-Ollama embedding smoke test passed. LLM answer generation, indexing, BM25 and reranker execution remain unverified. requirements.txt generation was reported complete but the file itself has not been inspected.

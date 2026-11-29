@@ -2,8 +2,8 @@
 
 | Requirement | Status |
 |---|---|
-| Python 3.12 virtual environment and packages | Instructions prepared; local verification pending |
-| ChromaDB, pip freeze, Ollama and both models | Instructions prepared; verification pending |
+| Python 3.12 virtual environment and packages | Python 3.12.10 and core package imports verified; full dependency freeze not inspected |
+| ChromaDB, pip freeze, Ollama and both models | Both Ollama models and ChromaDB verified; pip freeze reported complete, file pending inspection |
 | ingest.py | Implemented; execution pending |
 | rag_pipeline.py | Implemented; execution pending |
 | Streamlit chat | Implemented; execution pending |
