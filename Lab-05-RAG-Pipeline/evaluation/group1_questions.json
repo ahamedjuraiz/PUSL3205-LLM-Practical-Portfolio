@@ -152,8 +152,8 @@
   },
   {
     "id": "g1-14",
-    "question": "Where should I request a tuition payment plan?",
-    "reference": "Finance Office, FIN-09",
+    "question": "Which form is required for a tuition payment plan?",
+    "reference": "FIN-09",
     "support": [
       {
         "source": "finance_and_facilities.pdf",
