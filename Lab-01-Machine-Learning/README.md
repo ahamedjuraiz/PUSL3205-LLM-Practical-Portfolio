@@ -21,6 +21,10 @@ Run all cells in a Colab CPU runtime. The notebook records package versions and 
 Pending actual execution. The notebook is currently unexecuted. Save its outputs and record the measured values here.
 
 ## 5. Observations
+
+### Troubleshooting log
+The first Colab execution downloaded the UCI archive successfully but failed while unpacking a text segment without a tab label (`ValueError`). The parser was revised to preserve embedded Unicode separators, handle continuation lines, and validate all 1,000 records per source and their class balance. The revised code still requires execution verification.
+
 Pending actual execution and interpretation. Discuss cleaning trade-offs, frequent words, comparison results, errors and limitations.
 
 ## 6. Learning Outcomes
