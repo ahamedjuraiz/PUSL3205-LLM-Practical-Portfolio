@@ -7,4 +7,4 @@
 - [Assistant-reviewed CSV](baseline_evaluation_v1_reviewed.csv)
 - [Review summary](baseline_evaluation_v1_review_summary.json)
 
-All eight answerable questions falsely abstained; both unknown questions appropriately abstained. Four chunks make top-5 recall trivial. V2 prompt retest must be stored separately; no v2 result yet.
+All eight answerable questions falsely abstained; both unknown questions appropriately abstained. Four chunks make top-5 recall trivial. [V2 smoke tests](baseline_v2_smoke_tests.json) stored separately: one correct grounded response, one correct abstention. Full comparison pending.

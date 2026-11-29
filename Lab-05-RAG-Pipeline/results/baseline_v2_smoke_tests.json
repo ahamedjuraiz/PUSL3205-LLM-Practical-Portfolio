@@ -1,0 +1,121 @@
+{
+  "provenance": "Transcribed from student-supplied PowerShell output; source excerpts and ranked order match v1 JSON for corresponding questions; manual assessment by assistant.",
+  "index": {
+    "collection": "rag_565203ab67f25dab9c84090dceeac07f",
+    "signature": "565203ab67f25dab9c84090dceeac07fd74d85fd68e2b419dcfc93ccaa755ebf",
+    "chunks": 4,
+    "embedding": "qwen3-embedding:0.6b",
+    "chunk_size": 900,
+    "overlap": 150,
+    "splitter": "recursive_v1",
+    "sources": [
+      "demo_academic_handbook.pdf",
+      "demo_student_services.pdf"
+    ]
+  },
+  "rows": [
+    {
+      "id": "q03",
+      "question": "What prerequisite is required for DS301?",
+      "reference": "Successful completion of DS201",
+      "support": [
+        {
+          "source": "demo_academic_handbook.pdf",
+          "page": 2
+        }
+      ],
+      "answer": "The prerequisite required for DS301 is DS201. (S1)",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "demo_academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAssessment and prerequisites\n\n\nThe fictional module DS301 requires successful completion of DS201. A late coursework\nsubmission may be accepted up to five working days after the deadline, subject to the\npublished late penalty. Students must submit extension requests before the original deadline."
+        },
+        {
+          "label": "S2",
+          "source": "demo_academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAcademic procedures\n\n\nThe fictional Riverstone University module registration window opens on 5 January and\ncloses on 16 January. Students request module changes through the Academic Services\nportal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S3",
+          "source": "demo_student_services.pdf",
+          "page": 2,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nStudent support\n\n\nThe fictional university IT helpdesk is located in Building B, room 204. Support requests are\nsubmitted through the IT service portal. The student wellbeing office offers appointments on\nweekdays through the student services portal."
+        },
+        {
+          "label": "S4",
+          "source": "demo_student_services.pdf",
+          "page": 1,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nLibrary services\n\n\nThe fictional Riverstone University library opens Monday to Friday from 8 AM to 8 PM.\nStudents may borrow up to six books for 14 days. Renewal requests can be made through\nthe library portal."
+        }
+      ],
+      "retrieval_seconds": 4.253750500000024,
+      "total_seconds": 28.135880899993936,
+      "page_recall_at_5": 1,
+      "reciprocal_rank": 1,
+      "manual_correctness": 1,
+      "manual_abstention": null,
+      "method": "dense",
+      "prompt_version": "v2-evidence-first"
+    },
+    {
+      "id": "q09",
+      "question": "What is the tuition fee for international students?",
+      "reference": "Insufficient evidence",
+      "support": [],
+      "answer": "The tuition fee for international students is not mentioned in the provided passages.",
+      "sources": [
+        {
+          "label": "S1",
+          "source": "demo_academic_handbook.pdf",
+          "page": 1,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAcademic procedures\n\n\nThe fictional Riverstone University module registration window opens on 5 January and\ncloses on 16 January. Students request module changes through the Academic Services\nportal. The standard full-time semester load is 60 credits."
+        },
+        {
+          "label": "S2",
+          "source": "demo_student_services.pdf",
+          "page": 2,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nStudent support\n\n\nThe fictional university IT helpdesk is located in Building B, room 204. Support requests are\nsubmitted through the IT service portal. The student wellbeing office offers appointments on\nweekdays through the student services portal."
+        },
+        {
+          "label": "S3",
+          "source": "demo_student_services.pdf",
+          "page": 1,
+          "chunk_id": "99cc10f790ddd80614954411033c3b25b8648282f1bbe92269e31956be75c086:1:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nLibrary services\n\n\nThe fictional Riverstone University library opens Monday to Friday from 8 AM to 8 PM.\nStudents may borrow up to six books for 14 days. Renewal requests can be made through\nthe library portal."
+        },
+        {
+          "label": "S4",
+          "source": "demo_academic_handbook.pdf",
+          "page": 2,
+          "chunk_id": "4fff87e02518e9cde3bd1da3c588553a9e53630f423e5c7391e838358614b14d:2:0",
+          "text": "FICTIONAL TEST DOCUMENT · NOT UNIVERSITY POLICY\n\nAssessment and prerequisites\n\n\nThe fictional module DS301 requires successful completion of DS201. A late coursework\nsubmission may be accepted up to five working days after the deadline, subject to the\npublished late penalty. Students must submit extension requests before the original deadline."
+        }
+      ],
+      "retrieval_seconds": 2.133415700001933,
+      "total_seconds": 19.6904824000012,
+      "page_recall_at_5": null,
+      "reciprocal_rank": null,
+      "manual_correctness": null,
+      "manual_abstention": 1,
+      "method": "dense",
+      "prompt_version": "v2-evidence-first"
+    }
+  ],
+  "limitations": "Two selected smoke tests, not a full evaluation. V2 also changes generation settings relative to local v1; prompt-only causal attribution and latency improvement are not established. Group 1 must use identical V2 settings across all methods.",
+  "local_sync": {
+    "hybrid_py": true,
+    "compare_group1_py": true,
+    "create_group1_docs_py": true,
+    "rank_bm25": "0.2.2",
+    "pip_freeze": "reported generated; file not inspected"
+  }
+}
