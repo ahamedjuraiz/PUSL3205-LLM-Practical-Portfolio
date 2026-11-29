@@ -28,5 +28,5 @@ To be reviewed after execution and actual observations.
 
 ## References
 - [TinyStories dataset](https://huggingface.co/datasets/roneneldan/TinyStories)
-- [Eldan & Li (2023), TinyStories](https://arxiv.org/abs/2305.07762)
+- [Eldan & Li (2023), TinyStories](https://arxiv.org/abs/2305.07759)
 - [Vaswani et al. (2017), Attention Is All You Need](https://arxiv.org/abs/1706.03762)
