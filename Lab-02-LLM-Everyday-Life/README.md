@@ -2,7 +2,7 @@
 
 **Group 6 — The Plastic Problem** | PUSL3205 — Large Language Models and Generative AI (2026/2027)
 
-**Status:** Group concept and presentation completed (student-confirmed); portfolio documentation prepared from the supplied six-slide presentation and three-presenter script. Individual contribution and original development prompts are not yet confirmed.
+**Status:** Group concept and presentation completed (student-confirmed); portfolio documentation prepared from the supplied six-slide presentation and three-presenter script. Group membership confirmed. Individual contributions are omitted at the author's request; original development prompts are not available.
 
 ## 1. Laboratory Session
 Lab 02: AI in Everyday Challenges — LLM-assisted product development.
@@ -43,12 +43,12 @@ The group produced a named concept, feature set, target audience, reward rules, 
 - [Presentation script record](group-activity/presentation-script.md)
 - [Visual prototype redraw](prototype/ecoreward-mockup.svg)
 - [Activity outcomes](group-activity/activity-outcomes.md)
-- [Group members and individual contribution](group-activity/group-members.md)
+- [Group members](group-activity/group-members.md)
 - [Design discussion summary](group-activity/discussion-summary.md)
 - [Assessment checklist](assessment-checklist.md)
 - [Evidence index](screenshots/README.md)
 
-The original PPTX and DOCX were supplied for review but are not yet copied into this repository. The evidence index gives their intended paths.
+The [original presentation](screenshots/EcoReward_Presentation.pptx) is available in the repository. The original DOCX script was reviewed, and its content is documented in the script record; the binary DOCX is not yet in the repository.
 
 ## 5. Observations
 The distinction between verified actions and inactivity avoids awarding points simply because a student did not buy something. The points system is understandable and can be audited independently of LLM-generated advice. The presentation script suggests checkout staff confirmation or camera/scan verification as possible approaches, but does not establish an implemented verification method. Actual feasibility would depend on reliable verification, fraud prevention, integration with campus systems, reward funding and protection of student-ID/activity data. No real waste reduction, user testing, deployment or model accuracy results were provided.
