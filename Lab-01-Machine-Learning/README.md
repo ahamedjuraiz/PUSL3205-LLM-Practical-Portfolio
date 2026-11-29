@@ -1,6 +1,6 @@
 # Lab 01 — Sentiment Analysis Using Traditional Machine Learning
 
-**Status:** Implementation prepared; Colab execution and results verification pending.
+**Status:** All notebook code cells executed successfully; results verified. Reflection draft prepared from the saved outputs for student review.
 
 ## 1. Laboratory Session
 PUSL3205 — Large Language Models and Generative AI | Lab 01
@@ -9,26 +9,48 @@ PUSL3205 — Large Language Models and Generative AI | Lab 01
 Practice basic NLP through text preprocessing, feature extraction and traditional binary sentiment classification.
 
 ## 3. Tasks and Implementation
-[Open the notebook in Colab](https://colab.research.google.com/github/ahamedjuraiz/PUSL3205-LLM-Practical-Portfolio/blob/main/Lab-01-Machine-Learning/notebooks/sentiment-analysis.ipynb) | [Source notebook](notebooks/sentiment-analysis.ipynb)
+[Open in Colab](https://colab.research.google.com/github/ahamedjuraiz/PUSL3205-LLM-Practical-Portfolio/blob/main/Lab-01-Machine-Learning/notebooks/sentiment-analysis.ipynb) | [Executed notebook](notebooks/sentiment-analysis.ipynb)
 
-The notebook covers all eight tasks from Lab Sheet 1: downloading/loading the dataset, cleaning and comparing text, exploring both classes and frequent words, splitting data, Bag-of-Words, model training, accuracy/precision/recall/F1 evaluation, and new sentence predictions.
+All eight required tasks are covered: dataset loading, cleaning and text comparison, exploration of both classes and frequent words, train/test splitting, Bag-of-Words, model training, evaluation using accuracy/precision/recall/F1, and new sentence predictions. TF-IDF is additionally included because it appears in the lab topic.
 
-The additional TF-IDF comparison addresses the lab topic. Logistic regression and Linear SVM are compared with both representations. Exact cleaned-text duplicates and conflicting-label groups are removed before splitting. An 80/20 stratified split and five-fold training cross-validation are used; the test set is held out. A majority baseline provides context.
+The official UCI dataset contains 3,000 examples, with 500 positive and 500 negative reviews from each of Amazon, IMDb and Yelp. Cleaning removed 30 same-label duplicates, leaving 2,970 examples (1,484 negative and 1,486 positive). There were no missing values, empty cleaned sentences or conflicting-label groups. A stratified 80/20 split gave 2,376 training and 594 test examples; both feature representations used 4,560 training vocabulary terms. Four fixed pipelines were compared using five-fold stratified training cross-validation with seed 42. Selection used mean positive-class F1, not test metrics.
 
-Run all cells in a Colab CPU runtime. The notebook records package versions and generates CSV metrics and PNG figures in lab01_results.
+**Environment:** Colab CPU; Python 3.13.18, NumPy 2.4.6, pandas 2.2.3, NLTK 3.9.1, scikit-learn 1.6.1, Matplotlib 3.10.0, Seaborn 0.13.2. Run all cells in order.
 
 ## 4. Results and Evidence
-Pending actual execution. The notebook is currently unexecuted. Save its outputs and record the measured values here.
+
+| Model | CV F1 | Test accuracy | Precision | Recall | F1 |
+|---|---:|---:|---:|---:|---:|
+| Majority baseline | — | 0.5000 | 0.5000 | 1.0000 | 0.6667 |
+| BoW + Logistic Regression | 0.8024 | 0.8586 | 0.8711 | 0.8418 | 0.8562 |
+| BoW + Linear SVM | 0.7973 | 0.8434 | 0.8493 | 0.8350 | 0.8421 |
+| TF-IDF + Logistic Regression | 0.8046 | 0.8418 | 0.8464 | 0.8350 | 0.8407 |
+| **TF-IDF + Linear SVM** | **0.8203** | **0.8620** | 0.8644 | 0.8586 | **0.8615** |
+
+Precision, recall and F1 refer to positive class 1. The selected model's confusion matrix (actual rows, predicted columns; negative then positive) is:
+
+| Actual / predicted | Negative | Positive |
+|---|---:|---:|
+| Negative | 257 | 40 |
+| Positive | 42 | 255 |
+
+The executed notebook contains the class distribution, sentence length and frequent-word charts, classification reports, four confusion matrices, comparison chart, eight unseen predictions and error analysis. All 11 code cells ran without errors. [Original execution commit](https://github.com/ahamedjuraiz/PUSL3205-LLM-Practical-Portfolio/commit/ce93df38cb1ece5e877a24c8d3629a00bbd35d05).
+
+Standalone CSV/PNG artifacts were generated in the Colab runtime as lab01_results.zip; the ZIP has not been independently retrieved or committed. The executed notebook preserves the displayed evidence.
 
 ## 5. Observations
 
-### Troubleshooting log
-The first Colab execution downloaded the UCI archive successfully but failed while unpacking a text segment without a tab label (`ValueError`). The parser was revised to preserve embedded Unicode separators, handle continuation lines, and validate all 1,000 records per source and their class balance. The revised code still requires execution verification.
+- Cleaning standardized capitalization, punctuation and spacing while preserving negation; the remaining "s" token shows a contraction-handling limitation.
+- Negative text frequently contained "not", "bad" and "no"; positive text frequently contained "great", "good", "best" and "love". Shared domain vocabulary appeared in both classes.
+- TF-IDF + Linear SVM led the training CV and held-out accuracy/F1 comparison. Its accuracy advantage over BoW + Logistic Regression was only two correct predictions, not established statistical superiority.
+- The selected classifier misclassified 82/594 test sentences. All four models handled the straightforward custom examples and "I would not recommend this product." correctly, but failed on "The service was not bad at all." and the sarcastic charger example. A binary classifier cannot explicitly represent mixed sentiment.
+- Future improvements could compare n-grams and contextual models, evaluate repeated splits or cross-domain generalization, and investigate contraction processing.
 
-Pending actual execution and interpretation. Discuss cleaning trade-offs, frequent words, comparison results, errors and limitations.
+### Troubleshooting
+The first Colab run downloaded the archive but failed with a ValueError while unpacking a text segment without a tab label. The parser was revised to split on physical newline boundaries and validate each source's 1,000 records and 500/500 class balance. The subsequent run succeeded with zero continuation lines joined and all 3,000 expected records.
 
 ## 6. Learning Outcomes
-To be completed from actual practical experience.
+The activity demonstrates text cleaning, exploratory NLP, sparse BoW and TF-IDF representations, supervised classification, stratified evaluation and cross-validation, interpretation of performance metrics and confusion matrices, leakage prevention, reproducibility and critical analysis of model limitations. See Section 12 of the [executed notebook](notebooks/sentiment-analysis.ipynb) for the evidence-based reflection draft.
 
 ## References
 - Kotzias et al. (2015). Sentiment Labelled Sentences [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C57604

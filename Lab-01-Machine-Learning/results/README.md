@@ -1,3 +1,3 @@
 # Results
 
-Actual metrics, charts and exported outputs will be added after execution. No results have been generated yet.
+The executed [notebook](../notebooks/sentiment-analysis.ipynb) contains the verified experimental charts, tables, predictions and error analysis. See the [lab README](../README.md) for the results summary. The notebook generated standalone CSV and PNG files in Colab; the separate archive has not been uploaded.
