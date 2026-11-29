@@ -1,0 +1,25 @@
+
+baseline_2_layers | prompt 1:
+Once upon a time to ndthe ce lm sr thesinarililond ad re se ayd and alis e arer he wtreme s wag h hed bit and say fome tthe the asacbil tthelnde ndyund tound nd s home se n theripur atres heemound he he area shasit hend hed she cire ande w fen admasousy ay"
+"Okere. hou pot hed tondtome g w d did randek airud wha re
+
+
+baseline_2_layers | prompt 2:
+One day, a little girlmand othe toua mre fou thed Thipiley  cas ound st ind fu arey bithorere tmelond buly d treod he belig he lalasrin t anamed tomin hesk the wo s ad d hereade ar. thouthe thiwhey. t th. s ilith minand. sored pinss. g ashe ckertin santwand s an, Hey. goo t. he thhe shiree t fofired it bandd am d gouds a
+
+
+baseline_2_layers | prompt 3:
+There was a small doghe wod shy nshe w tomid bomeither and al s asatt lindl re al mor. s t sacerireilrehe anhorol there bothe. thenolinly n henn t g he tathed aile thaune andnd. She pore thed ber are ping ay he arller sisthere re loou timd ththee h s hato lessans penpous wisotid tigt anlomale t d he a tipresy ad they he
+
+
+experiment_3_layers | prompt 1:
+Once upon a time to beand fe mdismincachesenthond a a re so a sare thed to arer he wtum thinthangas anr a and s h fore tthe thoour cbily berlthano iind tound cane te d so linrene buthicalnd bpled a cand area sha lipiy was aplithey thande whed ardgofin red Thetoor me he fesh  anddayd booemand d she thak airhe hed g 
+
+
+experiment_3_layers | prompt 2:
+One day, a little girlgo t mheo t aenrtheit o oed gid bantohe wale prilay teathed why f he he tpimhe tsesofowam nd he fothingunn hey p an annan s sag a te, the woushes peras ilindeithered mindegit a t the andan ciy tid s at to thessthamashe fnneathas taund mo an hey s r ouno the tithed. t d adeoond a arerenoutr o g thd a
+
+
+experiment_3_layers | prompt 3:
+There was a small doghe whand oumre at t isanrom f thim es ay shasatrooundloo s ayak. che a acer inyounk t tmirayy tte whe thed thond the mond. and ond tasnlit pe o towend thd sive cs she dpinoashed e wa tolkos ar. tha She the nd bad footy thulelrond hasoud bhin car  wa t hoyhe theld ths whe d anorelid oyiir, alle h as 
+

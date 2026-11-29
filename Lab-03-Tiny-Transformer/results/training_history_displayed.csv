@@ -1,0 +1,7 @@
+model,epoch,train_loss,val_loss,val_perplexity,parameters,elapsed_seconds
+baseline_2_layers,1,3.5082,2.9754,19.5981,114176,12.2290
+baseline_2_layers,2,2.7737,2.5974,13.4284,114176,19.7077
+baseline_2_layers,3,2.5345,2.4574,11.6748,114176,30.6779
+experiment_3_layers,1,3.5102,2.9926,19.9372,164160,13.5893
+experiment_3_layers,2,2.7795,2.6009,13.4761,164160,27.2309
+experiment_3_layers,3,2.5329,2.4577,11.6774,164160,40.8815

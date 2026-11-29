@@ -1,6 +1,6 @@
 # Lab 03 — Developing a Tiny Transformer Language Model
 
-**Status:** Implementation prepared; CPU/GPU execution, evidence and reflection pending.
+**Status:** CPU training and evaluation verified; reflection documented; persistent checkpoint upload pending.
 
 ## 1. Laboratory Session
 PUSL3205 — Large Language Models and Generative AI | Lab 03
@@ -30,17 +30,31 @@ Both depths use the same profile and data for a fair within-run comparison. CPU 
 Run on a Colab CPU or GPU runtime. The notebook displays actual loss curves, perplexity, parameter counts, timing and samples; it saves checkpoints and verifies their reload. Preserve the downloaded lab03_results.zip before disconnecting. The test is a validation comparison, not an independent test-set estimate.
 
 ## 4. Results and Evidence
-Pending execution. No measured values or generated stories have been recorded yet.
+All nine code cells completed without an execution error. The causal mask and checkpoint reload tests passed.
+
+| Configuration | Parameters | Final train loss | Best validation loss | Character perplexity | Training seconds |
+|---|---:|---:|---:|---:|---:|
+| 2 layers | 114,176 | 2.5345 | 2.4574 | 11.6748 | 30.6820 |
+| 3 layers | 164,160 | 2.5329 | 2.4577 | 11.6774 | 40.8885 |
+
+The 2-layer configuration was selected by validation loss. Both models improved across the three epochs. The run used 1,000 training and 200 validation stories, 78 vocabulary IDs, 2,400 training and 300 validation blocks, context 64, and batch 32.
+
+- [Executed notebook](notebooks/tiny-transformer.ipynb)
+- [Results and original charts](results/README.md)
+- [Checkpoint evidence and configuration](model/README.md)
+- [Assessment checklist](assessment-checklist.md)
+
+The Colab runtime saved both configurations and the selected checkpoint; the latter was reloaded and verified in the saved notebook. The binary model files and original lab03_results.zip have not been supplied for persistent storage.
 
 ## 5. Observations
 
 ### Environment adaptation
-Colab reported that no GPU backend could be assigned. The notebook was adapted to use a reduced CPU profile when CUDA is unavailable, retaining all eleven practical tasks. Actual CPU training results remain pending.
+Colab reported that no GPU backend could be assigned. The notebook was adapted to use a reduced CPU profile when CUDA is unavailable, retaining all eleven practical tasks. The CPU profile executed successfully (2 threads, PyTorch 2.14.1+cpu, Python 3.13.18).
 
-Pending actual results. Compare convergence, model depth, generation quality, and limitations.
+Both models improved, but the validation losses differ by only 0.0003 at the displayed precision. The baseline used fewer parameters and completed faster. Generated text is largely incoherent, with malformed words and limited narrative continuity. This is evidence of a successful small-scale language modeling experiment, not of a production-quality story generator. The short context, sampled blocks, limited epochs and character tokenization constrain performance. Longer training and contextual or tokenizer experiments are possible improvements; no separate ablation establishes the contribution of any individual mechanism.
 
 ## 6. Learning Outcomes
-To be reviewed after execution and actual observations.
+The activity demonstrates causal masking, shifted character targets, Transformer architecture, gradient-based optimization, loss and perplexity evaluation, controlled depth comparison, text sampling and model checkpoint reload. See Section 12 in the notebook for an evidence-based reflection draft to review and personalize.
 
 ## References
 - [TinyStories dataset](https://huggingface.co/datasets/roneneldan/TinyStories)
