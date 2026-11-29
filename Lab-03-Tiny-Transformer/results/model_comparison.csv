@@ -1,0 +1,3 @@
+model,layers,parameters,best_epoch,best_val_loss,best_val_perplexity,training_seconds
+baseline_2_layers,2,114176,3,2.4574312369028726,11.674783236349162,30.68202563200009
+experiment_3_layers,3,164160,3,2.457658850351969,11.677440876474886,40.888458034999985

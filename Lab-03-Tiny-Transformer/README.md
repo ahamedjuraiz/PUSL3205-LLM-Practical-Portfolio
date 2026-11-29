@@ -1,6 +1,6 @@
 # Lab 03 — Developing a Tiny Transformer Language Model
 
-**Status:** CPU training and evaluation verified; reflection documented; persistent checkpoint upload pending.
+**Status:** CPU training and evaluation verified; reflection documented; original model archive preserved and verified.
 
 ## 1. Laboratory Session
 PUSL3205 — Large Language Models and Generative AI | Lab 03
@@ -44,7 +44,7 @@ The 2-layer configuration was selected by validation loss. Both models improved 
 - [Checkpoint evidence and configuration](model/README.md)
 - [Assessment checklist](assessment-checklist.md)
 
-The Colab runtime saved both configurations and the selected checkpoint; the latter was reloaded and verified in the saved notebook. The binary model files and original lab03_results.zip have not been supplied for persistent storage.
+The Colab runtime saved both configurations and the selected checkpoint; the latter was reloaded and verified in the saved notebook. The original lab03_results.zip was supplied and validated; all eleven files are present and the selected model SHA-256 matches the Colab output exactly. The full archive is preserved in [private Google Drive](https://drive.google.com/file/d/1ibp3xzt-1o4IyK7QYHYx7z9zYNAIr7nm/view?usp=drivesdk); see [model artifacts](model/README.md) for retrieval instructions and checksum. Lecturer access to that private archive must be granted separately if needed.
 
 ## 5. Observations
 
