@@ -1,0 +1,6 @@
+rag_env/
+chroma_db/
+.env
+__pycache__/
+data/*.pdf
+data/demo/*.pdf

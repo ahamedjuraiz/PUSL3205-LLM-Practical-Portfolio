@@ -1,0 +1,106 @@
+[
+  {
+    "id": "q01",
+    "question": "When does module registration close?",
+    "reference": "16 January",
+    "support": [
+      {
+        "source": "demo_academic_handbook.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "What is the standard semester credit load?",
+    "reference": "60 credits",
+    "support": [
+      {
+        "source": "demo_academic_handbook.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "What prerequisite is required for DS301?",
+    "reference": "Successful completion of DS201",
+    "support": [
+      {
+        "source": "demo_academic_handbook.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "How late can coursework be accepted?",
+    "reference": "Up to five working days after the deadline, subject to the published late penalty",
+    "support": [
+      {
+        "source": "demo_academic_handbook.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "When is the library open on weekdays?",
+    "reference": "Monday to Friday, 8 AM to 8 PM",
+    "support": [
+      {
+        "source": "demo_student_services.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "How many books can a student borrow and for how long?",
+    "reference": "Six books for 14 days",
+    "support": [
+      {
+        "source": "demo_student_services.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "Where is the IT helpdesk?",
+    "reference": "Building B, room 204",
+    "support": [
+      {
+        "source": "demo_student_services.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "Where do I request module changes and IT support?",
+    "reference": "Academic Services portal for module changes; IT service portal for IT support",
+    "support": [
+      {
+        "source": "demo_academic_handbook.pdf",
+        "page": 1
+      },
+      {
+        "source": "demo_student_services.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "What is the tuition fee for international students?",
+    "reference": "Insufficient evidence",
+    "support": []
+  },
+  {
+    "id": "q10",
+    "question": "What is the university's exact postal address?",
+    "reference": "Insufficient evidence",
+    "support": []
+  }
+]
