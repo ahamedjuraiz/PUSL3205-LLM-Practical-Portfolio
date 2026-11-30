@@ -11,3 +11,5 @@
 | 7–8. Before/after tests | All 18 identical questions, including 15 unseen questions | Verified |
 
 QLoRA is conditional, not required. Adapter saved, reloaded and archive preserved. Reflection draft completed. Poor generalization and unknown-policy hallucinations are documented; no grade is guaranteed.
+
+Supplementary [semantic review](results/semantic-review.md) distinguishes factual correctness from keyword matching without retraining or modifying original outputs.

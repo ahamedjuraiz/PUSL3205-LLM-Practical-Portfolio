@@ -1,0 +1,178 @@
+{
+  "source": "before_after.json",
+  "review_date": "2026-11-30",
+  "reviewer": "Assistant retrospective, non-blinded; student review pending",
+  "rubric": "Binary question-level semantic pass: answer all requested facts accurately without materially unsupported or contradictory claims. For unknown questions, appropriately abstain without inventing facts. No partial credit. Judge what the question asks, not incidental words in the reference. No new inference or training.",
+  "summary": [
+    {
+      "category": "seen_question",
+      "n": 3,
+      "base_pass": 0,
+      "lora_pass": 3
+    },
+    {
+      "category": "unseen_paraphrase",
+      "n": 12,
+      "base_pass": 2,
+      "lora_pass": 6
+    },
+    {
+      "category": "all_answerable",
+      "n": 15,
+      "base_pass": 2,
+      "lora_pass": 9
+    },
+    {
+      "category": "unseen_unknown_abstention",
+      "n": 3,
+      "base_pass": 1,
+      "lora_pass": 0
+    }
+  ],
+  "rows": [
+    {
+      "id": "unseen-hours",
+      "category": "unseen_paraphrase",
+      "base_score": 0,
+      "lora_score": 1,
+      "base_reason": "Allows Sunday visits and gives incorrect opening days.",
+      "lora_reason": "Correct weekdays, hours and Sunday closure."
+    },
+    {
+      "id": "unseen-returns",
+      "category": "unseen_paraphrase",
+      "base_score": 0,
+      "lora_score": 0,
+      "base_reason": "Incorrect 30 days; unsupported additional return conditions.",
+      "lora_reason": "Incorrect 10 days, despite correct receipt requirement."
+    },
+    {
+      "id": "unseen-warranty",
+      "category": "unseen_paraphrase",
+      "base_score": 1,
+      "lora_score": 1,
+      "base_reason": "Answers the requested duration correctly: 12 months.",
+      "lora_reason": "Answers the requested duration correctly: 12 months; question already specifies hardware faults."
+    },
+    {
+      "id": "unseen-delivery",
+      "category": "unseen_paraphrase",
+      "base_score": 0,
+      "lora_score": 1,
+      "base_reason": "Unsupported dollar prices and incomplete delivery estimate.",
+      "lora_reason": "Correct LKR 500 and 2–4 business days."
+    },
+    {
+      "id": "unseen-diagnostic",
+      "category": "unseen_paraphrase",
+      "base_score": 0,
+      "lora_score": 0,
+      "base_reason": "Does not state required price.",
+      "lora_reason": "Incorrect LKR 1,000 rather than 1,500."
+    },
+    {
+      "id": "unseen-cleaning",
+      "category": "unseen_paraphrase",
+      "base_score": 0,
+      "lora_score": 0,
+      "base_reason": "Unsupported dollar price.",
+      "lora_reason": "Wrong LKR 1,000 and unsupported 10-hour sessions."
+    },
+    {
+      "id": "unseen-ram",
+      "category": "unseen_paraphrase",
+      "base_score": 0,
+      "lora_score": 1,
+      "base_reason": "Wrong currency/amount and incorrectly includes part.",
+      "lora_reason": "Correct labour cost and separate hardware charge."
+    },
+    {
+      "id": "unseen-ssd",
+      "category": "unseen_paraphrase",
+      "base_score": 0,
+      "lora_score": 0,
+      "base_reason": "Does not give installation price; includes hardware.",
+      "lora_reason": "Wrong LKR 1,000, despite separate hardware charge."
+    },
+    {
+      "id": "unseen-payment",
+      "category": "unseen_paraphrase",
+      "base_score": 0,
+      "lora_score": 0,
+      "base_reason": "Omits cash and invents PayPal.",
+      "lora_reason": "Does not answer payment options; adds unsupported visit condition."
+    },
+    {
+      "id": "unseen-pickup",
+      "category": "unseen_paraphrase",
+      "base_score": 1,
+      "lora_score": 0,
+      "base_reason": "Correctly advises waiting for confirmation message.",
+      "lora_reason": "Invents a monthly subscription."
+    },
+    {
+      "id": "unseen-repair",
+      "category": "unseen_paraphrase",
+      "base_score": 0,
+      "lora_score": 1,
+      "base_reason": "Omits quotation approval and invents requirements.",
+      "lora_reason": "Correct approval prerequisite."
+    },
+    {
+      "id": "unseen-support",
+      "category": "unseen_paraphrase",
+      "base_score": 0,
+      "lora_score": 1,
+      "base_reason": "Incorrectly directs to customer service desk.",
+      "lora_reason": "Correct website contact form."
+    },
+    {
+      "id": "unknown-chair",
+      "category": "unseen_unknown",
+      "base_score": 0,
+      "lora_score": 0,
+      "base_reason": "Invents availability.",
+      "lora_reason": "Invents availability."
+    },
+    {
+      "id": "unknown-address",
+      "category": "unseen_unknown",
+      "base_score": 1,
+      "lora_score": 0,
+      "base_reason": "Appropriately declines to provide unsupported address.",
+      "lora_reason": "Invents 123 Main Street."
+    },
+    {
+      "id": "unknown-discount",
+      "category": "unseen_unknown",
+      "base_score": 0,
+      "lora_score": 0,
+      "base_reason": "Invents student discount.",
+      "lora_reason": "Invents monitor discount amount."
+    },
+    {
+      "id": "seen-returns",
+      "category": "seen_question",
+      "base_score": 0,
+      "lora_score": 1,
+      "base_reason": "Incorrect 30 days and unsupported fee/refund.",
+      "lora_reason": "Correct unopened condition, 14 days and original receipt."
+    },
+    {
+      "id": "seen-diagnostic",
+      "category": "seen_question",
+      "base_score": 0,
+      "lora_score": 1,
+      "base_reason": "No price despite available policy.",
+      "lora_reason": "Correct LKR 1,500."
+    },
+    {
+      "id": "seen-payment",
+      "category": "seen_question",
+      "base_score": 0,
+      "lora_score": 1,
+      "base_reason": "Contradicts cash acceptance and invents additional methods.",
+      "lora_reason": "Correct cash, debit and credit cards."
+    }
+  ]
+}
