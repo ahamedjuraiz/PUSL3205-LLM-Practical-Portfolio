@@ -1,0 +1,56 @@
+{
+  "provenance": "Student-pasted PowerShell output; structured transcription",
+  "version": "v2-read-only-fallback",
+  "model": "llama3.2:3b",
+  "question": "What prerequisite is required for DS301?",
+  "route": "Lab 05 RAG",
+  "tool_selection": "deterministic read-only fallback",
+  "rejected_model_tool_call": {
+    "name": "rag_search",
+    "args": {
+      "q": "What prerequisite is required for DS301"
+    },
+    "id": "3e32225a-b45f-49a9-ac2f-c5bae91a4bc1",
+    "type": "tool_call"
+  },
+  "executed_tool": {
+    "name": "rag_search",
+    "args": {}
+  },
+  "tool_result": {
+    "status": "ok",
+    "index_signature": "d96ee0b7f287216b02d83b874879a1628d0d21dc57fd45a378f130ae1f0b0d3c",
+    "question": "What prerequisite is required for DS301?",
+    "method": "dense",
+    "prompt_version": "v2-evidence-first",
+    "answer": "The prerequisite required for DS301 is DS201 Statistical Learning.",
+    "ranked_sources": [
+      [
+        "academic_handbook.pdf",
+        2
+      ],
+      [
+        "programme_catalogue.pdf",
+        2
+      ],
+      [
+        "programme_catalogue.pdf",
+        1
+      ],
+      [
+        "programme_catalogue.pdf",
+        3
+      ],
+      [
+        "programme_catalogue.pdf",
+        6
+      ]
+    ],
+    "supporting_excerpt": "Module DS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.",
+    "retrieval_seconds": 3.226194700007909,
+    "total_seconds": 16.56214490000275
+  },
+  "tool_invoked": true,
+  "passed": true,
+  "limitations": "Model identified correct tool but provided unexpected q argument. Deterministic fallback used original question. Answer lacked explicit source citation; timings exclude outer routing. Across V1 and V2 tests, the answerable question, unsupported question and name recall were demonstrated; not a single all-pass run of V2."
+}

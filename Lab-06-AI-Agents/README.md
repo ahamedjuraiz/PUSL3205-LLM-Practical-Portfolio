@@ -1,6 +1,6 @@
 # Lab 06 — Building a Tool-Using AI Agent with Ollama
 
-**Status:** Environment installed and imports verified; Part A demonstrated across standalone and multi-tool tests; V2 retained; Part B verified (four tests); Part C initial 2/3 tests passed; read-only fallback added, DS301 retest pending.
+**Status:** Environment installed and imports verified; Part A demonstrated across standalone and multi-tool tests; V2 retained; Part B verified (four tests); Parts A–C demonstrated; Part D Calendar agent implemented, OAuth and execution pending.
 
 ## Objective
 Build a local tool-using agent, extend it with persistent memory and Lab 05 RAG, integrate authenticated calendar tools. Scope is Parts A–D inclusive only.
@@ -96,7 +96,18 @@ python src/rag_agent.py "What is the tuition fee for international students?"
 python src/rag_agent.py "What is my name?"
 ```
 
-Expected: DS201, appropriate abstention, Alex. Use the existing Lab 05 directory and persistent index; no reindex required if the original manifest matches. Optional calculator test uses the existing GUI tool. Initial Part C test: 2/3 passed. DS301 was rejected before retrieval because the required valid tool call was not produced. Exact model output was not logged. The tuition fee question invoked rag_search successfully and abstained with five retrieved chunks; name recall correctly invoked memory_search. V2 preserves valid model calls and uses a clearly logged deterministic read-only RAG fallback when the model call is absent or invalid. It does not execute model-supplied arguments, does not change Lab 05, and never applies this fallback to Calculator or future calendar writes. Retest DS301; V2 runtime pending.
+Expected: DS201, appropriate abstention, Alex. Use the existing Lab 05 directory and persistent index; no reindex required if the original manifest matches. Optional calculator test uses the existing GUI tool. Initial Part C test: 2/3 passed. DS301 was rejected before retrieval because the required valid tool call was not produced. Exact model output was not logged. The tuition fee question invoked rag_search successfully and abstained with five retrieved chunks; name recall correctly invoked memory_search. V2 preserves valid model calls and uses a clearly logged deterministic read-only RAG fallback when the model call is absent or invalid. It does not execute model-supplied arguments, does not change Lab 05, and never applies this fallback to Calculator or future calendar writes. V2 retest passed. The rejected model call selected rag_search but provided an unexpected q argument. The explicit read-only fallback invoked rag_search with no arguments, using the original question. Dense retrieval returned five chunks with the correct prerequisite at rank 1 (academic_handbook.pdf page 2); answer DS201 Statistical Learning, retrieval 3.2262 s, RAG total 16.5621 s. The answer omitted explicit S1 citation. These timings exclude outer routing. Combined with the earlier successful unsupported-question and memory tests, Part C is demonstrated across versions; not all three retested on V2. Calculator demonstrated in Part A; not separately retested through Part C.
 
 
 [Initial Part C test results](results/rag-agent-v1-tests.json).
+
+
+[Successful V2 retest](results/rag-agent-v2-test.json).
+
+## Part D — Google Calendar
+
+[Calendar agent](src/calendar_agent.py) uses desktop OAuth, Calendar API event scope and Asia/Colombo timezone. A separate command selects read or creation mode, and the model is offered only the relevant tool. Read-only fallback is logged; creation requires exact model arguments and an explicit YES confirmation. No write fallback. No guest invitations. Use a dedicated test calendar if possible and keep credentials.json/token.json local and ignored. Calendar ID can be set in LAB06_CALENDAR_ID; default primary. The API key alone cannot authorize private calendar reads/writes.
+
+Setup: create a Google Cloud project, enable Calendar API, configure Google Auth platform branding and audience (External testing and add own test user for personal accounts), create a Desktop app OAuth client, save downloaded JSON locally as credentials.json. Install `python -m pip install -r requirements-calendar.in` and refresh requirements.txt. Run `python src/calendar_agent.py today` to authorize and test schedule. Creation command: `python src/calendar_agent.py create --title "Lab 06 test event" --start YYYY-MM-DDTHH:MM --end YYYY-MM-DDTHH:MM` with future local times; check preview before YES. Verify event in Calendar and avoid exposing private event details or tokens in evidence. Runtime/OAuth not yet verified.
+
+References: https://developers.google.com/workspace/calendar/api/quickstart/python and https://developers.google.com/workspace/calendar/api/v3/reference/events/insert .
