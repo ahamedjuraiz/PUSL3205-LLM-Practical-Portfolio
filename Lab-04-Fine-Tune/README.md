@@ -28,7 +28,7 @@ All nine code cells executed. Tesla T4 (14.56 GiB), six epochs, 14.1897 seconds 
 | Held-out answer loss | 2.913784 | 0.417082 |
 | Appropriate uncertainty on unknown questions (manual review) | 1/3 | 0/3 |
 
-The exact response reload check passed. The adapter checksum independently matches the original Colab output. See [results](results/README.md), [model archive](model/README.md), [visual evidence](screenshots/README.md) and [assessment checklist](assessment-checklist.md).
+The exact response reload check passed. The adapter checksum independently matches the original Colab output. See [results](results/README.md), [model archive and checksums](model/README.md), [visual evidence](screenshots/README.md) and [assessment checklist](assessment-checklist.md). The [original ZIP](model/lab04_results.zip) is included in GitHub and matches the original supplied archive by Git blob hash and exact size.
 
 ### Training loss curve
 

@@ -12,6 +12,6 @@
 | Evaluate | Validation loss and character perplexity | Verified |
 | Generate | Six samples; largely incoherent | Verified |
 | Experiment | Two vs three layers | Verified |
-| Save model | Runtime save and reload passed | Verified in Colab; original archive preserved in private Drive |
+| Save model | Runtime save and reload passed | Verified in Colab; original archive included in GitHub and hash-matched |
 
 Optional Gradio interface deferred. Reflection and performance mechanisms are discussed in the notebook; student review recommended. No independent test evaluation or claim of coherent story generation.

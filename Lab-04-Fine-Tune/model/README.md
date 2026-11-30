@@ -1,6 +1,6 @@
 # LoRA adapter and original archive
 
-[Original lab04_results.zip — restricted Google Drive](https://drive.google.com/file/d/1WnX3yPogT6klD0xojdvgOuruyUKlz50i/view?usp=drivesdk)
+[Download original lab04_results.zip from GitHub](lab04_results.zip)
 
 - ZIP size: 7,352,997 bytes; all 21 files present; CRC check passed.
 - ZIP SHA-256: 3da790c62037461c818a8e243c99189e17b608e8d2f173cb7cd19af3d4c442e5
@@ -11,6 +11,6 @@
 - Reload: exact generated response match on one question in Colab.
 - [Experiment metadata](experiment_metadata.json) | [Reload check](reload_check.json)
 
-The archive includes the adapter configuration, tokenizer files, original CSV/JSON, charts, environment and datasets. Download and extract it, retrieve the recorded base revision with Transformers, then load the adapter directory with PEFT PeftModel.from_pretrained. See notebook section 9. The base model is not included. The binary adapter was not independently executed outside Colab. Drive upload metadata confirms the same size and restricted sharing; lecturer access must be granted separately if needed.
+The archive includes the adapter configuration, tokenizer files, original CSV/JSON, charts, environment and datasets. Download and extract it, retrieve the recorded base revision with Transformers, then load the adapter directory with PEFT PeftModel.from_pretrained. See notebook section 9. The base model is not included. The binary adapter was not independently executed outside Colab. The repository archive matches the original supplied ZIP by size and Git blob SHA-1 (`29b629799bb3eb66ef3d95ae893fa9c3c2156241`). A private Drive backup is retained, but separate Drive access is unnecessary.
 
-Audit recheck, 30 November 2026: local supplied original archive again passed CRC and recorded SHA-256 (21 files and one directory entry); Drive metadata confirms 7,352,997 bytes and owner-only permissions. Lecturer Viewer access is still required. Remote ZIP bytes were not independently rehashed.
+GitHub verification, 1 December 2026: the repository ZIP matches the original local file's Git blob SHA-1 and exact size (7,352,997 bytes). The original local archive passed CRC and SHA-256 rechecks (21 files and one directory entry). GitHub repository access is sufficient; separate Drive access is unnecessary.
