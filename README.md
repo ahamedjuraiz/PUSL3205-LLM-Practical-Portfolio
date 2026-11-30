@@ -4,6 +4,19 @@ Individual practical portfolio | Academic year 2026/2027
 
 This repository documents six laboratory activities through executed notebooks, source code, original evidence, observations and learning outcomes. Start with the relevant lab below.
 
+## Key results at a glance
+
+| Lab | Main outcome |
+|---|---|
+| 01 — Sentiment analysis | TF-IDF + Linear SVM: **86.20% test accuracy** and 86.15% positive-class F1 across 594 held-out reviews. |
+| 02 — Everyday AI | EcoReward: student-ID-based sustainability reward concept, visual mock-up and original group presentation. |
+| 03 — Tiny Transformer | Trained a custom 114,176-parameter causal Transformer on CPU; best validation character perplexity **11.6748**. |
+| 04 — Fine-tuning | LoRA on Tesla T4 with **0.4508% trainable parameters**; supplementary semantic review: 2/15 to 9/15 correct answerable questions. Unknown-question abstention worsened. |
+| 05 — RAG | Compared dense, BM25 + rank fusion and cross-encoder reranking using 20 questions and **60 generated answers** on a fictional university corpus. Dense and reranking tied at 97.06% weighted answer correctness in the assistant review. |
+| 06 — AI agents | Demonstrated desktop tools, SQLite memory, RAG retrieval and approved Google Calendar event creation, with actual execution evidence for Parts A–D. |
+
+Results reflect the recorded experimental conditions, not production performance. See the individual laboratories for evaluation methods, failures and limitations.
+
 ## Laboratory index
 
 | Session | Activity | Task checks / evidence |
