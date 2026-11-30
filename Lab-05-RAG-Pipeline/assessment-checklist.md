@@ -11,3 +11,5 @@
 | Advanced assigned RAG | Dense, BM25/RRF and CPU cross-encoder completed 20-question retrieval-only experiment |
 | Evaluation and comparison | Baseline v1 10-question run verified; all 8 answerable questions falsely abstained. 60 retrieval-only and 60 full-generation records verified; assistant-scored review completed |
 | Architecture, technical report and live demo | Architecture and comparative report findings documented; live demo pending |
+
+All seven screenshots inspected and repository presence verified. See [screenshot index](screenshots/README.md). Group demonstration and student review remain unconfirmed.

@@ -93,3 +93,7 @@ Practical learning outcomes demonstrated by the recorded work: local PDF ingesti
 - https://ollama.com/library/qwen3-embedding
 - https://docs.langchain.com/oss/python/integrations/embeddings
 - https://reference.langchain.com/python/langchain-chroma/vectorstores/Chroma/similarity_search
+
+### Additional screenshot evidence
+
+All seven student screenshots are present in GitHub. See the [evidence index](screenshots/README.md). The new reranking UI test took 55.20 s retrieval and 79.98 s total; cause unverified. These individual timings are not combined with the controlled benchmark.
