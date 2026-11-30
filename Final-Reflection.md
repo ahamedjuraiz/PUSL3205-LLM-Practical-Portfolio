@@ -38,4 +38,4 @@ The experiments used small datasets and limited hardware, with single-run result
 
 The recorded work demonstrates the practical progression from preprocessing and evaluation to model construction, adaptation, grounding and controlled actions. The strongest evidence is the combination of original execution outputs, preserved failures, reproducible source code and documented limitations. The final submission should retain this evidence and avoid overstating what was tested.
 
-**Student review before submission:** personalize this draft with your actual learning, your own role in the group work if appropriate, and your own conclusions. Confirm the Lab 05 group demonstration and the lecturer's required Lab 06 scope separately.
+**Student review before submission:** personalize this draft with your actual learning, your own role in the group work if appropriate, and your own conclusions. Lab 06 scope A–D was confirmed by the student on 30 November 2026. Further Lab 05 improvements were declined; the group demonstration remains unconfirmed and is not claimed.

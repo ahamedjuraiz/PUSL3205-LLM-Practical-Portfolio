@@ -8,7 +8,7 @@
 | B: SQLite memory | V1 unintended calls documented; V2 four tests passed; memory recall across processes verified |
 | C: Lab 05 RAG tool | Initial abstention and recall passed; V2 DS301 fallback retest passed; tool-argument failure documented |
 | D: authenticated Calendar read/create | OAuth, schedule read and approved event creation passed; sanitized results preserved; Calendar UI verified |
-| E: Docker/n8n and final exercise | Excluded by student-confirmed scope |
+| E: Docker/n8n and final exercise | Excluded from required scope (student confirmation, 30 November 2026) |
 
 Core practical scope A–D demonstrated. Final requirements.txt verified and preserved. All nine screenshot files present; student review pending.
 

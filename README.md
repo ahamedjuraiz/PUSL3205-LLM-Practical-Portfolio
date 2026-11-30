@@ -21,7 +21,7 @@ This repository documents six laboratory activities through executed notebooks, 
 - [Final reflection — student review draft](Final-Reflection.md)
 - [Colab runtime verification notebook](setup/colab-check.ipynb)
 
-The core scope demonstrated comprises Labs 01–05 and Lab 06 Parts A–D. Lab 05 group live demonstration is unconfirmed; the Lab 06 limitation to A–D is student-specified and requires lecturer confirmation. The Lab 02 original product-development prompts are unconfirmed. See the review for limitations rather than treating every activity as unconditionally complete.
+The core scope demonstrated comprises Labs 01–05 and Lab 06 Parts A–D. The student confirmed on 30 November 2026 that Lab 06 is limited to A–D; Part E and the final exercise are outside the confirmed scope. The student also closed further Lab 05 improvements; the existing implementation and evidence are retained, with group live demonstration unconfirmed. The Lab 02 original product-development prompts are unconfirmed. See the review for remaining evidence limitations.
 
 ## Reproducibility and privacy
 

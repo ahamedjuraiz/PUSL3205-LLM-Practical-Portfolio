@@ -6,7 +6,7 @@ Audit date: 30 November 2026. Based on the original practical assignment brief, 
 
 | Criterion | Weight | Evidence and remaining risk |
 |---|---:|---|
-| Completion | 30% | Lab 01 all 8 tasks; Lab 02 group concept/presentation; Lab 03 all 11 tasks (Gradio optional); Lab 04 all 8 listed items (7/8 duplicated); Lab 05 local RAG and Group 1 implementation/evaluation; Lab 06 A–D demonstrated. Lab 05 live group demo and Lab 06 lecturer scope not confirmed. |
+| Completion | 30% | Lab 01 all 8 tasks; Lab 02 group concept/presentation; Lab 03 all 11 tasks (Gradio optional); Lab 04 all 8 listed items (7/8 duplicated); Lab 05 local RAG and Group 1 implementation/evaluation; Lab 06 A–D demonstrated. Lab 06 A–D scope confirmed by student on 30 November 2026. Lab 05 live group demo remains unconfirmed; no further improvements requested. |
 | Practical application and accuracy | 30% | Original executed notebook outputs, recorded benchmark and agent tool traces. Correctness, errors, limitations and improvements documented. No claims of universal performance or all tests passing simultaneously. |
 | Documentation and evidence | 20% | Six lab READMEs, per-lab task checklists, original notebook charts, presentation, model archives, 16 local Lab 05/06 screenshots, dependency snapshots and structured evidence. Original Lab 01 runtime ZIP and Lab 02 prompt history not available; original Lab 02 script text preserved. |
 | Observations and reflection | 10% | Per-lab observations and learning outcomes, [final reflection draft](Final-Reflection.md). Student review and personalization still required. |
@@ -21,7 +21,7 @@ Audit date: 30 November 2026. Based on the original practical assignment brief, 
 | [Lab 03](Lab-03-Tiny-Transformer/README.md) | [Eleven tasks](Lab-03-Tiny-Transformer/assessment-checklist.md) | Optional Gradio deferred; CPU-only small experiment; archive restricted. |
 | [Lab 04](Lab-04-Fine-Tune/README.md) | [Fine-tuning tasks](Lab-04-Fine-Tune/assessment-checklist.md) | LoRA rather than optional QLoRA; small dataset, poor unknown-policy abstention. Supplementary semantic review not independent. |
 | [Lab 05](Lab-05-RAG-Pipeline/README.md) | [Baseline and Group 1 requirements](Lab-05-RAG-Pipeline/assessment-checklist.md) | Group live demonstration/membership unconfirmed; synthetic corpus, assistant answer review and single-run comparison. |
-| [Lab 06](Lab-06-AI-Agents/README.md) | [Parts A–D](Lab-06-AI-Agents/assessment-checklist.md) | Separate intent-gated scripts; calculator not separately retested through Part C, event cancellation untested. Parts E and final exercise excluded by student instruction, not confirmed lecturer exemption. |
+| [Lab 06](Lab-06-AI-Agents/README.md) | [Parts A–D](Lab-06-AI-Agents/assessment-checklist.md) | Separate intent-gated scripts; calculator not separately retested through Part C, event cancellation untested. Student confirmed the required scope is A–D on 30 November 2026; Part E and final exercise excluded. No independent lecturer statement was supplied. |
 
 ## Evidence and integrity checks
 
@@ -43,8 +43,8 @@ Audit date: 30 November 2026. Based on the original practical assignment brief, 
 
 ## Submission gates (student action)
 
-- Confirm lecturer-approved scope: original Lab 06 includes Part E/n8n and a final exercise. If only Parts A–D were assigned, retain scope; if not, complete or obtain lecturer guidance.
-- Confirm whether the Lab 05 Group 1 live demonstration occurred and, if appropriate, record date, members and your actual contribution. If not, arrange the required demonstration; do not invent evidence.
+- Scope decision resolved by student on 30 November 2026: Lab 06 requires Parts A–D only. No further Lab 06 implementation is planned.
+- Lab 05 improvement work closed by student on 30 November 2026. Preserve existing evidence and documented limitations; group live demonstration/membership remain unconfirmed, not claimed as completed.
 - Review assistant-authored interpretations/grades and personalize final reflection. For Lab 02, provide original LLM development evidence if available, or accurately describe what was actually done.
 - Invite the lecturer to the private [GitHub repository](https://github.com/ahamedjuraiz/PUSL3205-LLM-Practical-Portfolio) and grant Viewer access to the [Drive folder containing both model archives](https://drive.google.com/drive/folders/1Pv3HNIBNUF1UE7FW0sbzzIPQipuutgeY). Verify their ability to open the materials. No permission changes made in this audit.
 - Submit the GitHub URL through DLE. The deadline and any AI disclosure rules must be checked in DLE or lecturer instructions; not specified in the supplied brief.
