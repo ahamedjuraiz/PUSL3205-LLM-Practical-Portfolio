@@ -69,7 +69,7 @@ Six correct tool selections; five successful tool executions. Calculator could n
 
 ## Part B — SQLite memory
 
-[Memory agent](src/memory_agent.py) registers the existing calculator and a parameterized SQLite memory-search tool. An explicit `My name is ...` statement stores the name deterministically when memory is enabled. Each command starts a fresh LLM conversation, so the enabled/disabled contrast tests persistent storage rather than chat history. Use fictional Alex, not sensitive personal data. The local database is ignored by Git. SQLite is included in Python; no additional installation required.
+[Memory agent](src/memory_agent.py) registers the existing calculator and a parameterized SQLite memory-search tool. An explicit `My name is ...` statement stores the name deterministically when memory is enabled. Each command starts a new process. Introductions and disabled recall now use deterministic no-tool handling; enabled recall uses LLM-selected memory_search and the SQLite result. The contrast tests persistent storage rather than chat history. Use fictional Alex, not sensitive personal data. The local database is ignored by Git. SQLite is included in Python; no additional installation required.
 
 ```powershell
 python src/memory_agent.py --no-memory "My name is Alex."
@@ -79,3 +79,7 @@ python src/memory_agent.py "What is my name?"
 ```
 
 Expected: the disabled agent cannot recall Alex; the enabled agent stores Alex and uses memory_search on a later invocation. Actual execution and final response remain to be checked. The memory tool supports explicit name facts only for storage, not automatic full conversation memory.
+
+### Initial tool-selection error and correction
+
+Student screenshot of two identical disabled-memory introduction requests (`My name is Alex.`) shows nothing was stored, but each unexpectedly invoked Calculator with expression `10+5`. Actual display and independent result were both 15, verified true. These were unintended actions, not successful memory tests. The original v1 exposed Calculator on every prompt. V2 gates tool availability by explicit intent: introductions and disabled recall use deterministic responses without an LLM tool call; enabled name recall exposes only memory_search; explicit supported arithmetic exposes only calculator. Model must select the correct tool and arguments; result is rendered from verified tool output. No modification to Calculator V2. New routing not yet Windows-tested. Screenshot binary pending upload.
