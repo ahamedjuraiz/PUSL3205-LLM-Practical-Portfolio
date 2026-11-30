@@ -9,7 +9,7 @@ Audit date: 30 November 2026. Based on the original practical assignment brief, 
 | Completion | 30% | Lab 01 all 8 tasks; Lab 02 group concept/presentation; Lab 03 all 11 tasks (Gradio optional); Lab 04 all 8 listed items (7/8 duplicated); Lab 05 local RAG and Group 1 implementation/evaluation; Lab 06 A–D demonstrated. Lab 06 A–D scope confirmed by student on 30 November 2026. Lab 05 live group demo remains unconfirmed; no further improvements requested. |
 | Practical application and accuracy | 30% | Original executed notebook outputs, recorded benchmark and agent tool traces. Correctness, errors, limitations and improvements documented. No claims of universal performance or all tests passing simultaneously. |
 | Documentation and evidence | 20% | Six lab READMEs, per-lab task checklists, original notebook charts, presentation, model archives, 16 local Lab 05/06 screenshots, dependency snapshots and structured evidence. Original Lab 01 runtime ZIP and Lab 02 prompt history not available; original Lab 02 script text preserved. |
-| Observations and reflection | 10% | Per-lab observations and learning outcomes, [final reflection draft](Final-Reflection.md). Student review and personalization still required. |
+| Observations and reflection | 10% | Per-lab observations and learning outcomes, [final reflection and AI assistance declaration](Final-Reflection.md). Student confirmed reflection review; declaration supplied by student. |
 | Organization and presentation | 10% | One private repo, six lab directories and progressive commit history. 173 relative Markdown links checked across all 44 pre-audit Markdown files, no missing targets. Lecturer access remains unconfirmed. |
 
 ## Task-level index
@@ -39,13 +39,13 @@ Audit date: 30 November 2026. Based on the original practical assignment brief, 
 2. Renderable Mermaid architecture, updated machine details and more precise Lab 05 observations; safe separate paths for reproduced benchmark outputs and scores.
 3. Lab 06 rebuilt-index compatibility, validating logical contents against all 24 historical chunks if the byte-derived PDF signature differs.
 4. Full Lab 02 script transcription and a clearly dated supplemental LLM-assisted design review; no reconstructed historical prompt claims.
-5. Updated screenshot verification and model archive metadata, organized cross-lab navigation and evidence-based final reflection draft.
+5. Updated screenshot verification and model archive metadata, organized cross-lab navigation and finalized evidence-based reflection with student-supplied AI assistance declaration.
 
 ## Submission gates (student action)
 
 - Scope decision resolved by student on 30 November 2026: Lab 06 requires Parts A–D only. No further Lab 06 implementation is planned.
 - Lab 05 improvement work closed by student on 30 November 2026. Preserve existing evidence and documented limitations; group live demonstration/membership remain unconfirmed, not claimed as completed.
-- Review assistant-authored interpretations/grades and personalize final reflection. For Lab 02, provide original LLM development evidence if available, or accurately describe what was actually done.
+- Final reflection review confirmed by student; declaration of AI assistance added verbatim. Independent review of assistant-scored answers and original Lab 02 development prompts remain unverified.
 - Invite the lecturer to the private [GitHub repository](https://github.com/ahamedjuraiz/PUSL3205-LLM-Practical-Portfolio) and grant Viewer access to the [Drive folder containing both model archives](https://drive.google.com/drive/folders/1Pv3HNIBNUF1UE7FW0sbzzIPQipuutgeY). Verify their ability to open the materials. No permission changes made in this audit.
 - Submit the GitHub URL through DLE. The deadline and any AI disclosure rules must be checked in DLE or lecturer instructions; not specified in the supplied brief.
 

@@ -1,7 +1,5 @@
 # Final reflection — PUSL3205 practical portfolio
 
-**Evidence-based draft for student review and personalization.** This draft summarizes the actual recorded laboratory work. It does not assert unrecorded individual contributions, group demonstration attendance or personal experiences. Review the wording and replace or expand it with your own genuine reflections before submission.
-
 ## Progression across the six laboratories
 
 The practical work progressed from conventional text classification to Transformer language modeling, parameter-efficient adaptation, retrieval-augmented generation and tool-using agents. The central theme is that a useful AI system needs controlled data, reproducible evaluation and verification of its outputs, rather than simply a plausible model response.
@@ -38,4 +36,10 @@ The experiments used small datasets and limited hardware, with single-run result
 
 The recorded work demonstrates the practical progression from preprocessing and evaluation to model construction, adaptation, grounding and controlled actions. The strongest evidence is the combination of original execution outputs, preserved failures, reproducible source code and documented limitations. The final submission should retain this evidence and avoid overstating what was tested.
 
-**Student review before submission:** personalize this draft with your actual learning, your own role in the group work if appropriate, and your own conclusions. Lab 06 scope A–D was confirmed by the student on 30 November 2026. Further Lab 05 improvements were declined; the group demonstration remains unconfirmed and is not claimed.
+### Declaration of AI Assistance
+
+ChatGPT (OpenAI) was used as an AI-assisted learning and debugging tool throughout the development of this practical portfolio. Its use included planning and organising tasks, interpreting experimental results, and assisting with documentation.
+
+
+
+I directed the practical work, executed the experiments, developed the code, tested the implementations, collected supporting evidence, and prepared the final portfolio. The reported experimental results are based on actual executions, and I take full responsibility for the submitted work.
