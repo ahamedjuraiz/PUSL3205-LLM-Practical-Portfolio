@@ -250,3 +250,7 @@ checkpoint-*/
 Thumbs.db
 .vscode/
 .idea/
+
+# Lab 06 local environment and test data
+agent_env/
+Lab-06-AI-Agents/sandbox/

@@ -1,9 +1,9 @@
 # Lab 06 — Building a Tool-Using AI Agent with Ollama
 
-**Status:** Setup planned; no execution results yet.
+**Status:** Environment installed and imports verified; Part A calculator implemented, Windows execution pending.
 
 ## Objective
-Build a local tool-using agent, extend it with persistent memory and Lab 05 RAG, integrate authenticated calendar tools, and implement an n8n university assistant workflow.
+Build a local tool-using agent, extend it with persistent memory and Lab 05 RAG, integrate authenticated calendar tools. Scope is Parts A–D inclusive only.
 
 ## Lab sheet roadmap
 
@@ -31,4 +31,16 @@ psutil is an additional dependency for system memory information. Local file too
 
 ## Evidence
 
-Pending local execution. Record authentic console outputs, screenshots, dependency snapshot, workflow exports and limitations. No results claimed in advance.
+[Actual setup transcript](results/environment-setup.txt): llama3.2:3b and qwen3 embedding listed, dependencies installed and imports passed; pip upgraded to 26.3. Freeze generated locally; actual file not yet supplied.
+
+## Part A — Calculator
+
+[Calculator agent source](src/calculator_agent.py). Uses ChatOllama.bind_tools, a bounded tool-call loop, a restricted binary expression parser, and actual Windows Calculator keyboard automation. No eval, shell commands derived from model output, or arbitrary keystrokes. Open Calculator in Standard mode, keep the desktop unlocked, and do not change focus during execution. Move the mouse to the top-left corner to trigger PyAutoGUI's fail-safe if needed.
+
+```powershell
+python src/calculator_agent.py "Calculate 25 × 4"
+```
+
+Expected: tool call with 25*4, Calculator display 100. Decimal result is computed independently; GUI display is not automatically read or verified. Capture the real display and terminal trace. If the model does not call the tool, or the GUI cannot focus, report the actual result. Diagnostic only: `python src/calculator_agent.py "25*4" --direct` bypasses the LLM and does not count as an agent test.
+
+Part A extensions, B, C and D remain pending. No n8n/Docker setup required.
