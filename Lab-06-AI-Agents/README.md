@@ -1,6 +1,6 @@
 # Lab 06 — Building a Tool-Using AI Agent with Ollama
 
-**Status:** Environment installed and imports verified; Part A demonstrated across standalone and multi-tool tests; V2 retained; Part B verified (four tests); Parts A–C demonstrated; Part D Calendar agent implemented, OAuth and execution pending.
+**Status:** Environment installed and imports verified; Part A demonstrated across standalone and multi-tool tests; V2 retained; Part B verified (four tests); Parts A–C demonstrated; Part D OAuth and schedule retrieval verified; approved event creation pending.
 
 ## Objective
 Build a local tool-using agent, extend it with persistent memory and Lab 05 RAG, integrate authenticated calendar tools. Scope is Parts A–D inclusive only.
@@ -108,6 +108,9 @@ Expected: DS201, appropriate abstention, Alex. Use the existing Lab 05 directory
 
 [Calendar agent](src/calendar_agent.py) uses desktop OAuth, Calendar API event scope and Asia/Colombo timezone. A separate command selects read or creation mode, and the model is offered only the relevant tool. Read-only fallback is logged; creation requires exact model arguments and an explicit YES confirmation. No write fallback. No guest invitations. Use a dedicated test calendar if possible and keep credentials.json/token.json local and ignored. Calendar ID can be set in LAB06_CALENDAR_ID; default primary. The API key alone cannot authorize private calendar reads/writes.
 
-Setup: create a Google Cloud project, enable Calendar API, configure Google Auth platform branding and audience (External testing and add own test user for personal accounts), create a Desktop app OAuth client, save downloaded JSON locally as credentials.json. Install `python -m pip install -r requirements-calendar.in` and refresh requirements.txt. Run `python src/calendar_agent.py today` to authorize and test schedule. Creation command: `python src/calendar_agent.py create --title "Lab 06 test event" --start YYYY-MM-DDTHH:MM --end YYYY-MM-DDTHH:MM` with future local times; check preview before YES. Verify event in Calendar and avoid exposing private event details or tokens in evidence. Runtime/OAuth not yet verified.
+Setup: create a Google Cloud project, enable Calendar API, configure Google Auth platform branding and audience (External testing and add own test user for personal accounts), create a Desktop app OAuth client, save downloaded JSON locally as credentials.json. Install `python -m pip install -r requirements-calendar.in` and refresh requirements.txt. Run `python src/calendar_agent.py today` to authorize and test schedule. Creation command: `python src/calendar_agent.py create --title "Lab 06 test event" --start YYYY-MM-DDTHH:MM --end YYYY-MM-DDTHH:MM` with future local times; check preview before YES. Verify event in Calendar and avoid exposing private event details or tokens in evidence. Desktop OAuth and actual Calendar API read verified on 2026-11-30: model selected today_schedule with empty arguments; primary calendar, Asia/Colombo, status ok, zero events. Initial Anaconda installation mistake corrected by using agent_env; pip check passed. OAuth test-user access denial and API accessNotConfigured errors preceded successful authorization/read. No credentials, authorization URLs, codes or private account details preserved. Event creation pending. Anaconda dependency conflict not independently repaired.
 
 References: https://developers.google.com/workspace/calendar/api/quickstart/python and https://developers.google.com/workspace/calendar/api/v3/reference/events/insert .
+
+
+[Sanitized Calendar read evidence](results/calendar-schedule-test.json).

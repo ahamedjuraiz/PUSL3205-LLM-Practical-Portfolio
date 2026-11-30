@@ -1,0 +1,50 @@
+{
+  "provenance": "Student-supplied PowerShell outputs and screenshots; sanitized transcription, no authorization URLs, codes, state, account identifiers or credentials retained.",
+  "date": "2026-11-30",
+  "timezone": "Asia/Colombo",
+  "calendar": "primary",
+  "environment": {
+    "agent_env_verified": true,
+    "source_exists": true,
+    "pip_check": "No broken requirements found.",
+    "freeze_generated": true,
+    "freeze_file_inspected": false,
+    "calendar_dependencies": {
+      "google-api-python-client": "2.202.0",
+      "google-auth-httplib2": "0.4.4",
+      "google-auth-oauthlib": "1.5.0",
+      "tzdata": "2026.6"
+    }
+  },
+  "setup_issues": [
+    {
+      "issue": "Dependencies initially installed in Anaconda rather than agent_env; protobuf conflict with Anaconda Streamlit",
+      "resolution": "Activated agent_env, copied missing source and installed dependencies in correct environment. agent_env pip check passed; Anaconda conflict not independently repaired."
+    },
+    {
+      "issue": "OAuth testing access denied (403)",
+      "resolution": "Subsequent desktop authorization completed after test-user configuration guidance."
+    },
+    {
+      "issue": "Calendar API accessNotConfigured (403)",
+      "resolution": "Subsequent API read succeeded after API activation guidance."
+    }
+  ],
+  "successful_read": {
+    "tool_selection": "model",
+    "tool_call": {
+      "name": "today_schedule",
+      "args": {},
+      "id": "1ab0adcd-4c6c-426f-b370-4b6c5c564f00",
+      "type": "tool_call"
+    },
+    "tool_result": {
+      "status": "ok",
+      "date": "2026-11-30",
+      "count": 0,
+      "events": []
+    },
+    "agent": "Today's schedule retrieved; event count: 0"
+  },
+  "limitations": "Successful read of empty primary calendar; event creation not yet tested. Screenshot containing authorization URL intentionally not retained in repository. Capture clean output without OAuth details."
+}
