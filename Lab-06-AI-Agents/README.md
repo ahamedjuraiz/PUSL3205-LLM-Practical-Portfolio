@@ -1,6 +1,6 @@
 # Lab 06 — Building a Tool-Using AI Agent with Ollama
 
-**Status:** Environment installed and imports verified; Part A calculator implemented, Windows execution pending.
+**Status:** Environment installed and imports verified; Part A calculator v1 GUI mismatch observed; revised v2 pending retest.
 
 ## Objective
 Build a local tool-using agent, extend it with persistent memory and Lab 05 RAG, integrate authenticated calendar tools. Scope is Parts A–D inclusive only.
@@ -41,6 +41,6 @@ psutil is an additional dependency for system memory information. Local file too
 python src/calculator_agent.py "Calculate 25 × 4"
 ```
 
-Expected: tool call with 25*4, Calculator display 100. Decimal result is computed independently; GUI display is not automatically read or verified. Capture the real display and terminal trace. If the model does not call the tool, or the GUI cannot focus, report the actual result. Diagnostic only: `python src/calculator_agent.py "25*4" --direct` bypasses the LLM and does not count as an agent test.
+Expected: tool call with 25*4, Calculator display 100, display_verified true. Initial student screenshot showed two LLM calls with expression 25*4, independent Decimal result 100 and display_verified false. Windows Calculator history/display instead showed 5 × 4 = 20. This is a GUI execution failure, despite correct tool selection and arithmetic. First digit apparently missed; exact cause unverified. V2 avoids relaunching an existing Calculator, allows longer focus/clear/typing delays, verifies the first operand through clipboard copy, then verifies actual result against Decimal. Clipboard text is restored, but other clipboard formats may be lost. English Standard mode required. Windows retest pending. Capture the real display and terminal trace. If the model does not call the tool, or the GUI cannot focus, report the actual result. Diagnostic only: `python src/calculator_agent.py "25*4" --direct` bypasses the LLM and does not count as an agent test.
 
-Part A extensions, B, C and D remain pending. No n8n/Docker setup required.
+[Initial failure evidence](results/calculator-v1-observation.md). Part A extensions, B, C and D remain pending. No n8n/Docker setup required.
