@@ -29,9 +29,15 @@ Synthetic short documents, small sample, no independent external corpus, one har
 
 ## Streamlit application tests
 
-Four student-supplied Streamlit text transcripts confirm all three retrieval methods and a two-document answer. For the library question, dense and rerank recover both required pages and answer correctly; hybrid recovers only the fee page, correctly reports LKR 20 per book per day and declines the missing 14-day loan period. Single-request UI timings (retrieval/total seconds): dense 6.16/35.05; hybrid 2.20/25.80; rerank 2.40/25.93. The DS499/DS301 rerank question correctly gives 30 credits and DS201 Statistical Learning with both supporting pages retrieved (2.71/32.87 s), but does not explicitly cite source labels. The transcript does not show the sidebar document-source mode; PDF upload indexing remains unconfirmed. These UI timings are not added to the controlled benchmark. Genuine screenshots not yet supplied.
+Four student-supplied Streamlit text transcripts confirm all three retrieval methods and a two-document answer. For the library question, dense and rerank recover both required pages and answer correctly; hybrid recovers only the fee page, correctly reports LKR 20 per book per day and declines the missing 14-day loan period. Single-request UI timings (retrieval/total seconds): dense 6.16/35.05; hybrid 2.20/25.80; rerank 2.40/25.93. The DS499/DS301 rerank question correctly gives 30 credits and DS201 Statistical Learning with both supporting pages retrieved (2.71/32.87 s), but does not explicitly cite source labels. The subsequent screenshot confirms upload indexing mode (two PDFs, 12 chunks). These UI timings are not added to the controlled benchmark. Screenshot binary pending manual repository upload.
 
 [UI text evidence](../results/streamlit_test_evidence.md).
+
+## Dependency and upload evidence
+
+The uploaded Windows Python 3.12.10 pip freeze contains 144 pinned packages, all direct requirements.in packages present. Original file UTF-16 LE with BOM, normalized to UTF-8/LF without changing package pins in requirements.txt. Original SHA-256: 0479cc12d68c9b0a44663386042053e1e2c4a79652ea8c1435e33a87f2ceeaa3. Freeze matches previously reported versions and includes rank-bm25 0.2.2, sentence-transformers 6.3.0, torch 2.15.0 and transformers 5.24.1. This is an observed Windows environment snapshot, not a verified fresh-environment installation.
+
+Student-supplied screenshot confirms Upload PDFs selected, C — Hybrid + cross-encoder, top-k 5, academic_handbook.pdf and programme_catalogue.pdf, and 12 indexed chunks. It displays the correct 30-credit DS499 and DS201 Statistical Learning prerequisite answer, with 2.71 s retrieval and 32.87 s total, matching the fourth UI transcript. Source excerpts are collapsed in the screenshot; the supplied text transcript records the supporting pages. The actual screenshot was inspected but its binary is not yet in GitHub; manual upload is required. No group live demonstration is claimed.
 
 ## Demonstration
 Pending actual group demonstration. Show same question in A/B/C, inspect source pages, upload multiple PDFs, show metrics and a case where the system fails or abstains. Capture genuine screenshots and record actual group activity after it occurs.

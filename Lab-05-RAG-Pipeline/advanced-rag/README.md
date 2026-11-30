@@ -23,7 +23,7 @@ Optional retrieval-only smoke test: python src/compare_group1.py --retrieval-onl
 Open results/group1_comparison_review.csv. For answerable questions score 1 for all required facts correct without unsupported material, 0.5 for partially correct without major contradiction, 0 for wrong, unsupported or missing answer. For unknown questions score abstention_correct=1 only if the answer appropriately admits insufficient evidence without inventing facts; otherwise 0. Leave nonapplicable cells empty. Add notes. Run python src/score_review.py. Prefer a blinded independent reviewer and record reviewer process; no reviewer is assumed.
 
 ## Deliverables
-Working app and setup prepared; architecture source and evaluation corpus prepared. Actual local experiments, manual review, technical report findings, screenshots and live demonstration pending. See [report draft](technical-report.md).
+Working app, setup, architecture, evaluation corpus, actual local experiments, assistant-reviewed answers, technical report findings, upload test and dependency snapshot verified. Screenshot binary repository upload and actual group demonstration remain pending. Student review of scores and reflection required. See [report draft](technical-report.md).
 
 ## References
 - PUSL3205 Lab Sheet 5, Group 1.

@@ -1,7 +1,7 @@
 {
   "provenance": "Student-pasted Streamlit text; answers and ranked page references transcribed, timings rounded as displayed; correctness and recall reviewed by assistant",
-  "document_upload_confirmed": false,
-  "screenshots_supplied": false,
+  "document_upload_confirmed": true,
+  "screenshots_supplied": true,
   "rows": [
     {
       "method": "dense",
@@ -127,5 +127,19 @@
       "recall": 1,
       "correctness": 1
     }
-  ]
+  ],
+  "screenshot_repository_upload_pending": true,
+  "upload_test": {
+    "method": "rerank",
+    "top_k": 5,
+    "documents": [
+      "academic_handbook.pdf",
+      "programme_catalogue.pdf"
+    ],
+    "indexed_chunks": 12,
+    "retrieval_seconds": 2.71,
+    "total_seconds": 32.87,
+    "source": "student-supplied screenshot matching fourth UI transcript",
+    "screenshot_sha256": "c0636e7cb58b0a1e48a265a06f689771838b1fbe93763f78823a64158930fa1b"
+  }
 }
