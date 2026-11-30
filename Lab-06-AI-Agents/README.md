@@ -1,6 +1,6 @@
 # Lab 06 — Building a Tool-Using AI Agent with Ollama
 
-**Status:** Environment installed and imports verified; Part A demonstrated across standalone and multi-tool tests; V2 retained; Part B verified (four tests); Parts A–C demonstrated; Part D OAuth and schedule retrieval verified; approved event creation pending.
+**Status:** Parts A–D core practical demonstrated; final evidence upload and student review pending.
 
 ## Objective
 Build a local tool-using agent, extend it with persistent memory and Lab 05 RAG, integrate authenticated calendar tools. Scope is Parts A–D inclusive only.
@@ -43,7 +43,7 @@ python src/calculator_agent.py "Calculate 25 × 4"
 
 Expected: tool call with 25*4, Calculator display 100, display_verified true. Initial student screenshot showed two LLM calls with expression 25*4, independent Decimal result 100 and display_verified false. Windows Calculator history/display instead showed 5 × 4 = 20. This is a GUI execution failure, despite correct tool selection and arithmetic. First digit apparently missed; exact cause unverified. V2 avoids relaunching an existing Calculator, allows longer focus/clear/typing delays, verifies the first operand through clipboard copy, then verifies actual result against Decimal. Clipboard text is restored, but other clipboard formats may be lost. English Standard mode required. Windows retest passed: actual display and independent result both 100, display_verified true. Capture the real display and terminal trace. If the model does not call the tool, or the GUI cannot focus, report the actual result. Diagnostic only: `python src/calculator_agent.py "25*4" --direct` bypasses the LLM and does not count as an agent test.
 
-[Initial failure evidence](results/calculator-v1-observation.md). [V2 success evidence](results/calculator-v2-observation.md). Part A extensions tested; B, C and D remain in progress. No n8n/Docker setup required.
+[Initial failure evidence](results/calculator-v1-observation.md). [V2 success evidence](results/calculator-v2-observation.md). Part A extensions tested; Parts B–D demonstrated below. No n8n/Docker setup required.
 
 ## Part A — Multiple tools
 
@@ -108,9 +108,19 @@ Expected: DS201, appropriate abstention, Alex. Use the existing Lab 05 directory
 
 [Calendar agent](src/calendar_agent.py) uses desktop OAuth, Calendar API event scope and Asia/Colombo timezone. A separate command selects read or creation mode, and the model is offered only the relevant tool. Read-only fallback is logged; creation requires exact model arguments and an explicit YES confirmation. No write fallback. No guest invitations. Use a dedicated test calendar if possible and keep credentials.json/token.json local and ignored. Calendar ID can be set in LAB06_CALENDAR_ID; default primary. The API key alone cannot authorize private calendar reads/writes.
 
-Setup: create a Google Cloud project, enable Calendar API, configure Google Auth platform branding and audience (External testing and add own test user for personal accounts), create a Desktop app OAuth client, save downloaded JSON locally as credentials.json. Install `python -m pip install -r requirements-calendar.in` and refresh requirements.txt. Run `python src/calendar_agent.py today` to authorize and test schedule. Creation command: `python src/calendar_agent.py create --title "Lab 06 test event" --start YYYY-MM-DDTHH:MM --end YYYY-MM-DDTHH:MM` with future local times; check preview before YES. Verify event in Calendar and avoid exposing private event details or tokens in evidence. Desktop OAuth and actual Calendar API read verified on 2026-11-30: model selected today_schedule with empty arguments; primary calendar, Asia/Colombo, status ok, zero events. Initial Anaconda installation mistake corrected by using agent_env; pip check passed. OAuth test-user access denial and API accessNotConfigured errors preceded successful authorization/read. No credentials, authorization URLs, codes or private account details preserved. Event creation pending. Anaconda dependency conflict not independently repaired.
+Setup: create a Google Cloud project, enable Calendar API, configure Google Auth platform branding and audience (External testing and add own test user for personal accounts), create a Desktop app OAuth client, save downloaded JSON locally as credentials.json. Install `python -m pip install -r requirements-calendar.in` and refresh requirements.txt. Run `python src/calendar_agent.py today` to authorize and test schedule. Creation command: `python src/calendar_agent.py create --title "Lab 06 test event" --start YYYY-MM-DDTHH:MM --end YYYY-MM-DDTHH:MM` with future local times; check preview before YES. Verify event in Calendar and avoid exposing private event details or tokens in evidence. Desktop OAuth and actual Calendar API read verified on 2026-11-30: model selected today_schedule with empty arguments; primary calendar, Asia/Colombo, status ok, zero events. Initial Anaconda installation mistake corrected by using agent_env; pip check passed. OAuth test-user access denial and API accessNotConfigured errors preceded successful authorization/read. No credentials, authorization URLs, codes or private account details preserved. Event creation passed: the model selected create_event with exact requested arguments; user typed YES following preview; actual API returned status ok and created true for Lab 06 Test Event, 1 December 2026, 10:00–10:30 Asia/Colombo (04:30–05:00 UTC). No fallback. Event identifier omitted from structured evidence. Independent Calendar UI/readback remains pending. Cancellation branch not tested. Anaconda dependency conflict not independently repaired.
 
 References: https://developers.google.com/workspace/calendar/api/quickstart/python and https://developers.google.com/workspace/calendar/api/v3/reference/events/insert .
 
 
 [Sanitized Calendar read evidence](results/calendar-schedule-test.json).
+
+[Sanitized Calendar creation evidence](results/calendar-create-test.json).
+
+## Observations and learning outcomes
+
+- Tool selection and execution are distinct: the Calculator initially displayed 20 despite the model reporting 100, then V2 verified its actual display against independent arithmetic. Focus failure remained intermittent in the six-tool agent.
+- SQLite persisted a fictional name across separate invocations; disabled memory did not recall the name. Explicit routing prevented unrelated arithmetic calls.
+- RAG integration reused the evaluated 24-chunk Lab 05 dense index. Invalid model arguments triggered a restricted read-only fallback; correct answer and abstention were demonstrated across versions. Explicit source attribution was not always generated.
+- Google Calendar required OAuth test-user authorization and enabled API access. The authenticated read returned zero events; creation required exact arguments and explicit approval before a successful API insert.
+- These tests demonstrate implementation and debugging, not general production reliability. Part C calculator was not separately retested, cancellation branch not exercised, full final dependency freeze not yet inspected, and screenshot repository uploads remain pending. Parts E and the final exercise are outside the student-confirmed scope. Student should review these observations before submission.

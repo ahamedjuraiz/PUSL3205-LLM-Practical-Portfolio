@@ -1,0 +1,36 @@
+{
+  "provenance": "Student-provided PowerShell screenshot; sanitized transcription. Event identifier omitted.",
+  "calendar": "primary",
+  "timezone": "Asia/Colombo",
+  "tool_selection": "model",
+  "tool_call": {
+    "name": "create_event",
+    "args": {
+      "title": "Lab 06 Test Event",
+      "start": "2026-12-01T10:00",
+      "end": "2026-12-01T10:30"
+    }
+  },
+  "preview": {
+    "title": "Lab 06 Test Event",
+    "start": "2026-12-01T10:00:00+05:30",
+    "end": "2026-12-01T10:30:00+05:30",
+    "calendar": "primary"
+  },
+  "approval": "YES",
+  "tool_result": {
+    "status": "ok",
+    "created": true,
+    "summary": "Lab 06 Test Event",
+    "start": {
+      "dateTime": "2026-12-01T04:30:00Z",
+      "timeZone": "Asia/Colombo"
+    },
+    "end": {
+      "dateTime": "2026-12-01T05:00:00Z",
+      "timeZone": "Asia/Colombo"
+    }
+  },
+  "agent": "Event created successfully.",
+  "limitations": "Calendar insert API success verified from screenshot; separate Calendar UI/readback not yet supplied. Screenshot repository upload and final dependency freeze pending. Cancellation branch not tested."
+}

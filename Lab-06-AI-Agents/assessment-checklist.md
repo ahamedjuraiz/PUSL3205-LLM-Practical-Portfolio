@@ -7,5 +7,7 @@
 | A: date/time, Notepad, search, create file, system information | All five new tools executed successfully; student screenshot and transcript reviewed |
 | B: SQLite memory | V1 unintended calls documented; V2 four tests passed; memory recall across processes verified |
 | C: Lab 05 RAG tool | Initial abstention and recall passed; V2 DS301 fallback retest passed; tool-argument failure documented |
-| D: authenticated Calendar read/create | OAuth and schedule read passed; event creation pending; sanitized result preserved |
+| D: authenticated Calendar read/create | OAuth, schedule read and approved event creation passed; sanitized results preserved; Calendar UI verification pending |
 | E: Docker/n8n and final exercise | Excluded by student-confirmed scope |
+
+Core practical scope A–D demonstrated. Final requirements.txt and screenshot upload, Calendar UI verification and student review pending.
