@@ -31,7 +31,7 @@ psutil is an additional dependency for system memory information. Local file too
 
 ## Evidence
 
-[Actual setup transcript](results/environment-setup.txt): llama3.2:3b and qwen3 embedding listed, dependencies installed and imports passed; pip upgraded to 26.3. Freeze generated locally; actual file not yet supplied.
+[Actual setup transcript](results/environment-setup.txt): llama3.2:3b and qwen3 embedding listed, dependencies installed and imports passed; pip upgraded to 26.3. Final [requirements.txt](requirements.txt) supplied and verified: 70 pinned packages, ten direct requirements match.
 
 ## Part A — Calculator
 
@@ -123,4 +123,10 @@ References: https://developers.google.com/workspace/calendar/api/quickstart/pyth
 - SQLite persisted a fictional name across separate invocations; disabled memory did not recall the name. Explicit routing prevented unrelated arithmetic calls.
 - RAG integration reused the evaluated 24-chunk Lab 05 dense index. Invalid model arguments triggered a restricted read-only fallback; correct answer and abstention were demonstrated across versions. Explicit source attribution was not always generated.
 - Google Calendar required OAuth test-user authorization and enabled API access. The authenticated read returned zero events; creation required exact arguments and explicit approval before a successful API insert.
-- These tests demonstrate implementation and debugging, not general production reliability. Part C calculator was not separately retested, cancellation branch not exercised, full final dependency freeze not yet inspected, and screenshot repository uploads remain pending. Parts E and the final exercise are outside the student-confirmed scope. Student should review these observations before submission.
+- These tests demonstrate implementation and debugging, not general production reliability. Part C calculator was not separately retested, cancellation branch not exercised, full final dependency freeze inspected, and screenshot repository uploads remain pending. Parts E and the final exercise are outside the student-confirmed scope. Student should review these observations before submission.
+
+## Final dependency and Calendar display check
+
+Final student-supplied Windows agent_env freeze: 70 pinned packages; all ten direct requirements and versions match requirements.in and requirements-calendar.in. Original UTF-16 file (2812 bytes, SHA-256 808acc422538fec01470460e747e03b0e1f1ca0c78ecab06dd62beb5e77e3193) normalized to UTF-8/LF without changing pins. Student previously reported pip check: No broken requirements found. Fresh installation not independently tested. Lab 05 RAG uses its separate environment. Calendar insert returned success; subsequent UI screenshot displayed GMT and visible hours from 07:00, while the event starts 04:30 GMT. UI confirmation still pending; no duplicate creation required. No credential or authorization information preserved.
+
+[Verification record](results/dependency-verification.md).

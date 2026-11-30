@@ -1,0 +1,3 @@
+# Final dependency verification
+
+Final student-supplied Windows agent_env freeze: 70 pinned packages; all ten direct requirements and versions match requirements.in and requirements-calendar.in. Original UTF-16 file (2812 bytes, SHA-256 808acc422538fec01470460e747e03b0e1f1ca0c78ecab06dd62beb5e77e3193) normalized to UTF-8/LF without changing pins. Student previously reported pip check: No broken requirements found. Fresh installation not independently tested. Lab 05 RAG uses its separate environment. Calendar insert returned success; subsequent UI screenshot displayed GMT and visible hours from 07:00, while the event starts 04:30 GMT. UI confirmation still pending; no duplicate creation required. No credential or authorization information preserved.

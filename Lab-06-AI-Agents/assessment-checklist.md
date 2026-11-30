@@ -2,7 +2,7 @@
 
 | Requirement | Status |
 |---|---|
-| Python environment, Ollama, packages | Installed, imports passed; actual freeze generated but not inspected |
+| Python environment, Ollama, packages | Installed, imports passed; 70 pinned dependencies verified; all ten direct pins match |
 | A: calculator GUI and agent tool loop | V2 standalone verified; multi-tool focus failure documented; student chose no V3 retest |
 | A: date/time, Notepad, search, create file, system information | All five new tools executed successfully; student screenshot and transcript reviewed |
 | B: SQLite memory | V1 unintended calls documented; V2 four tests passed; memory recall across processes verified |
@@ -10,4 +10,4 @@
 | D: authenticated Calendar read/create | OAuth, schedule read and approved event creation passed; sanitized results preserved; Calendar UI verification pending |
 | E: Docker/n8n and final exercise | Excluded by student-confirmed scope |
 
-Core practical scope A–D demonstrated. Final requirements.txt and screenshot upload, Calendar UI verification and student review pending.
+Core practical scope A–D demonstrated. Final requirements.txt verified and preserved. Screenshot upload, Calendar UI verification and student review pending.
