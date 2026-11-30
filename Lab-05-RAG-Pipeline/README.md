@@ -78,6 +78,12 @@ Student-supplied screenshot confirms Upload PDFs selected, C — Hybrid + cross-
 
 [Verification record](results/final-evidence-verification.md) · [Actual screenshot](screenshots/multiple-pdf-upload.png)
 
+### Visual evidence: multiple-PDF upload
+
+![Streamlit multiple-PDF RAG test](screenshots/multiple-pdf-upload.png)
+
+*Existing execution screenshot showing two uploaded PDFs and the answer generated using the reranking method.*
+
 ## 5. Observations
 The first smoke test distinguishes correct retrieval from failed generation: DS201 was explicitly stated in S1, but the model falsely abstained. The evidence-first prompt improved the selected smoke cases, not a controlled prompt-only comparison. In the full paired study, dense retrieval was the best choice for this small corpus: it matched reranking's recall and weighted correctness while attaining higher MRR and lower measured mean total latency. Hybrid missed a second required page for g1-10; reranking recovered it, demonstrating a local benefit over fusion alone, not a general improvement over dense. Reranking also reduced the number of answerable responses without source labels from 3 to 1, but source-label presence is not citation validity. The small synthetic corpus, one run per method and assistant judging limit generalization. The large individual UI latency spike is not evidence of typical latency.
 

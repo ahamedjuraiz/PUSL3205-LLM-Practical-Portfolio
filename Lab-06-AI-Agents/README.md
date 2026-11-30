@@ -121,6 +121,12 @@ References: https://developers.google.com/workspace/calendar/api/quickstart/pyth
 
 [Sanitized Calendar creation evidence](results/calendar-create-test.json).
 
+### Visual evidence: Google Calendar integration
+
+![Created Google Calendar test event](screenshots/09-google-calendar-event.png)
+
+*Existing screenshot confirming the test event in Google Calendar at the requested local time.*
+
 ## Observations and learning outcomes
 
 - Tool selection and execution are distinct: the Calculator initially displayed 20 despite the model reporting 100, then V2 verified its actual display against independent arithmetic. Focus failure remained intermittent in the six-tool agent.

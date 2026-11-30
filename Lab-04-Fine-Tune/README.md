@@ -30,6 +30,12 @@ All nine code cells executed. Tesla T4 (14.56 GiB), six epochs, 14.1897 seconds 
 
 The exact response reload check passed. The adapter checksum independently matches the original Colab output. See [results](results/README.md), [model archive](model/README.md), [visual evidence](screenshots/README.md) and [assessment checklist](assessment-checklist.md).
 
+### Training loss curve
+
+![LoRA training loss](results/training_loss.png)
+
+*Original notebook output from the six-epoch fine-tuning run.*
+
 ### Supplementary semantic assessment
 
 A retrospective assistant semantic review of the 18 saved responses (not a new model run, not independent human grading) addresses the required-term metric's false positives and negatives. Strict binary question-level scoring gives base 0/3 vs LoRA 3/3 on seen questions, 2/12 vs 6/12 on unseen paraphrases, and 2/15 vs 9/15 across answerable questions. Unknown-question abstention remains 1/3 vs 0/3. The original keyword results remain unchanged. Warranty duration and pickup advice are judged against the question's requested facts; the baseline seen payment answer is rejected because it explicitly denies cash. The sample is small and review is non-blinded; student review required.

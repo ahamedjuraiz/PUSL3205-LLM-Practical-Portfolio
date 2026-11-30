@@ -30,6 +30,10 @@ Group 6 addressed the Plastic Problem. Students frequently use disposable cups, 
 ### 3.3 Visual prototype
 The submitted slide 5 depicts a student-ID scan at checkout, selection of a reusable cup, instant +5 EcoPoints, and an EcoReward dashboard showing an illustrative balance of 145 points, 31 plastic items avoided and $5 campus credit. These are mock-up values, not measurements or a demonstrated conversion rate. See the [documented mock-up](prototype/ecoreward-mockup.svg) (redrawn from slide 5 for the portfolio).
 
+![EcoReward visual prototype](prototype/ecoreward-mockup.svg)
+
+*Portfolio redraw of the original presentation mock-up; illustrative, not a working application.*
+
 ### 3.4 LLM role
 The presentation proposes an Eco Assistant that provides personalised sustainability tips, explains why actions earn points or zero points, and turns activity records into readable weekly summaries. The LLM does not calculate or award points: fixed rules perform that task. This separates flexible natural-language support from deterministic reward logic. The source materials do not identify the LLM used in product development, actual prompts, responses or iterations; the [prompt record](prompts/README.md) distinguishes these missing records from the proposed in-app LLM role.
 

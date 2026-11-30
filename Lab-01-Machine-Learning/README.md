@@ -40,6 +40,12 @@ The executed notebook contains the class distribution, sentence length and frequ
 
 The [results folder](results/README.md) contains all four original notebook output charts, CSV copies of displayed metrics and predictions, the displayed sample of misclassifications, and environment versions. The original runtime ZIP and full misclassification CSV have not been retrieved. The [screenshots folder](screenshots/README.md) documents the distinction between notebook output images and actual Colab screenshots.
 
+### Model comparison chart
+
+![Held-out model comparison](results/model_comparison.png)
+
+*Original notebook output comparing the sentiment classification models.*
+
 ## 5. Observations
 
 - Cleaning standardized capitalization, punctuation and spacing while preserving negation; the remaining "s" token shows a contraction-handling limitation.
