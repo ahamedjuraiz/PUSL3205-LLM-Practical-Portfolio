@@ -128,7 +128,7 @@
       "correctness": 1
     }
   ],
-  "screenshot_repository_upload_pending": true,
+  "screenshot_repository_upload_pending": false,
   "upload_test": {
     "method": "rerank",
     "top_k": 5,
@@ -141,5 +141,8 @@
     "total_seconds": 32.87,
     "source": "student-supplied screenshot matching fourth UI transcript",
     "screenshot_sha256": "c0636e7cb58b0a1e48a265a06f689771838b1fbe93763f78823a64158930fa1b"
-  }
+  },
+  "screenshot_repository_path": "screenshots/multiple-pdf-upload.png",
+  "screenshot_git_blob_sha": "2fdf40c7ef66d7cac3d73b45756908d70cac2cc5",
+  "screenshot_original_blob_verified": true
 }

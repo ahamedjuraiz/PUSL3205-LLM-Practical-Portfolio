@@ -1,3 +1,5 @@
 # Screenshots and application evidence
 
-[Actual Streamlit text transcripts](../results/streamlit_test_evidence.md) document the three retrieval modes and multi-document answer. Student-supplied PNG confirms Upload PDFs, two selected files, 12 chunks, top-k 5, reranking and correct answer. Original screenshot inspected; binary repository upload pending as `multiple-pdf-upload.png`. See [verification record](../results/final-evidence-verification.md) for original dimensions, size and SHA-256. No simulated screenshots or unverified group demonstration claimed.
+![Verified multiple-PDF upload screenshot](multiple-pdf-upload.png)
+
+The original student-supplied screenshot shows Upload PDFs selected, two PDF files, 12 indexed chunks, top-k 5, cross-encoder reranking, and a correct multi-document answer. The GitHub PNG has the same 117,924 bytes and Git blob hash as the uploaded original. See the [verification record](../results/final-evidence-verification.md) and [actual Streamlit text transcripts](../results/streamlit_test_evidence.md). No simulated screenshots or unverified group demonstration claimed.

@@ -1,6 +1,6 @@
 # Results
 
-[Environment check](environment-check.txt) and [baseline smoke test](baseline-smoke-test.json) recorded from student-supplied output. The smoke test returned correct evidence but an incorrect abstention; full comparison pending. Baseline evaluation exports JSON with retrieved evidence, page recall, reciprocal rank and latency, plus a CSV for manual review. Record actual results and later compare to the assigned enhancement.
+[Environment check](environment-check.txt) and [baseline smoke test](baseline-smoke-test.json) recorded from student-supplied output. The smoke test returned correct evidence but an incorrect abstention; full comparison subsequently completed. Baseline evaluation exports JSON with retrieved evidence, page recall, reciprocal rank and latency, plus a CSV for manual review. Record actual results and later compare to the assigned enhancement.
 
 ## Baseline v1 (original local run)
 - [Raw evaluation JSON](baseline_evaluation_v1.json) (student-supplied content preserved)
@@ -24,8 +24,8 @@ All eight answerable questions falsely abstained; both unknown questions appropr
 
 ## Streamlit tests
 
-[Student-pasted UI text evidence](streamlit_test_evidence.md) · [Structured test results](streamlit_test_results.json). Four student-supplied Streamlit text transcripts confirm all three retrieval methods and a two-document answer. For the library question, dense and rerank recover both required pages and answer correctly; hybrid recovers only the fee page, correctly reports LKR 20 per book per day and declines the missing 14-day loan period. Single-request UI timings (retrieval/total seconds): dense 6.16/35.05; hybrid 2.20/25.80; rerank 2.40/25.93. The DS499/DS301 rerank question correctly gives 30 credits and DS201 Statistical Learning with both supporting pages retrieved (2.71/32.87 s), but does not explicitly cite source labels. The subsequent screenshot confirms upload indexing mode (two PDFs, 12 chunks). These UI timings are not added to the controlled benchmark. Screenshot binary pending manual repository upload.
+[Student-pasted UI text evidence](streamlit_test_evidence.md) · [Structured test results](streamlit_test_results.json). Four student-supplied Streamlit text transcripts confirm all three retrieval methods and a two-document answer. For the library question, dense and rerank recover both required pages and answer correctly; hybrid recovers only the fee page, correctly reports LKR 20 per book per day and declines the missing 14-day loan period. Single-request UI timings (retrieval/total seconds): dense 6.16/35.05; hybrid 2.20/25.80; rerank 2.40/25.93. The DS499/DS301 rerank question correctly gives 30 credits and DS201 Statistical Learning with both supporting pages retrieved (2.71/32.87 s), but does not explicitly cite source labels. The subsequent screenshot confirms upload indexing mode (two PDFs, 12 chunks). These UI timings are not added to the controlled benchmark. Original screenshot binary verified in GitHub.
 
 ## Final evidence verification
 
-[Dependency and upload verification](final-evidence-verification.md). [Pinned environment](../requirements.txt). Actual upload screenshot inspected; manual binary repository upload pending.
+[Dependency and upload verification](final-evidence-verification.md). [Pinned environment](../requirements.txt). Actual upload screenshot inspected and original GitHub blob verified.
