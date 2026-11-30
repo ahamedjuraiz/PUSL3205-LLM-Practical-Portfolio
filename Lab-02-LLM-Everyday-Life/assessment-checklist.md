@@ -13,3 +13,5 @@
 | Individual contribution | Omitted at the author's request | Not documented |
 
 The six required README sections are present. The original PPTX is present; the DOCX is represented by a script summary, with the original binary not yet uploaded. The script estimates 4–5 minutes versus the lab sheet's 2–3 minutes; actual duration is unknown. No grade is inferred.
+
+Full extracted original script now preserved in [transcription](group-activity/original-script-transcription.txt), and a [new retrospective LLM-assisted design review](prompts/retrospective-design-review.md) is included. Neither changes the unknown original presentation duration or establishes historic LLM usage.

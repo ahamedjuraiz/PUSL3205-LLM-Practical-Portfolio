@@ -19,3 +19,5 @@ The Drive upload was verified by file metadata (name, size and restricted sharin
 Download and extract the archive, open the [executed notebook](../notebooks/tiny-transformer.ipynb), and use its TinyTransformer architecture with config.json, vocabulary.json and selected_model.pt. The saved notebook demonstrates checkpoint reload and matching logits. Load trusted checkpoints with weights_only=True. The binary itself was not independently executed again outside Colab.
 
 [Configuration](config.json) | [Vocabulary](vocabulary.json) | [Experiment metadata](experiment_metadata.json) | [Full archive checksums](SHA256SUMS.txt)
+
+Audit recheck, 30 November 2026: local supplied original archive again passed CRC and recorded SHA-256; Drive metadata confirms 1,597,658 bytes and owner-only permissions. The containing folder holds the two model ZIPs; lecturer Viewer access is still required. Remote ZIP bytes were not independently rehashed.

@@ -13,3 +13,5 @@ All seven original student screenshots inspected in conversation and present in 
 | [multiple-pdf-upload.png](multiple-pdf-upload.png) | Two uploaded PDFs, 12 chunks, correct multi-document answer. |
 
 The new UI timings are separate single-request observations, not benchmark replacements. The unusually high reranking latency has an unverified cause. Evidence expanders are collapsed; the earlier [text transcripts](../results/streamlit_test_evidence.md) preserve source excerpts. Group live demonstration remains unconfirmed.
+
+Audit recheck, 30 November 2026: six newly compared local PNG Git blob hashes exactly match the repository tree, and the earlier multiple-PDF upload hash also matches. All seven original screenshots now have byte-identity evidence.

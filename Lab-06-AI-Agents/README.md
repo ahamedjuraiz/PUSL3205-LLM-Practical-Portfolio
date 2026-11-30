@@ -140,3 +140,9 @@ Final student-supplied Windows agent_env freeze: 70 pinned packages; all ten dir
 ### Final screenshot verification
 
 All nine PNG filenames and nonzero sizes verified in the GitHub tree at commit `752144622e5c17cfcedd25ca3f20df48bf5bd54d`. Screenshots 05–09 match previously recorded original or prepared-file Git blob hashes. Screenshots 02 and 03 have different byte hashes from their earlier conversation copies; exact identity of these and screenshots 01 and 04 is not established. The prior conversation screenshots and structured results remain the basis for the technical observations. Current tree contains no matching credentials.json, token.json, client_secret*.json or agent_memory.sqlite3 filenames; this filename check is not a full secret scan.
+
+### Final audit clarification
+
+Reopened repository binary and visually checked screenshots 01–04 on 30 November 2026; all show the expected failure or successful test corresponding to the recorded results. Exact original byte identity for 01–04 remains unestablished; screenshots 05–09 match recorded original/prepared hashes.
+
+Parts A–D were the student's requested scope; the original lab sheet also includes Part E/n8n and a final intelligent university assistant exercise. Lecturer exemption is not independently confirmed. Calendar tools are implemented in a separate explicit-mode script, not a single autonomous agent with every earlier tool registered simultaneously. No new event or test run was required for this documentation review.

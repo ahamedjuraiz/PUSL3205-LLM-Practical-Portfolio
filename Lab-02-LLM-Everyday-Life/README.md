@@ -48,7 +48,11 @@ The group produced a named concept, feature set, target audience, reward rules, 
 - [Assessment checklist](assessment-checklist.md)
 - [Evidence index](screenshots/README.md)
 
-The [original presentation](screenshots/EcoReward_Presentation.pptx) is available in the repository. The original DOCX script was reviewed, and its content is documented in the script record; the binary DOCX is not yet in the repository.
+The [original presentation](screenshots/EcoReward_Presentation.pptx) is available in the repository. The original DOCX script was reviewed, and its content is documented in the script record; the original binary DOCX remains outside the repository. The [full extracted original script](group-activity/original-script-transcription.txt) is now preserved separately from the summary. The original PPTX matches the supplied file's Git blob hash.
+
+### Supplemental design review
+
+A [dated LLM-assisted design review](prompts/retrospective-design-review.md) compares verification approaches and proposes a low-cost pilot. It was generated during the portfolio audit and does not establish the group's historical prompt usage or a deployed implementation.
 
 ## 5. Observations
 The distinction between verified actions and inactivity avoids awarding points simply because a student did not buy something. The points system is understandable and can be audited independently of LLM-generated advice. The presentation script suggests checkout staff confirmation or camera/scan verification as possible approaches, but does not establish an implemented verification method. Actual feasibility would depend on reliable verification, fraud prevention, integration with campus systems, reward funding and protection of student-ID/activity data. No real waste reduction, user testing, deployment or model accuracy results were provided.

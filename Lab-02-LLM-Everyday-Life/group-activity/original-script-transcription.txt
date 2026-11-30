@@ -1,0 +1,87 @@
+Extracted from the supplied EcoReward_Presentation_Script.docx (original text; formatting/page breaks simplified). Speaker placeholders retained; actual delivery duration not verified.
+
+EcoReward — Presentation Script
+For 3 presenters — approx. 4–5 minutes total
+
+  Speaker                            Slide(s)
+
+  Speaker 1                          Slide 1 — Intro / Challenge + Slide 2 — The Problem
+
+  Speaker 2                          Slide 3 — Solution Concept + Slide 4 — How Students Earn
+                                     EcoPoints
+
+  Speaker 3                          Slide 5 — Visual Prototype + Slide 6 — Where the LLM Is Used
+                                     + Close/Q&A
+
+
+Speaker 1 — Intro & The Problem
+[Click to Slide 1]
+
+Good [morning/afternoon] everyone. We're presenting EcoReward, our response to the Plastic
+Problem brief for the Product Development Lab.
+[Quick round of names]: I'm [Name], and presenting with me today are [Name] and [Name].
+In one line: EcoReward is a student-ID based reward system that makes reducing single-use
+plastic feel easy, visible, and worth it. Plastic avoided becomes EcoPoints.
+[Advance to Slide 2 — The Problem]
+
+Here's the problem we're solving. Students genuinely want to be eco-friendly, but single-use
+plastic is almost always the cheapest and most convenient option.
+Three things are working against good habits: disposable cups, bottles and containers are used
+constantly; reusable options take extra effort, so convenience wins; and critically — there's no
+immediate reward for choosing the low-plastic option.
+So our design challenge became specific: build something that rewards real plastic-reducing
+actions — not just the absence of plastic use. I'll pass it to [Speaker 2] to walk through how
+EcoReward actually does that.
+
+Speaker 2 — Solution Concept & Earning EcoPoints
+[Advance to Slide 3 — Solution Concept]
+
+EcoReward's core idea is simple: students earn points only when they complete a verified low-
+plastic action on campus — nothing is assumed or self-reported.
+The loop has four steps, shown here: the student scans their ID, the action gets verified,
+EcoPoints are added, and those points can be redeemed for rewards.
+The rule underneath all of it is the one that matters most: more EcoPoints means more plastic
+avoided — never more plastic used.
+[Advance to Slide 4 — How Students Earn EcoPoints]
+
+So what actually earns points? Using a reusable coffee cup earns 5. Refilling a reusable water
+bottle earns 3. Choosing plastic-free packaging earns 4. Returning a reusable food container
+earns 5.
+And just as important: buying a single-use plastic bottle earns zero. Doing nothing at all also
+earns zero. There's no reward for inaction, and there's no reward for the behaviour we're trying to
+reduce.
+That's the full points logic. [Speaker 3] will show you what this actually looks like on screen, and
+where AI fits into it.
+
+Speaker 3 — Visual Prototype, LLM Role & Close
+[Advance to Slide 5 — Visual Prototype / Mock-up]
+
+Here's the mock-up: a student taps their ID at campus checkout, selects that they're using a
+reusable cup, and immediately sees plus-5 EcoPoints land in their balance — right there next to
+their running total and how many plastic items they've avoided.
+Those points convert directly into something real — in this example, campus credit. The
+feedback is instant, visible, and tied to an action they just took.
+[Advance to Slide 6 — Where the LLM Is Used]
+
+One thing we were careful about: the points themselves are calculated by fixed, transparent rules
+— not by the LLM. The LLM's job is different. It acts as a helpful Eco Assistant inside the app.
+Three things it does: gives personal tips, like suggesting the refill station based on your recent
+habits; explains why an action earned points, or why a plastic item earned zero; and turns raw
+activity data into a simple weekly summary a student can actually read.
+So to be clear: the LLM's role is advice, explanation and engagement — never the direct point
+calculation. That keeps the reward system predictable and fair, while still making the app feel
+personal.
+[Close]
+
+In short: EcoReward turns everyday plastic-reducing choices into something visible and
+rewarding, with a clear, rule-based points system and an AI layer that explains and encourages
+— rather than deciding.
+Thank you — we're happy to take any questions.
+
+Delivery notes
+Keep each speaker's section to roughly 80–100 seconds — six slides at that pace lands close to 5 minutes
+total.
+Practise the two hand-offs out loud (end of Speaker 1 → 2, end of Speaker 2 → 3) so they land smoothly.
+If asked in Q&A how “verification” actually works (e.g. how the system confirms a reusable cup was
+really used), it's worth having a one-line answer ready — e.g. a camera/scan check at the point of use, or
+staff confirmation at checkout.

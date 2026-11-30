@@ -2,24 +2,27 @@
 
 Individual practical portfolio | Academic year 2026/2027
 
-This repository documents six laboratory activities. Each lab contains its implementation, reproducible instructions, evidence, observations and learning outcomes as work is completed.
+This repository documents six laboratory activities through executed notebooks, source code, original evidence, observations and learning outcomes. Start with the relevant lab or the portfolio-wide review.
 
 ## Laboratory index
 
-| Session | Activity | Status |
+| Session | Activity | Task checks / evidence |
 |---|---|---|
-| 01 | [Sentiment Analysis Using Traditional Machine Learning](Lab-01-Machine-Learning/README.md) | Practical complete; evidence verified |
-| 02 | [AI in Everyday Challenges](Lab-02-LLM-Everyday-Life/README.md) | Group presentation and membership documented; original prompt history unconfirmed |
-| 03 | [Developing a Tiny Transformer Language Model](Lab-03-Tiny-Transformer/README.md) | Practical complete; checkpoint archive preserved |
-| 04 | [Fine-Tuning an LLM using LoRA/QLoRA](Lab-04-Fine-Tune/README.md) | Practical complete; adapter archive verified |
-| 05 | [RAG Architecture](Lab-05-RAG-Pipeline/README.md) | Core practical complete; seven screenshots recorded; group demo pending |
-| 06 | [Building a Tool-Using AI Agent with Ollama](Lab-06-AI-Agents/README.md) | Parts A–D demonstrated; Calendar UI and dependencies verified; nine screenshot files present; student review pending |
+| 01 | [Sentiment Analysis Using Traditional Machine Learning](Lab-01-Machine-Learning/README.md) | [8 tasks](Lab-01-Machine-Learning/assessment-checklist.md) · [Results](Lab-01-Machine-Learning/results/README.md) |
+| 02 | [AI in Everyday Challenges — EcoReward](Lab-02-LLM-Everyday-Life/README.md) | [Checklist](Lab-02-LLM-Everyday-Life/assessment-checklist.md) · [Original presentation](Lab-02-LLM-Everyday-Life/screenshots/EcoReward_Presentation.pptx) |
+| 03 | [Developing a Tiny Transformer](Lab-03-Tiny-Transformer/README.md) | [11 tasks](Lab-03-Tiny-Transformer/assessment-checklist.md) · [Results](Lab-03-Tiny-Transformer/results/README.md) · [Model archive](Lab-03-Tiny-Transformer/model/README.md) |
+| 04 | [Fine-Tuning an LLM using LoRA](Lab-04-Fine-Tune/README.md) | [Checklist](Lab-04-Fine-Tune/assessment-checklist.md) · [Results](Lab-04-Fine-Tune/results/README.md) · [Model archive](Lab-04-Fine-Tune/model/README.md) |
+| 05 | [RAG Architecture](Lab-05-RAG-Pipeline/README.md) | [Checklist](Lab-05-RAG-Pipeline/assessment-checklist.md) · [Technical report](Lab-05-RAG-Pipeline/advanced-rag/technical-report.md) · [Screenshots](Lab-05-RAG-Pipeline/screenshots/README.md) |
+| 06 | [Tool-Using AI Agents — Parts A–D](Lab-06-AI-Agents/README.md) | [Checklist](Lab-06-AI-Agents/assessment-checklist.md) · [Screenshots](Lab-06-AI-Agents/screenshots/README.md) |
 
-## Project setup
+## Portfolio overview
 
+- [Assessment-aligned audit and submission readiness](PORTFOLIO-REVIEW.md)
+- [Final reflection — student review draft](Final-Reflection.md)
 - [Colab runtime verification notebook](setup/colab-check.ipynb)
-- [Final reflection](Final-Reflection.md)
+
+The core scope demonstrated comprises Labs 01–05 and Lab 06 Parts A–D. Lab 05 group live demonstration is unconfirmed; the Lab 06 limitation to A–D is student-specified and requires lecturer confirmation. The Lab 02 original product-development prompts are unconfirmed. See the review for limitations rather than treating every activity as unconditionally complete.
 
 ## Reproducibility and privacy
 
-Each lab will document dependencies, data sources, execution instructions and actual results. Do not commit credentials, tokens, private data or large generated model weights. Record external artifact locations and retrieval instructions where applicable.
+The repository is private. Lecturer access and separate permission for the two original model archives in [Drive](https://drive.google.com/drive/folders/1Pv3HNIBNUF1UE7FW0sbzzIPQipuutgeY) must be verified before DLE submission. Never commit credentials, token caches, private data or generated environments. Preserve original execution results; reproduce into separate output paths. The source and evidence are coursework demonstrations, not production deployments.

@@ -12,3 +12,5 @@
 - [Experiment metadata](experiment_metadata.json) | [Reload check](reload_check.json)
 
 The archive includes the adapter configuration, tokenizer files, original CSV/JSON, charts, environment and datasets. Download and extract it, retrieve the recorded base revision with Transformers, then load the adapter directory with PEFT PeftModel.from_pretrained. See notebook section 9. The base model is not included. The binary adapter was not independently executed outside Colab. Drive upload metadata confirms the same size and restricted sharing; lecturer access must be granted separately if needed.
+
+Audit recheck, 30 November 2026: local supplied original archive again passed CRC and recorded SHA-256 (21 files and one directory entry); Drive metadata confirms 7,352,997 bytes and owner-only permissions. Lecturer Viewer access is still required. Remote ZIP bytes were not independently rehashed.

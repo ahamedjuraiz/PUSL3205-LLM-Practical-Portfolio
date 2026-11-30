@@ -65,5 +65,16 @@
       "original_or_prepared_blob_verified": true
     }
   ],
-  "limitations": "All nine PNG filenames and nonzero sizes verified in the GitHub tree at commit `752144622e5c17cfcedd25ca3f20df48bf5bd54d`. Screenshots 05–09 match previously recorded original or prepared-file Git blob hashes. Screenshots 02 and 03 have different byte hashes from their earlier conversation copies; exact identity of these and screenshots 01 and 04 is not established. The prior conversation screenshots and structured results remain the basis for the technical observations. Current tree contains no matching credentials.json, token.json, client_secret*.json or agent_memory.sqlite3 filenames; this filename check is not a full secret scan."
+  "limitations": "All nine PNG filenames and nonzero sizes verified in the GitHub tree at commit `752144622e5c17cfcedd25ca3f20df48bf5bd54d`. Screenshots 05–09 match previously recorded original or prepared-file Git blob hashes. Screenshots 02 and 03 have different byte hashes from their earlier conversation copies; exact identity of these and screenshots 01 and 04 is not established. The prior conversation screenshots and structured results remain the basis for the technical observations. Current tree contains no matching credentials.json, token.json, client_secret*.json or agent_memory.sqlite3 filenames; this filename check is not a full secret scan. Reopened repository binary and visually checked screenshots 01–04 on 30 November 2026; all show the expected failure or successful test corresponding to the recorded results. Exact original byte identity for 01–04 remains unestablished; screenshots 05–09 match recorded original/prepared hashes.",
+  "followup_visual_review": {
+    "date": "2026-11-30",
+    "reviewed": [
+      "01-calculator-v1-failure.png",
+      "02-calculator-v2-success.png",
+      "03-multi-tool-tests.png",
+      "04-memory-v1-failure.png"
+    ],
+    "visible_contents_consistent": true,
+    "exact_original_bytes_verified": false
+  }
 }

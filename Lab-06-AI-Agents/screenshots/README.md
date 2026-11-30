@@ -15,3 +15,5 @@ All nine PNG filenames and nonzero sizes verified in the GitHub tree at commit `
 | [09-google-calendar-event.png](09-google-calendar-event.png) | Calendar UI shows the correct local date and time |
 
 No new event creation needed. Keep OAuth secrets, tokens and authorization URLs out of the repository.
+
+Reopened repository binary and visually checked screenshots 01–04 on 30 November 2026; all show the expected failure or successful test corresponding to the recorded results. Exact original byte identity for 01–04 remains unestablished; screenshots 05–09 match recorded original/prepared hashes.
