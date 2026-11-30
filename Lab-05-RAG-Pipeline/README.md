@@ -12,7 +12,7 @@ Develop a document-grounded university knowledge assistant with local Ollama, La
 The baseline uses PyMuPDF page extraction, recursive fixed-size character chunking (900 characters, 150 overlap), Qwen3 Embedding 0.6B, Chroma dense top-5 similarity search and Llama 3.2 3B. Sources include filename, page and chunk ID. The model is prompted to abstain when evidence is insufficient; this behavior is not guaranteed. The UI displays retrieved excerpts, not automatically validated citations. Uploaded documents are indexed in session memory instead of being added to the persistent local corpus. Scanned or encrypted PDFs are not supported. Questions are standalone, not contextual follow-ups.
 
 ### Target machine
-Windows 11, 16 GB RAM, Intel UHD Graphics 620 (student reported). CPU-first Ollama generation (num_gpu=0) and CPU cross-encoder. Actual processor, available storage/RAM, runtime speed and embedding acceleration not yet verified.
+Windows 11 build 26200; Intel Family 6 Model 142, 4 physical/8 logical CPU cores and 15.6 GiB usable RAM, measured later in Lab 06 on the same reported laptop; Intel UHD 620 student-reported. Generation and cross-encoder ran CPU-first. Exact CPU marketing name, free storage and embedding acceleration were not measured.
 
 ### Windows PowerShell setup
 From this directory:
@@ -79,13 +79,18 @@ Student-supplied screenshot confirms Upload PDFs selected, C — Hybrid + cross-
 [Verification record](results/final-evidence-verification.md) · [Actual screenshot](screenshots/multiple-pdf-upload.png)
 
 ## 5. Observations
-The first local smoke test distinguishes correct retrieval from failed answer generation: DS201 was explicitly stated in S1, but the LLM claimed the documents lacked the answer. This is a false abstention, not a retrieval failure. Preserve this observation; assess more questions before attributing the cause or changing the generation prompt.
+The first smoke test distinguishes correct retrieval from failed generation: DS201 was explicitly stated in S1, but the model falsely abstained. The evidence-first prompt improved the selected smoke cases, not a controlled prompt-only comparison. In the full paired study, dense retrieval was the best choice for this small corpus: it matched reranking's recall and weighted correctness while attaining higher MRR and lower measured mean total latency. Hybrid missed a second required page for g1-10; reranking recovered it, demonstrating a local benefit over fusion alone, not a general improvement over dense. Reranking also reduced the number of answerable responses without source labels from 3 to 1, but source-label presence is not citation validity. The small synthetic corpus, one run per method and assistant judging limit generalization. The large individual UI latency spike is not evidence of typical latency.
 
 ## 6. Learning outcomes
 Practical learning outcomes demonstrated by the recorded work: local PDF ingestion and vector indexing; distinction between retrieval failure and generation failure; use of BM25, reciprocal rank fusion and cross-encoder reranking; evidence-grounded answering and abstention; controlled comparison of relevance, answer correctness and latency; and operation of the Streamlit interface. Student reflection/review still required.
 
 ## Advanced group activity
 [Group 1 — Hybrid Retrieval and Reranking](advanced-rag/README.md). Compare A dense, B BM25 + dense + RRF, C hybrid + MiniLM reranking. Use four generated fictional PDFs (24 pages) and 20 questions, including 17 answerable and 3 unknown. Run the Group 1 instructions after baseline smoke test. Actual comparative results above; group demonstration not confirmed.
+
+
+### Reproduction without overwriting evidence
+
+Use the commands in [advanced RAG setup](advanced-rag/README.md) with new output paths. Post-experiment reproducibility fix (30 November 2026): the originally evaluated index has a byte-derived signature. Regenerating identical PDFs can change PDF identifiers and therefore the signature. [Verifier](src/verify_group1_index.py) compares every source/page/chunk text and the chunking/embedding configuration against the 24 unique historical chunks preserved in group1_comparison.json; it rejects mismatches. The content check passed five offline checks using the original report and simulated index records (valid regenerated IDs, altered text, missing record, wrong page, wrong embedding). No new Chroma/Windows/Ollama end-to-end execution was performed. This verifies logical contents, not exact embedding vectors or reproduced rankings.
 
 ## References
 - PUSL3205 Lab Sheet 5.

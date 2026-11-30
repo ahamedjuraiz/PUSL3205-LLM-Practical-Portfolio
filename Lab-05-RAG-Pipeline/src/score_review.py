@@ -1,4 +1,5 @@
 """Aggregate manually reviewed responses. Correctness: 0, 0.5, 1; abstention: 0 or 1."""
+import argparse
 import csv
 import json
 from collections import defaultdict
@@ -6,11 +7,16 @@ from pathlib import Path
 from rag_core import ROOT
 
 def main():
-    report=json.loads((ROOT/"results"/"group1_comparison.json").read_text(encoding="utf-8"))
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--report",type=Path,default=ROOT/"results"/"group1_comparison.json")
+    parser.add_argument("--review",type=Path,default=ROOT/"results"/"group1_comparison_review.csv")
+    parser.add_argument("--output",type=Path,default=ROOT/"results"/"group1_manual_scores_recomputed.json")
+    args=parser.parse_args()
+    report=json.loads(args.report.read_text(encoding="utf-8"))
     if report["retrieval_only"]:
         raise SystemExit("Run full comparison first.")
     gold={(r["id"],r["method"]):r for r in report["rows"]}
-    with (ROOT/"results"/"group1_comparison_review.csv").open(encoding="utf-8-sig",newline="") as f:
+    with args.review.open(encoding="utf-8-sig",newline="") as f:
         reviewed=list(csv.DictReader(f))
     if len(reviewed)!=len(gold) or {(r["id"],r["method"]) for r in reviewed}!=set(gold):
         raise ValueError("Missing or duplicate reviews")
@@ -32,7 +38,8 @@ def main():
             groups[row["method"]]["unknown"].append(value)
     summary=[{"method":m,"mean_answer_correctness":sum(g["known"])/len(g["known"]),
               "abstention_accuracy":sum(g["unknown"])/len(g["unknown"])} for m,g in groups.items()]
-    (ROOT/"results"/"group1_manual_scores.json").write_text(json.dumps(summary,indent=2),encoding="utf-8")
+    args.output.parent.mkdir(parents=True,exist_ok=True)
+    args.output.write_text(json.dumps(summary,indent=2),encoding="utf-8")
     print(json.dumps(summary,indent=2))
 if __name__=="__main__":
     main()

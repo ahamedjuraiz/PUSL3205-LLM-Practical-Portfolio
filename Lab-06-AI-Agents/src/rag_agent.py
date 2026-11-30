@@ -40,8 +40,21 @@ def run_rag(question):
             if not path.is_file():
                 raise FileNotFoundError(f"Missing Lab 05 dependency: {path}")
         manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
-        if manifest.get("signature") != EXPECTED_SIGNATURE or manifest.get("chunks") != 24:
-            raise RuntimeError("Lab 05 must use the previously evaluated 24-chunk Group 1 index.")
+        if manifest.get("chunks") != 24:
+            raise RuntimeError("Lab 05 must use the 24-chunk Group 1 index.")
+        # PDF regeneration may change file IDs and therefore byte-based signatures.
+        # For a different signature, require exact logical chunk/configuration agreement.
+        if manifest.get("signature") != EXPECTED_SIGNATURE:
+            verifier = LAB05 / "src" / "verify_group1_index.py"
+            checked = subprocess.run([str(RAG_PYTHON), str(verifier)], cwd=str(LAB05),
+                                     env=dict(os.environ, PYTHONIOENCODING="utf-8"),
+                                     capture_output=True, encoding="utf-8", timeout=120, check=False)
+            if checked.returncode != 0:
+                raise RuntimeError("Rebuilt Group 1 verification failed: " + checked.stderr[-1500:])
+            verdict = json.loads(checked.stdout)
+            if verdict.get("status") != "ok" or verdict.get("signature") != manifest.get("signature"):
+                raise RuntimeError("Unexpected rebuilt-index verification response.")
+            print("Rebuilt index: all 24 historical chunk texts and settings verified.", flush=True)
         # Fixed executable and script; the original user question is a single argument.
         # Reuse the existing environment, avoiding conflicting dependency installations.
         env = dict(os.environ, PYTHONIOENCODING="utf-8")
