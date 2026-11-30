@@ -10,4 +10,6 @@
 | D: authenticated Calendar read/create | OAuth, schedule read and approved event creation passed; sanitized results preserved; Calendar UI verified |
 | E: Docker/n8n and final exercise | Excluded by student-confirmed scope |
 
-Core practical scope A–D demonstrated. Final requirements.txt verified and preserved. Screenshot upload and student review pending.
+Core practical scope A–D demonstrated. Final requirements.txt verified and preserved. All nine screenshot files present; student review pending.
+
+Screenshot evidence: [nine-file index](screenshots/README.md). Core practical and evidence collection complete for Parts A–D. Student review remains required.

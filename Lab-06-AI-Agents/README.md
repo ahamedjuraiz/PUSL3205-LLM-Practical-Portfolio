@@ -1,6 +1,6 @@
 # Lab 06 — Building a Tool-Using AI Agent with Ollama
 
-**Status:** Parts A–D core practical demonstrated; Calendar UI and dependency freeze verified; screenshot uploads and student review pending.
+**Status:** Parts A–D core practical demonstrated; Calendar UI and dependency freeze verified; nine screenshot files present; student review pending.
 
 ## Objective
 Build a local tool-using agent, extend it with persistent memory and Lab 05 RAG, integrate authenticated calendar tools. Scope is Parts A–D inclusive only.
@@ -82,7 +82,7 @@ Expected: the disabled agent cannot recall Alex; the enabled agent stores Alex a
 
 ### Initial tool-selection error and correction
 
-Student screenshot of two identical disabled-memory introduction requests (`My name is Alex.`) shows nothing was stored, but each unexpectedly invoked Calculator with expression `10+5`. Actual display and independent result were both 15, verified true. These were unintended actions, not successful memory tests. The original v1 exposed Calculator on every prompt. V2 gates tool availability by explicit intent: introductions and disabled recall use deterministic responses without an LLM tool call; enabled name recall exposes only memory_search; explicit supported arithmetic exposes only calculator. Model must select the correct tool and arguments; result is rendered from verified tool output. No modification to Calculator V2. The corrected routing passed all four Windows tests. Screenshot binary pending upload.
+Student screenshot of two identical disabled-memory introduction requests (`My name is Alex.`) shows nothing was stored, but each unexpectedly invoked Calculator with expression `10+5`. Actual display and independent result were both 15, verified true. These were unintended actions, not successful memory tests. The original v1 exposed Calculator on every prompt. V2 gates tool availability by explicit intent: introductions and disabled recall use deterministic responses without an LLM tool call; enabled name recall exposes only memory_search; explicit supported arithmetic exposes only calculator. Model must select the correct tool and arguments; result is rendered from verified tool output. No modification to Calculator V2. The corrected routing passed all four Windows tests. Screenshot repository presence verified.
 
 [Actual Part B test results](results/memory-v2-tests.json). The student screenshot and transcript confirm enabled name recall via memory_search, while disabled recall returned unknown. Database bytes not independently inspected.
 
@@ -123,12 +123,16 @@ References: https://developers.google.com/workspace/calendar/api/quickstart/pyth
 - SQLite persisted a fictional name across separate invocations; disabled memory did not recall the name. Explicit routing prevented unrelated arithmetic calls.
 - RAG integration reused the evaluated 24-chunk Lab 05 dense index. Invalid model arguments triggered a restricted read-only fallback; correct answer and abstention were demonstrated across versions. Explicit source attribution was not always generated.
 - Google Calendar required OAuth test-user authorization and enabled API access. The authenticated read returned zero events; creation required exact arguments and explicit approval before a successful API insert.
-- These tests demonstrate implementation and debugging, not general production reliability. Part C calculator was not separately retested, cancellation branch not exercised, full final dependency freeze inspected, and screenshot repository uploads remain pending. Parts E and the final exercise are outside the student-confirmed scope. Student should review these observations before submission.
+- These tests demonstrate implementation and debugging, not general production reliability. Part C calculator was not separately retested, cancellation branch not exercised, full final dependency freeze inspected, and all nine screenshot files are present. Parts E and the final exercise are outside the student-confirmed scope. Student should review these observations before submission.
 
 ## Final dependency and Calendar display check
 
-Final student-supplied Windows agent_env freeze: 70 pinned packages; all ten direct requirements and versions match requirements.in and requirements-calendar.in. Original UTF-16 file (2812 bytes, SHA-256 808acc422538fec01470460e747e03b0e1f1ca0c78ecab06dd62beb5e77e3193) normalized to UTF-8/LF without changing pins. Student previously reported pip check: No broken requirements found. Fresh installation not independently tested. Lab 05 RAG uses its separate environment. Calendar insert returned success; subsequent UI screenshot displayed GMT and visible hours from 07:00, while the event starts 04:30 GMT. Subsequent student screenshot confirms the actual Google Calendar event on Tuesday 1 December 2026, 10:00–10:30 AM, with GMT+5:30 shown. The earlier empty-looking view used GMT and excluded 04:30 AM from its visible hours. The corrected display matches the API result; no duplicate insert needed. Original screenshot inspected, binary repository upload pending as screenshots/09-google-calendar-event.png. No credential or authorization information preserved.
+Final student-supplied Windows agent_env freeze: 70 pinned packages; all ten direct requirements and versions match requirements.in and requirements-calendar.in. Original UTF-16 file (2812 bytes, SHA-256 808acc422538fec01470460e747e03b0e1f1ca0c78ecab06dd62beb5e77e3193) normalized to UTF-8/LF without changing pins. Student previously reported pip check: No broken requirements found. Fresh installation not independently tested. Lab 05 RAG uses its separate environment. Calendar insert returned success; subsequent UI screenshot displayed GMT and visible hours from 07:00, while the event starts 04:30 GMT. Subsequent student screenshot confirms the actual Google Calendar event on Tuesday 1 December 2026, 10:00–10:30 AM, with GMT+5:30 shown. The earlier empty-looking view used GMT and excluded 04:30 AM from its visible hours. The corrected display matches the API result; no duplicate insert needed. Original screenshot inspected and GitHub blob matches the supplied screenshot at screenshots/09-google-calendar-event.png. No credential or authorization information preserved.
 
 [Verification record](results/dependency-verification.md).
 
-[Calendar UI verification](results/calendar-create-test.json) · [Screenshot upload checklist](screenshots/README.md).
+[Calendar UI verification](results/calendar-create-test.json) · [Screenshot evidence index](screenshots/README.md).
+
+### Final screenshot verification
+
+All nine PNG filenames and nonzero sizes verified in the GitHub tree at commit `752144622e5c17cfcedd25ca3f20df48bf5bd54d`. Screenshots 05–09 match previously recorded original or prepared-file Git blob hashes. Screenshots 02 and 03 have different byte hashes from their earlier conversation copies; exact identity of these and screenshots 01 and 04 is not established. The prior conversation screenshots and structured results remain the basis for the technical observations. Current tree contains no matching credentials.json, token.json, client_secret*.json or agent_memory.sqlite3 filenames; this filename check is not a full secret scan.

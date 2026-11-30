@@ -96,6 +96,9 @@
     "bytes": 268553,
     "sha256": "a7b2055186e23e252423b1fedc1a12c2534e5af9336ea59b4a5116bf5ed37ab9",
     "git_blob_sha": "17f6fcc6a92e2f085638eedeb4716f0fb73ccacf",
-    "repository_upload_pending": true
+    "repository_upload_pending": false,
+    "repository_path": "screenshots/03-multi-tool-tests.png",
+    "repository_git_blob_sha": "46184f078eca95255d317051f69a578b565f3cf5",
+    "original_blob_matches": false
   }
 }

@@ -1,17 +1,17 @@
-# Lab 06 screenshot checklist
+# Lab 06 screenshot evidence
 
-Original student evidence only. No fabricated images. The following filenames are suggested; binary uploads have not yet been verified.
+All nine PNG filenames and nonzero sizes verified in the GitHub tree at commit `752144622e5c17cfcedd25ca3f20df48bf5bd54d`. Screenshots 05–09 match previously recorded original or prepared-file Git blob hashes. Screenshots 02 and 03 have different byte hashes from their earlier conversation copies; exact identity of these and screenshots 01 and 04 is not established. The prior conversation screenshots and structured results remain the basis for the technical observations. Current tree contains no matching credentials.json, token.json, client_secret*.json or agent_memory.sqlite3 filenames; this filename check is not a full secret scan.
 
-| Filename | Evidence |
+| Screenshot | Evidence |
 |---|---|
-| `01-calculator-v1-failure.png` | Original GUI mismatch |
-| `02-calculator-v2-success.png` | Verified Calculator display |
-| `03-multi-tool-tests.png` | Five successful tools and intermittent Calculator focus error |
-| `04-memory-v1-failure.png` | Unintended calculator invocation |
-| `05-memory-v2-success.png` | Persistent SQLite memory and disabled-memory contrast |
-| `06-rag-agent.png` | RAG tool, grounded answer and logged fallback |
-| `07-calendar-schedule.png` | Successful read only; exclude authorization URL |
-| `08-calendar-event-creation.png` | Approved event creation |
-| `09-google-calendar-event.png` | Actual calendar event at correct local time |
+| [01-calculator-v1-failure.png](01-calculator-v1-failure.png) | Original Calculator GUI mismatch |
+| [02-calculator-v2-success.png](02-calculator-v2-success.png) | Successful Calculator V2 test |
+| [03-multi-tool-tests.png](03-multi-tool-tests.png) | Five successful tools and intermittent focus failure |
+| [04-memory-v1-failure.png](04-memory-v1-failure.png) | Unintended calculator call |
+| [05-memory-v2-success.png](05-memory-v2-success.png) | Persistent SQLite memory contrast |
+| [06-rag-agent.png](06-rag-agent.png) | Additional successful RAG fallback test: retrieval 4.37 s, pipeline 28.31 s |
+| [07-calendar-schedule.png](07-calendar-schedule.png) | Cropped successful schedule read, excluding authorization URL |
+| [08-calendar-event-creation.png](08-calendar-event-creation.png) | Approved Calendar event creation |
+| [09-google-calendar-event.png](09-google-calendar-event.png) | Calendar UI shows the correct local date and time |
 
-Keep OAuth authorization URLs, client secrets, tokens and unrelated private events out of screenshots and repository. Crop or redact personal identifiers where appropriate. RAG and successful schedule output are already preserved in structured result files. No new Calendar event creation is required. See [Calendar verification](../results/calendar-create-test.json).
+No new event creation needed. Keep OAuth secrets, tokens and authorization URLs out of the repository.

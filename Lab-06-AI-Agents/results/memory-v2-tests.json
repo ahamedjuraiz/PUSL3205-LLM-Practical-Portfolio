@@ -60,6 +60,9 @@
     "bytes": 299921,
     "sha256": "06f89b96f7cba2ff46fdf31ffe3b04fc48a2f19375ecbc7eb5cdf578e5d30ec3",
     "git_blob_sha": "7a58691fa7d5161a88979479388870b50a4f23e2",
-    "repository_upload_pending": true
+    "repository_upload_pending": false,
+    "repository_path": "screenshots/05-memory-v2-success.png",
+    "repository_git_blob_sha": "7a58691fa7d5161a88979479388870b50a4f23e2",
+    "original_blob_matches": true
   }
 }

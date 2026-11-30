@@ -32,7 +32,7 @@
     }
   },
   "agent": "Event created successfully.",
-  "limitations": "API success and actual Calendar UI verified from student screenshots. Screenshot repository upload pending; dependency freeze verified separately. Cancellation branch not tested.",
+  "limitations": "API and Calendar UI verified from student screenshots. Screenshot repository presence and matching Calendar UI blob verified. Dependency freeze verified separately. Cancellation branch not tested.",
   "ui_verification": {
     "passed": true,
     "source": "Student-provided Google Calendar screenshot",
@@ -41,7 +41,7 @@
     "start": "10:00",
     "end": "10:30",
     "display_timezone": "GMT+05:30",
-    "repository_upload_pending": true,
+    "repository_upload_pending": false,
     "suggested_path": "screenshots/09-google-calendar-event.png",
     "original_dimensions": [
       1919,
@@ -49,6 +49,9 @@
     ],
     "original_bytes": 129310,
     "original_sha256": "99560ea9ae14ba04a2c94c384f54acf3e504726f0e26966752a8efc43847c628",
-    "original_git_blob_sha": "37e14e09c9ae782a54f41b57d9ca24152970acb8"
+    "original_git_blob_sha": "37e14e09c9ae782a54f41b57d9ca24152970acb8",
+    "repository_path": "screenshots/09-google-calendar-event.png",
+    "repository_git_blob_sha": "37e14e09c9ae782a54f41b57d9ca24152970acb8",
+    "original_blob_matches": true
   }
 }

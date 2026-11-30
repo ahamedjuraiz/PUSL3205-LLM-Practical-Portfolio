@@ -13,7 +13,7 @@ This repository documents six laboratory activities. Each lab contains its imple
 | 03 | [Developing a Tiny Transformer Language Model](Lab-03-Tiny-Transformer/README.md) | Practical complete; checkpoint archive preserved |
 | 04 | [Fine-Tuning an LLM using LoRA/QLoRA](Lab-04-Fine-Tune/README.md) | Practical complete; adapter archive verified |
 | 05 | [RAG Architecture](Lab-05-RAG-Pipeline/README.md) | Core practical complete; seven screenshots recorded; group demo pending |
-| 06 | [Building a Tool-Using AI Agent with Ollama](Lab-06-AI-Agents/README.md) | Parts A–D demonstrated; Calendar UI and dependencies verified; screenshot uploads and student review pending |
+| 06 | [Building a Tool-Using AI Agent with Ollama](Lab-06-AI-Agents/README.md) | Parts A–D demonstrated; Calendar UI and dependencies verified; nine screenshot files present; student review pending |
 
 ## Project setup
 

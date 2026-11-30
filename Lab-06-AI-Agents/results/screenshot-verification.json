@@ -1,0 +1,69 @@
+{
+  "verified_at_commit": "752144622e5c17cfcedd25ca3f20df48bf5bd54d",
+  "files": [
+    {
+      "filename": "01-calculator-v1-failure.png",
+      "evidence": "Original Calculator GUI mismatch",
+      "bytes": 308165,
+      "git_blob_sha": "64acb22641f2f82636cfc818d8a53195b3b5d962",
+      "original_or_prepared_blob_verified": false
+    },
+    {
+      "filename": "02-calculator-v2-success.png",
+      "evidence": "Successful Calculator V2 test",
+      "bytes": 132156,
+      "git_blob_sha": "9027caf365384ef95a57717604bf076b2c42149c",
+      "original_or_prepared_blob_verified": false
+    },
+    {
+      "filename": "03-multi-tool-tests.png",
+      "evidence": "Five successful tools and intermittent focus failure",
+      "bytes": 348493,
+      "git_blob_sha": "46184f078eca95255d317051f69a578b565f3cf5",
+      "original_or_prepared_blob_verified": false
+    },
+    {
+      "filename": "04-memory-v1-failure.png",
+      "evidence": "Unintended calculator call",
+      "bytes": 286282,
+      "git_blob_sha": "b749ca49d54f0fa5af110b7a36bcbd0257bffada",
+      "original_or_prepared_blob_verified": false
+    },
+    {
+      "filename": "05-memory-v2-success.png",
+      "evidence": "Persistent SQLite memory contrast",
+      "bytes": 299921,
+      "git_blob_sha": "7a58691fa7d5161a88979479388870b50a4f23e2",
+      "original_or_prepared_blob_verified": true
+    },
+    {
+      "filename": "06-rag-agent.png",
+      "evidence": "Additional successful RAG fallback test: retrieval 4.37 s, pipeline 28.31 s",
+      "bytes": 204276,
+      "git_blob_sha": "0f5710155dbfaa382bbc503b5d17c7524ee96242",
+      "original_or_prepared_blob_verified": true
+    },
+    {
+      "filename": "07-calendar-schedule.png",
+      "evidence": "Cropped successful schedule read, excluding authorization URL",
+      "bytes": 37597,
+      "git_blob_sha": "a492e7ddd1bd8d027018dcf2449d9d37021486a4",
+      "original_or_prepared_blob_verified": true
+    },
+    {
+      "filename": "08-calendar-event-creation.png",
+      "evidence": "Approved Calendar event creation",
+      "bytes": 100896,
+      "git_blob_sha": "6a1cbd26d7fc258bd1eafaed79a34ee37b336dac",
+      "original_or_prepared_blob_verified": true
+    },
+    {
+      "filename": "09-google-calendar-event.png",
+      "evidence": "Calendar UI shows the correct local date and time",
+      "bytes": 129310,
+      "git_blob_sha": "37e14e09c9ae782a54f41b57d9ca24152970acb8",
+      "original_or_prepared_blob_verified": true
+    }
+  ],
+  "limitations": "All nine PNG filenames and nonzero sizes verified in the GitHub tree at commit `752144622e5c17cfcedd25ca3f20df48bf5bd54d`. Screenshots 05–09 match previously recorded original or prepared-file Git blob hashes. Screenshots 02 and 03 have different byte hashes from their earlier conversation copies; exact identity of these and screenshots 01 and 04 is not established. The prior conversation screenshots and structured results remain the basis for the technical observations. Current tree contains no matching credentials.json, token.json, client_secret*.json or agent_memory.sqlite3 filenames; this filename check is not a full secret scan."
+}
