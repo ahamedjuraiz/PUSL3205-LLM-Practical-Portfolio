@@ -1,6 +1,6 @@
 # Lab 06 — Building a Tool-Using AI Agent with Ollama
 
-**Status:** Environment installed and imports verified; Calculator V2 verified on Windows; five additional tools implemented, execution pending.
+**Status:** Environment installed and imports verified; Calculator V2 verified standalone; six-tool test: five successful executions, calculator focus failure; V3 retest pending.
 
 ## Objective
 Build a local tool-using agent, extend it with persistent memory and Lab 05 RAG, integrate authenticated calendar tools. Scope is Parts A–D inclusive only.
@@ -47,7 +47,7 @@ Expected: tool call with 25*4, Calculator display 100, display_verified true. In
 
 ## Part A — Multiple tools
 
-Use `src/multi_tool_agent.py` with the verified calculator, date/time, Notepad, file search, file creation and system information. The agent registers six tools with Ollama and limits each request to one tool execution. Notepad creates a unique text file inside the sandbox and launches Notepad with that file instead of injecting arbitrary keystrokes. Visual confirmation remains necessary. File search and creation are confined to the Lab 06 sandbox; creation refuses overwrites. No arbitrary command execution. The lab's example D: drive is replaced with a local disposable sandbox. Do not run with sensitive files or concurrently modify sandbox paths. Windows runtime not yet tested for new tools.
+Use `src/multi_tool_agent.py` with the verified calculator, date/time, Notepad, file search, file creation and system information. The agent registers six tools with Ollama and limits each request to one tool execution. Notepad creates a unique text file inside the sandbox and launches Notepad with that file instead of injecting arbitrary keystrokes. Visual confirmation remains necessary. File search and creation are confined to the Lab 06 sandbox; creation refuses overwrites. No arbitrary command execution. The lab's example D: drive is replaced with a local disposable sandbox. Do not run with sensitive files or concurrently modify sandbox paths. Five new tools successfully tested; calculator focus failed in multi-tool test.
 
 ```powershell
 python src/create_test_files.py
@@ -59,4 +59,10 @@ python src/multi_tool_agent.py "Create a file called test.txt in the sandbox roo
 python src/multi_tool_agent.py "Show my computer specifications"
 ```
 
-Check actual tool calls and results. Verify Notepad visually and inspect test.txt. Use a new filename for repeat creation tests; do not overwrite existing files. No execution results claimed until supplied.
+Check actual tool calls and results. Verify Notepad visually and inspect test.txt. Use a new filename for repeat creation tests; do not overwrite existing files. Actual results are preserved below.
+
+### Multi-tool execution and correction
+
+Six correct tool selections; five successful tool executions. Calculator could not obtain focus and explicitly sent no keys; the agent nevertheless supplied 100, which is mathematically correct but not a verified tool result. Calculator displayed the earlier result 100, not proof of this invocation. Date/time returned local offset +05:30; Notepad displayed Hello Students and file contents verified; search found both generated PDF fixtures; test.txt read-back was Hello World; system tool reported Windows 11 build 26200, Intel Family 6 Model 142, 4 physical/8 logical cores and 15.6 GiB RAM. V3 adds a bounded manual-focus fallback and deterministic failure reporting in the multi-tool loop. Exact reason for the automatic focus failure is unknown. New changes require a local retest.
+
+[Actual structured results](results/multi-tool-tests-v1.json). Retest only the calculator using `python src/multi_tool_agent.py "Calculate 25 times 4"`. If prompted to click Calculator, focus its existing Standard-mode window and do not switch until execution ends. No need to repeat file creation; existing files are protected against overwriting.

@@ -18,7 +18,7 @@ from langchain_ollama import ChatOllama
 MODEL = "llama3.2:3b"
 pyautogui.FAILSAFE = True
 pyautogui.PAUSE = 0.30
-CALCULATOR_VERSION = "v2-clipboard-verified"
+CALCULATOR_VERSION = "v3-focus-recovery"
 
 def parse_expression(expression):
     """Accept only two nonnegative numbers and one binary arithmetic operator."""
@@ -53,7 +53,16 @@ def focus_calculator():
             except Exception:
                 pass
         time.sleep(0.25)
-    raise RuntimeError("Could not focus Windows Calculator. Open it in Standard mode and retry. No keys sent.")
+    print("Automatic Calculator focus failed. Click the existing Calculator window now; waiting up to 20 seconds.", flush=True)
+    deadline = time.monotonic() + 20
+    while time.monotonic() < deadline:
+        active = gw.getActiveWindow()
+        if active and active.title.strip().casefold() == "calculator" and not active.isMinimized:
+            time.sleep(0.9)
+            if gw.getActiveWindow() == active:
+                return active
+        time.sleep(0.25)
+    raise RuntimeError("Calculator focus not established. No keys sent.")
 
 def ensure_focus(window):
     if gw.getActiveWindow() != window:
