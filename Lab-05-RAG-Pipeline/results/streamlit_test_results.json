@@ -1,0 +1,131 @@
+{
+  "provenance": "Student-pasted Streamlit text; answers and ranked page references transcribed, timings rounded as displayed; correctness and recall reviewed by assistant",
+  "document_upload_confirmed": false,
+  "screenshots_supplied": false,
+  "rows": [
+    {
+      "method": "dense",
+      "question": "What is the daily fee for an overdue book, and what is the normal loan period?",
+      "answer": "The daily fee for an overdue book is LKR 20 per book per day, as stated in [S1] finance_and_facilities.pdf page 2.\n\nThe normal loan period is 14 days, as stated in [S2] student_services.pdf page 1.",
+      "retrieval_seconds": 6.16,
+      "total_seconds": 35.05,
+      "ranked_pages": [
+        [
+          "finance_and_facilities.pdf",
+          2
+        ],
+        [
+          "student_services.pdf",
+          1
+        ],
+        [
+          "finance_and_facilities.pdf",
+          1
+        ],
+        [
+          "finance_and_facilities.pdf",
+          4
+        ],
+        [
+          "academic_handbook.pdf",
+          3
+        ]
+      ],
+      "recall": 1,
+      "correctness": 1
+    },
+    {
+      "method": "hybrid",
+      "question": "What is the daily fee for an overdue book, and what is the normal loan period?",
+      "answer": "The daily fee for an overdue book is LKR 20 per book per day, as stated in [S1] finance_and_facilities.pdf page 2.\n\nThe normal loan period is not explicitly stated in the passages. The passages mention the loan period for equipment, which is up to seven days, but this is for laptops, not books.",
+      "retrieval_seconds": 2.2,
+      "total_seconds": 25.8,
+      "ranked_pages": [
+        [
+          "finance_and_facilities.pdf",
+          2
+        ],
+        [
+          "academic_handbook.pdf",
+          4
+        ],
+        [
+          "academic_handbook.pdf",
+          3
+        ],
+        [
+          "finance_and_facilities.pdf",
+          4
+        ],
+        [
+          "academic_handbook.pdf",
+          1
+        ]
+      ],
+      "recall": 0.5,
+      "correctness": 0.5
+    },
+    {
+      "method": "rerank",
+      "question": "What is the daily fee for an overdue book, and what is the normal loan period?",
+      "answer": "The daily fee for an overdue book is LKR 20 per book per day, as stated in [S1] finance_and_facilities.pdf page 2.\n\nThe normal loan period for books is 14 days, as stated in [S3] student_services.pdf page 1.",
+      "retrieval_seconds": 2.4,
+      "total_seconds": 25.93,
+      "ranked_pages": [
+        [
+          "finance_and_facilities.pdf",
+          2
+        ],
+        [
+          "finance_and_facilities.pdf",
+          4
+        ],
+        [
+          "student_services.pdf",
+          1
+        ],
+        [
+          "academic_handbook.pdf",
+          4
+        ],
+        [
+          "academic_handbook.pdf",
+          3
+        ]
+      ],
+      "recall": 1,
+      "correctness": 1
+    },
+    {
+      "method": "rerank",
+      "question": "How many credits are allocated to DS499, and what module must I pass before DS301?",
+      "answer": "The BSc Data Science capstone DS499 is worth 30 credits.\n\nDS301 Applied Predictive Modelling requires a pass in DS201 Statistical Learning.",
+      "retrieval_seconds": 2.71,
+      "total_seconds": 32.87,
+      "ranked_pages": [
+        [
+          "programme_catalogue.pdf",
+          1
+        ],
+        [
+          "academic_handbook.pdf",
+          2
+        ],
+        [
+          "programme_catalogue.pdf",
+          3
+        ],
+        [
+          "programme_catalogue.pdf",
+          2
+        ],
+        [
+          "academic_handbook.pdf",
+          1
+        ]
+      ],
+      "recall": 1,
+      "correctness": 1
+    }
+  ]
+}

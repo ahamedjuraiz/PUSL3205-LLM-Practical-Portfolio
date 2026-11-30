@@ -1,6 +1,6 @@
 # Lab 05 — RAG Architecture
 
-**Status:** Group 1 retrieval and generation comparison verified; UI/upload testing and final demonstration pending.
+**Status:** Group 1 comparison verified; Streamlit three-method and multi-document tests recorded; upload confirmation, dependency freeze and demo evidence pending.
 
 ## 1. Laboratory session
 PUSL3205 — Large Language Models and Generative AI | Lab 05.
@@ -46,11 +46,11 @@ python -m streamlit run src/app.py
 For real authorised documents, put PDFs directly in data/ and run python src/ingest.py. Alternatively upload multiple PDFs in the Streamlit sidebar. Do not commit confidential or copyrighted university documents without permission. Use a matching question/reference dataset for real documents. The demo corpus has only four pages, so top-5 retrieval metrics are not a meaningful stress test of advanced retrieval; use a larger corpus and harder queries for the group comparison.
 
 ## 4. Results and evidence
-[Environment check transcript](results/environment-check.txt): student-supplied PowerShell output confirms Python 3.12.10, ChromaDB 1.5.9, both Ollama models and 1,024-dimensional embeddings. [Baseline smoke test](results/baseline-smoke-test.json): two PDFs, four chunks; relevant evidence ranked first. Llama returned a false abstention despite explicit evidence. Retrieval 2.2056 s; end-to-end 35.5876 s. Local source revision not yet confirmed (output does not include method field from Group 1 update). Full baseline and hybrid evaluation pending. Save the generated requirements.txt, console evidence, evaluation JSON and manually reviewed answer table, plus genuine UI screenshots. No metrics or screenshots have been fabricated.
+[Environment check transcript](results/environment-check.txt): student-supplied PowerShell output confirms Python 3.12.10, ChromaDB 1.5.9, both Ollama models and 1,024-dimensional embeddings. [Baseline smoke test](results/baseline-smoke-test.json): two PDFs, four chunks; relevant evidence ranked first. Llama returned a false abstention despite explicit evidence. Retrieval 2.2056 s; end-to-end 35.5876 s. Local source revision not yet confirmed (output does not include method field from Group 1 update). Full evaluation subsequently completed below. Save the generated requirements.txt, console evidence, evaluation JSON and manually reviewed answer table, plus genuine UI screenshots. No metrics or screenshots have been fabricated.
 
 The ten-question [baseline v1 evaluation](results/baseline_evaluation_v1.json) recorded perfect page recall and MRR on the four-chunk corpus, 2.1568 s mean retrieval and 22.7585 s mean total latency. Assistant manual review: 0/8 correct answerable questions; 2/2 appropriate unknown-question abstentions; all eight answerable responses falsely abstained. See [reviewed CSV](results/baseline_evaluation_v1_reviewed.csv). The uploaded CSV originally contained blank grading fields. A stricter score of 0 was assigned to q01 because it states the correct date while denying the answer. The generator may be over-weighting the abstention instruction or fictional labels, but the cause is unconfirmed. V2 uses an evidence-first reading-comprehension prompt shared by all methods; [V2 smoke retests](results/baseline_v2_smoke_tests.json) answered DS301 correctly with S1 and appropriately abstained on the unknown tuition fee. Two selected tests do not establish overall accuracy. The local V1 and V2 generation settings differ, so this is not a prompt-only causal comparison. The Group 1 comparison uses the same v2 generation settings and larger corpus, not v1 metrics as the comparator.
 
-[Group 1 retrieval console summary](results/group1_retrieval_console_summary.json): The retrieval-only Group 1 run completed all 60 retrievals on 24 chunks. Dense: Recall@5 1.0000, MRR 1.0000, mean retrieval 0.218239 s; hybrid: 0.970588, 1.0000, 0.214736 s; rerank: 1.0000, 0.923529, 0.348546 s. Hybrid lost one reference page on g1-10 and reranking recovered it. Dense had ceiling recall and MRR; reranking added approximately 60% latency versus dense and reduced MRR. Small latency differences between dense and hybrid are not evidence of a reliable speed improvement. These are retrieval-only observations, not answer correctness or full-pipeline latency. Original detailed JSON remains pending; results are transcribed from student console output.
+[Group 1 retrieval console summary](results/group1_retrieval_console_summary.json): The retrieval-only Group 1 run completed all 60 retrievals on 24 chunks. Dense: Recall@5 1.0000, MRR 1.0000, mean retrieval 0.218239 s; hybrid: 0.970588, 1.0000, 0.214736 s; rerank: 1.0000, 0.923529, 0.348546 s. Hybrid lost one reference page on g1-10 and reranking recovered it. Dense had ceiling recall and MRR; reranking added approximately 60% latency versus dense and reduced MRR. Small latency differences between dense and hybrid are not evidence of a reliable speed improvement. These are retrieval-only observations, not answer correctness or full-pipeline latency. Original detailed JSON was subsequently supplied and is preserved in the full results.
 
 ### Full Group 1 evaluation
 
@@ -64,11 +64,17 @@ All 60 rows in each report were checked, and the original blank-review CSV match
 
 [Full raw results](results/group1_comparison.json) · [Reviewed responses](results/group1_comparison_review.csv) · [Verification](results/group1_verification.md)
 
+### Streamlit application tests
+
+Four student-supplied Streamlit text transcripts confirm all three retrieval methods and a two-document answer. For the library question, dense and rerank recover both required pages and answer correctly; hybrid recovers only the fee page, correctly reports LKR 20 per book per day and declines the missing 14-day loan period. Single-request UI timings (retrieval/total seconds): dense 6.16/35.05; hybrid 2.20/25.80; rerank 2.40/25.93. The DS499/DS301 rerank question correctly gives 30 credits and DS201 Statistical Learning with both supporting pages retrieved (2.71/32.87 s), but does not explicitly cite source labels. The transcript does not show the sidebar document-source mode; PDF upload indexing remains unconfirmed. These UI timings are not added to the controlled benchmark. Genuine screenshots not yet supplied.
+
+[Actual UI text evidence](results/streamlit_test_evidence.md) · [Structured UI test results](results/streamlit_test_results.json)
+
 ## 5. Observations
 The first local smoke test distinguishes correct retrieval from failed answer generation: DS201 was explicitly stated in S1, but the LLM claimed the documents lacked the answer. This is a false abstention, not a retrieval failure. Preserve this observation; assess more questions before attributing the cause or changing the generation prompt.
 
 ## 6. Learning outcomes
-To be reviewed after actual execution and group evaluation.
+Practical learning outcomes demonstrated by the recorded work: local PDF ingestion and vector indexing; distinction between retrieval failure and generation failure; use of BM25, reciprocal rank fusion and cross-encoder reranking; evidence-grounded answering and abstention; controlled comparison of relevance, answer correctness and latency; and operation of the Streamlit interface. Student reflection/review still required.
 
 ## Advanced group activity
 [Group 1 — Hybrid Retrieval and Reranking](advanced-rag/README.md). Compare A dense, B BM25 + dense + RRF, C hybrid + MiniLM reranking. Use four generated fictional PDFs (24 pages) and 20 questions, including 17 answerable and 3 unknown. Run the Group 1 instructions after baseline smoke test. Actual comparative results above; group demonstration not confirmed.
