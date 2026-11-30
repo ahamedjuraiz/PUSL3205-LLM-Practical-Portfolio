@@ -1,6 +1,6 @@
 # Lab 06 — Building a Tool-Using AI Agent with Ollama
 
-**Status:** Environment installed and imports verified; Part A demonstrated across standalone and multi-tool tests; V2 retained; Part B implemented, execution pending.
+**Status:** Environment installed and imports verified; Part A demonstrated across standalone and multi-tool tests; V2 retained; Part B verified (four tests); Part C implemented, local tests pending.
 
 ## Objective
 Build a local tool-using agent, extend it with persistent memory and Lab 05 RAG, integrate authenticated calendar tools. Scope is Parts A–D inclusive only.
@@ -78,8 +78,22 @@ python src/memory_agent.py "My name is Alex."
 python src/memory_agent.py "What is my name?"
 ```
 
-Expected: the disabled agent cannot recall Alex; the enabled agent stores Alex and uses memory_search on a later invocation. Actual execution and final response remain to be checked. The memory tool supports explicit name facts only for storage, not automatic full conversation memory.
+Expected: the disabled agent cannot recall Alex; the enabled agent stores Alex and uses memory_search on a later invocation. All four tests passed on separate local invocations; no unintended tool calls. The memory tool supports explicit name facts only for storage, not automatic full conversation memory.
 
 ### Initial tool-selection error and correction
 
-Student screenshot of two identical disabled-memory introduction requests (`My name is Alex.`) shows nothing was stored, but each unexpectedly invoked Calculator with expression `10+5`. Actual display and independent result were both 15, verified true. These were unintended actions, not successful memory tests. The original v1 exposed Calculator on every prompt. V2 gates tool availability by explicit intent: introductions and disabled recall use deterministic responses without an LLM tool call; enabled name recall exposes only memory_search; explicit supported arithmetic exposes only calculator. Model must select the correct tool and arguments; result is rendered from verified tool output. No modification to Calculator V2. New routing not yet Windows-tested. Screenshot binary pending upload.
+Student screenshot of two identical disabled-memory introduction requests (`My name is Alex.`) shows nothing was stored, but each unexpectedly invoked Calculator with expression `10+5`. Actual display and independent result were both 15, verified true. These were unintended actions, not successful memory tests. The original v1 exposed Calculator on every prompt. V2 gates tool availability by explicit intent: introductions and disabled recall use deterministic responses without an LLM tool call; enabled name recall exposes only memory_search; explicit supported arithmetic exposes only calculator. Model must select the correct tool and arguments; result is rendered from verified tool output. No modification to Calculator V2. The corrected routing passed all four Windows tests. Screenshot binary pending upload.
+
+[Actual Part B test results](results/memory-v2-tests.json). The student screenshot and transcript confirm enabled name recall via memory_search, while disabled recall returned unknown. Database bytes not independently inspected.
+
+## Part C — RAG-powered agent
+
+[Integrated agent](src/rag_agent.py) exposes Calculator and Memory Search through the tested Part B routing, and RAG Search for other knowledge-base requests. It invokes the existing Lab 05 dense RAG CLI in its existing `rag_env` using fixed executable/script paths; no shell interpolation or new dependencies. It checks the exact 24-chunk Group 1 manifest signature. The model selects the RAG tool; the original question is passed unchanged, and the answer is rendered directly from the Lab 05 result with ranked evidence. The sample corpus is fictional. The RAG route is the fallback for non-memory/non-arithmetic queries; it is not general-purpose intent classification.
+
+```powershell
+python src/rag_agent.py "What prerequisite is required for DS301?"
+python src/rag_agent.py "What is the tuition fee for international students?"
+python src/rag_agent.py "What is my name?"
+```
+
+Expected: DS201, appropriate abstention, Alex. Use the existing Lab 05 directory and persistent index; no reindex required if the original manifest matches. Optional calculator test uses the existing GUI tool. Runtime results pending.
