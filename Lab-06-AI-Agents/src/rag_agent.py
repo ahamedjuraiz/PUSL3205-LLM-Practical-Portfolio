@@ -61,11 +61,15 @@ def run_rag(question):
         SystemMessage(content="For this knowledge-base request call rag_search exactly once, without arguments. The tool uses the original user question. Do not answer from your own knowledge."),
         HumanMessage(content=question)
     ])
-    if len(reply.tool_calls) != 1 or reply.tool_calls[0]["name"] != "rag_search" or reply.tool_calls[0]["args"] != {}:
-        print("Agent: No valid RAG tool call selected. No action performed.")
-        print("Tool invoked: False")
-        return
-    print("Tool call:", json.dumps(reply.tool_calls[0], ensure_ascii=False), flush=True)
+    if len(reply.tool_calls) == 1 and reply.tool_calls[0]["name"] == "rag_search" and reply.tool_calls[0]["args"] == {}:
+        print("Tool selection: model", flush=True)
+        print("Tool call:", json.dumps(reply.tool_calls[0], ensure_ascii=False), flush=True)
+    else:
+        # The existing intent gate authorizes only read-only knowledge retrieval here.
+        # Never execute malformed model arguments or fall back to a GUI/write tool.
+        print("Tool selection: deterministic read-only fallback", flush=True)
+        print("Rejected model tool calls:", json.dumps(reply.tool_calls, ensure_ascii=False), flush=True)
+        print("Tool call (fallback): rag_search({})", flush=True)
     try:
         data = json.loads(rag_search.invoke({}))
     except Exception as exc:
@@ -84,6 +88,7 @@ def main():
     question = args.question.strip()
     if not question or len(question) > 1000:
         parser.error("Provide a question of 1–1000 characters.")
+    print("RAG agent version: v2-read-only-fallback")
     print("Model:", MODEL)
     if is_memory_or_calculator(question):
         print("Route: Part B memory/calculator")

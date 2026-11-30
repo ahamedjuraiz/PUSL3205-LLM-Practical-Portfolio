@@ -1,0 +1,83 @@
+{
+  "provenance": "Student-pasted PowerShell output; structured transcription",
+  "version": "initial Part C",
+  "model": "llama3.2:3b",
+  "tests": [
+    {
+      "question": "What prerequisite is required for DS301?",
+      "route": "Lab 05 RAG",
+      "tool_invoked": false,
+      "answer": "No valid RAG tool call selected. No action performed.",
+      "passed": false
+    },
+    {
+      "question": "What is the tuition fee for international students?",
+      "route": "Lab 05 RAG",
+      "tool_call": {
+        "name": "rag_search",
+        "args": {},
+        "id": "eb64876e-fc6d-4292-b9e2-0d77c989ced2",
+        "type": "tool_call"
+      },
+      "tool_result": {
+        "status": "ok",
+        "index_signature": "d96ee0b7f287216b02d83b874879a1628d0d21dc57fd45a378f130ae1f0b0d3c",
+        "method": "dense",
+        "prompt_version": "v2-evidence-first",
+        "answer": "The tuition fee for international students is not explicitly stated in the provided passages.",
+        "ranked_sources": [
+          [
+            "finance_and_facilities.pdf",
+            1
+          ],
+          [
+            "programme_catalogue.pdf",
+            6
+          ],
+          [
+            "finance_and_facilities.pdf",
+            5
+          ],
+          [
+            "academic_handbook.pdf",
+            1
+          ],
+          [
+            "programme_catalogue.pdf",
+            4
+          ]
+        ],
+        "retrieval_seconds": 4.23382799999672,
+        "total_seconds": 22.36029419999977
+      },
+      "tool_invoked": true,
+      "passed": true
+    },
+    {
+      "question": "What is my name?",
+      "route": "Part B memory/calculator",
+      "tool_call": {
+        "name": "memory_search",
+        "args": {
+          "key": "name"
+        },
+        "id": "1ae3cec6-9f4e-457d-88f5-f0e23be262d7",
+        "type": "tool_call"
+      },
+      "tool_result": {
+        "status": "ok",
+        "key": "name",
+        "found": true,
+        "value": "Alex"
+      },
+      "answer": "Your name is Alex.",
+      "tool_invoked": true,
+      "passed": true
+    }
+  ],
+  "summary": {
+    "passed": 2,
+    "total": 3
+  },
+  "limitations": "First request was rejected before retrieval; actual raw model response was not logged. Exact cause unknown. Successful abstention does not establish answerable-question accuracy. Timings measure Lab 05 pipeline only, not full agent latency. V2 fallback is an explicit deterministic route to the authorized read-only RAG tool; not an LLM-selected tool call."
+}

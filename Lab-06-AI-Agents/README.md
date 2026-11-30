@@ -1,6 +1,6 @@
 # Lab 06 — Building a Tool-Using AI Agent with Ollama
 
-**Status:** Environment installed and imports verified; Part A demonstrated across standalone and multi-tool tests; V2 retained; Part B verified (four tests); Part C implemented, local tests pending.
+**Status:** Environment installed and imports verified; Part A demonstrated across standalone and multi-tool tests; V2 retained; Part B verified (four tests); Part C initial 2/3 tests passed; read-only fallback added, DS301 retest pending.
 
 ## Objective
 Build a local tool-using agent, extend it with persistent memory and Lab 05 RAG, integrate authenticated calendar tools. Scope is Parts A–D inclusive only.
@@ -96,4 +96,7 @@ python src/rag_agent.py "What is the tuition fee for international students?"
 python src/rag_agent.py "What is my name?"
 ```
 
-Expected: DS201, appropriate abstention, Alex. Use the existing Lab 05 directory and persistent index; no reindex required if the original manifest matches. Optional calculator test uses the existing GUI tool. Runtime results pending.
+Expected: DS201, appropriate abstention, Alex. Use the existing Lab 05 directory and persistent index; no reindex required if the original manifest matches. Optional calculator test uses the existing GUI tool. Initial Part C test: 2/3 passed. DS301 was rejected before retrieval because the required valid tool call was not produced. Exact model output was not logged. The tuition fee question invoked rag_search successfully and abstained with five retrieved chunks; name recall correctly invoked memory_search. V2 preserves valid model calls and uses a clearly logged deterministic read-only RAG fallback when the model call is absent or invalid. It does not execute model-supplied arguments, does not change Lab 05, and never applies this fallback to Calculator or future calendar writes. Retest DS301; V2 runtime pending.
+
+
+[Initial Part C test results](results/rag-agent-v1-tests.json).
