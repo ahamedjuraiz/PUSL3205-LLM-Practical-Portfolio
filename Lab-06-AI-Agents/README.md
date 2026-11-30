@@ -1,6 +1,6 @@
 # Lab 06 — Building a Tool-Using AI Agent with Ollama
 
-**Status:** Environment installed and imports verified; Calculator V2 verified standalone; six-tool test: five successful executions, calculator focus failure; V3 retest pending.
+**Status:** Environment installed and imports verified; Part A demonstrated across standalone and multi-tool tests; V2 retained; Part B implemented, execution pending.
 
 ## Objective
 Build a local tool-using agent, extend it with persistent memory and Lab 05 RAG, integrate authenticated calendar tools. Scope is Parts A–D inclusive only.
@@ -43,7 +43,7 @@ python src/calculator_agent.py "Calculate 25 × 4"
 
 Expected: tool call with 25*4, Calculator display 100, display_verified true. Initial student screenshot showed two LLM calls with expression 25*4, independent Decimal result 100 and display_verified false. Windows Calculator history/display instead showed 5 × 4 = 20. This is a GUI execution failure, despite correct tool selection and arithmetic. First digit apparently missed; exact cause unverified. V2 avoids relaunching an existing Calculator, allows longer focus/clear/typing delays, verifies the first operand through clipboard copy, then verifies actual result against Decimal. Clipboard text is restored, but other clipboard formats may be lost. English Standard mode required. Windows retest passed: actual display and independent result both 100, display_verified true. Capture the real display and terminal trace. If the model does not call the tool, or the GUI cannot focus, report the actual result. Diagnostic only: `python src/calculator_agent.py "25*4" --direct` bypasses the LLM and does not count as an agent test.
 
-[Initial failure evidence](results/calculator-v1-observation.md). [V2 success evidence](results/calculator-v2-observation.md). Part A extensions implemented; local testing, B, C and D remain pending. No n8n/Docker setup required.
+[Initial failure evidence](results/calculator-v1-observation.md). [V2 success evidence](results/calculator-v2-observation.md). Part A extensions tested; B, C and D remain in progress. No n8n/Docker setup required.
 
 ## Part A — Multiple tools
 
@@ -63,6 +63,19 @@ Check actual tool calls and results. Verify Notepad visually and inspect test.tx
 
 ### Multi-tool execution and correction
 
-Six correct tool selections; five successful tool executions. Calculator could not obtain focus and explicitly sent no keys; the agent nevertheless supplied 100, which is mathematically correct but not a verified tool result. Calculator displayed the earlier result 100, not proof of this invocation. Date/time returned local offset +05:30; Notepad displayed Hello Students and file contents verified; search found both generated PDF fixtures; test.txt read-back was Hello World; system tool reported Windows 11 build 26200, Intel Family 6 Model 142, 4 physical/8 logical cores and 15.6 GiB RAM. V3 adds a bounded manual-focus fallback and deterministic failure reporting in the multi-tool loop. Exact reason for the automatic focus failure is unknown. New changes require a local retest.
+Six correct tool selections; five successful tool executions. Calculator could not obtain focus and explicitly sent no keys; the agent nevertheless supplied 100, which is mathematically correct but not a verified tool result. Calculator displayed the earlier result 100, not proof of this invocation. Date/time returned local offset +05:30; Notepad displayed Hello Students and file contents verified; search found both generated PDF fixtures; test.txt read-back was Hello World; system tool reported Windows 11 build 26200, Intel Family 6 Model 142, 4 physical/8 logical cores and 15.6 GiB RAM. Exact reason for the automatic focus failure is unknown. The student chose to retain the tested V2 implementation rather than pursue V3. All six tools demonstrated successful execution across the standalone and multi-tool tests, not in a single six-tool run. The proposed V3 changes were not tested and have been reverted.
 
-[Actual structured results](results/multi-tool-tests-v1.json). Retest only the calculator using `python src/multi_tool_agent.py "Calculate 25 times 4"`. If prompted to click Calculator, focus its existing Standard-mode window and do not switch until execution ends. No need to repeat file creation; existing files are protected against overwriting.
+[Actual structured results](results/multi-tool-tests-v1.json). No further calculator retest required for the agreed lab scope.
+
+## Part B — SQLite memory
+
+[Memory agent](src/memory_agent.py) registers the existing calculator and a parameterized SQLite memory-search tool. An explicit `My name is ...` statement stores the name deterministically when memory is enabled. Each command starts a fresh LLM conversation, so the enabled/disabled contrast tests persistent storage rather than chat history. Use fictional Alex, not sensitive personal data. The local database is ignored by Git. SQLite is included in Python; no additional installation required.
+
+```powershell
+python src/memory_agent.py --no-memory "My name is Alex."
+python src/memory_agent.py --no-memory "What is my name?"
+python src/memory_agent.py "My name is Alex."
+python src/memory_agent.py "What is my name?"
+```
+
+Expected: the disabled agent cannot recall Alex; the enabled agent stores Alex and uses memory_search on a later invocation. Actual execution and final response remain to be checked. The memory tool supports explicit name facts only for storage, not automatic full conversation memory.

@@ -125,11 +125,6 @@ def run_agent(question: str):
                 except Exception as exc:
                     result = json.dumps({"status":"error","error":str(exc)})
             print("Tool result:",result,flush=True)
-            payload = json.loads(result)
-            if payload.get("status") == "error" or (call["name"] == "calculator" and payload.get("display_verified") is not True):
-                print("Agent: Tool execution failed or could not be verified. No successful result claimed.")
-                print("Tool invoked:",called)
-                return
             messages.append(ToolMessage(content=str(result),tool_call_id=call["id"]))
     print("Stopped: iteration limit.")
 
